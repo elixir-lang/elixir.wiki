@@ -6,5 +6,5 @@ Visit [elixir-lang.org](http://elixir-lang.org/) if you want to get started with
 
 To check all available pages in the wiki, [click here](https://github.com/elixir-lang/elixir/wiki/_pages). Here are some highlights:
 
-* [Projects in the wild][Projects in the wild]
-* [Installing Elixir][Installing Elixir]
+* [Projects in the wild][projects-in-the-wild]
+* [Installing Elixir][installing-elixir]
