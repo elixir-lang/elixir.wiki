@@ -1,0 +1,3 @@
+Here are some projects out there written in Elixir:
+
+* [Mix](https://github.com/elixir-lang/mix) - An Elixir build tool inspired by Clojure's Leiningen;
