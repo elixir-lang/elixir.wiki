@@ -1,6 +1,7 @@
 Here are some projects out there written in Elixir:
 
 * [Mix](https://github.com/elixir-lang/mix) - An Elixir build tool inspired by Clojure's Leiningen;
+* [rebar_elixir_plugin](https://github.com/yrashk/rebar_elixir_plugin) — Elixir plugin for [rebar](https://github.com/basho/rebar);
 * [GenX](https://github.com/yrashk/genx) — Elixir-style library for most important OTP functionality;
 * [Validatex](https://github.com/yrashk/validatex) — Data validation library (port of Validaterl);
 * [Properex](https://github.com/yrashk/properex) — Basic [PropEr](https://github.com/manopapad/proper) harness  for Elixir;
