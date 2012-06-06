@@ -6,4 +6,5 @@ Here are some projects out there written in Elixir:
 * [Validatex](https://github.com/yrashk/validatex) — Data validation library (port of Validaterl);
 * [Properex](https://github.com/yrashk/properex) — Basic [PropEr](https://github.com/manopapad/proper) harness  for Elixir;
 * [Xonad](https://github.com/yrashk/xonad) — (Functionless) Monad-style macros for Elixir;
-* [Lagerex](https://github.com/yrashk/lagerex) — Minimalistic Basho's [Lager](https://github.com/basho/lager) binding for Elixir (logging)
+* [Lagerex](https://github.com/yrashk/lagerex) — Minimalistic Basho's [Lager](https://github.com/basho/lager) binding for Elixir (logging);
+* [elixir-extras](https://github.com/yrashk/elixir-extras) — Elixir extras that didn't make it into Elixir itself for one or another reason 
