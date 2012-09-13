@@ -8,4 +8,4 @@ Here are some projects out there written in Elixir:
 * [Xonad](https://github.com/yrashk/xonad) — (Functionless) Monad-style macros for Elixir;
 * [Lagerex](https://github.com/yrashk/lagerex) — Minimalistic Basho's [Lager](https://github.com/basho/lager) binding for Elixir (logging);
 * [elixir-extras](https://github.com/yrashk/elixir-extras) — Elixir extras that didn't make it to Elixir itself for one or another reason 
-* [ExLager](https://github.com/khia/exlager) — Basho's [Lager] binding for Elixir
+* [ExLager](https://github.com/khia/exlager) — Basho's [Lager](https://github.com/basho/lager) binding for Elixir
