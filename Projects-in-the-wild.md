@@ -1,3 +1,5 @@
+**UPDATE:** You can find more packages at [expm.co](http://expm.co)
+
 Here are some projects out there written in Elixir:
 
 * [Mix](https://github.com/elixir-lang/mix) - An Elixir build tool inspired by Clojure's Leiningen;
