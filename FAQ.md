@@ -1,4 +1,4 @@
-## Why multiple assignment instead of Erlang's single assignment
+## Why multiple assignment instead of Erlang's single assignment?
 
 ### José Valim:
 
