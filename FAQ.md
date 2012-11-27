@@ -10,8 +10,6 @@ If you have large or complex pieces of code, you are going to have bigger proble
 
 Also, tests should help developers catch such scenarios. If you don't have a reasonable test coverage or the code is too large or complex, not only an assignment will be an issue, but also typos and other kind of mistakes will easily make your code explode.
 
-Notice that optional parenthesis in Elixir can also cause the same scoping conflicts, as the introduction of a variable can cause a previous function with arity 0 called without parenthesis to return the value of the variable. Here, similar trade-offs are involved with the same conclusion: the convenience of skipping parenthesis largely overweights the possible lexical scope conflict that may be introduced, since the latter may happen only in big chunks of complex code. In practice, after working with languages which has such behaviors for quite some time, I honestly can't remember when was the last time I was bitten by such issues (if ever).
-
 ## Why `nil` instead of Erlang's `undefined`?
 
 #### José Valim:
