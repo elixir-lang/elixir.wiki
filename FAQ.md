@@ -1,6 +1,6 @@
 ## Why `nil` instead of Erlang's `undefined`?
 
-### Jose Valim:
+### José Valim:
 
 I would have chosen undefined instead of nil if it was actually a recurrent pattern in Erlang APIs but the truth is that it isn't. You mention records and dictionaries but I guess you mean the process dictionary? The dict/orddict APIs don't return "undefined" afaik as well as with many other APIs (in lists for example) return a false or a tuple.
 
