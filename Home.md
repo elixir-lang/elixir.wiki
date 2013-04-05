@@ -2,5 +2,6 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 * [Articles in the wild](https://github.com/elixir-lang/elixir/wiki/Articles-in-the-wild)
 * [Projects in the wild](https://github.com/elixir-lang/elixir/wiki/Projects-in-the-wild)
+* [Talks in the wild](https://github.com/elixir-lang/elixir/wiki/Talks-in-the-wild)
 
 Visit [elixir-lang.org](http://elixir-lang.org/) if you want to get started with Elixir.
