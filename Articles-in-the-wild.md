@@ -10,6 +10,7 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 ### Feb/2013
 
 * [Elixir isn't hipster](http://blog.alexrp.com/2013/02/14/elixir-isnt-hipster/)
+* [Actors in Erlang/Elixir](http://www.theerlangelist.com/2013/01/actors-in-erlangelixir.html)
 
 ### Jan/2013
 
