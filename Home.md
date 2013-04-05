@@ -8,4 +8,3 @@ To check all available pages in the wiki, [click here](https://github.com/elixir
 
 * [Projects in the wild](https://github.com/elixir-lang/elixir/wiki/Projects-in-the-wild)
 * [Installing Elixir](https://github.com/elixir-lang/elixir/wiki/Installing-Elixir)
-* [FAQ](https://github.com/elixir-lang/elixir/wiki/FAQ)
