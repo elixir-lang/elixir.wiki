@@ -1,14 +1,33 @@
-**UPDATE:** You can find more packages at [expm.co](http://expm.co)
+On this page, we will keep a list of projects built with Elixir.
 
-Here are some projects out there written in Elixir:
+The only requirement for adding new projects is that such projects contain a README page with installation instructions and examples.
 
-* [Mix](https://github.com/elixir-lang/mix) - An Elixir build tool inspired by Clojure's Leiningen;
-* [rebar_elixir_plugin](https://github.com/yrashk/rebar_elixir_plugin) — Elixir plugin for [rebar](https://github.com/basho/rebar);
-* [GenX](https://github.com/yrashk/genx) — Elixir-style library for most important OTP functionality;
-* [Validatex](https://github.com/yrashk/validatex) — Data validation library (port of Validaterl);
-* [Properex](https://github.com/yrashk/properex) — Basic [PropEr](https://github.com/manopapad/proper) harness  for Elixir;
-* [Xonad](https://github.com/yrashk/xonad) — (Functionless) Monad-style macros for Elixir;
-* [Lagerex](https://github.com/yrashk/lagerex) — Minimalistic Basho's [Lager](https://github.com/basho/lager) binding for Elixir (logging);
+When adding a new project, keep them in alphabetic order under its respective category. Also consider pushing your projects to [expm.co](http://expm.co) where you can find a wider range of projects in Erlang and Elixir.
+
+### Build tools
+
+* [rebar_elixir_plugin](https://github.com/yrashk/rebar_elixir_plugin) — Elixir plugin for [rebar](https://github.com/basho/rebar)
+
+### Databases
+
+* [Couch Normalize](https://github.com/datahogs/couch_normalizer) - Data migration appliance that works inside a CouchDB
+* [Genomu](https://github.com/genomu/genomu) - A concurrency-oriented K/V database
+
+### OTP-related
+
 * [ExLager](https://github.com/khia/exlager) — Basho's [Lager](https://github.com/basho/lager) binding for Elixir
-* [Http.Session aka esession](https://github.com/yrashk/esession) — Simple HTTP session management library
-* [ExErl](https://github.com/yrashk/exerl) — Elixir macro to alias Elixir module names in Erlang 
+* [GenX](https://github.com/yrashk/genx) — Elixir-style library for most important OTP functionality
+* [Lagerex](https://github.com/yrashk/lagerex) — Minimalistic Basho's [Lager](https://github.com/basho/lager) binding for Elixir (logging)
+* [Properex](https://github.com/yrashk/properex) — Basic [PropEr](https://github.com/manopapad/proper) harness  for Elixir
+
+### Net/APIs
+
+* [Tirexs](https://github.com/datahogs/tirexs) - A DSL convenience for the ElasticSearch search engine
+
+### Serialization
+
+* [exmsgpack](https://github.com/yrashk/exmsgpack) - Message Pack bindings for Elixir
+
+### Web
+
+* [Dynamo](https://github.com/elixir-lang/dynamo) — An in-progress web framework for Elixir
