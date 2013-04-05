@@ -17,7 +17,7 @@ When adding a new project, keep them in alphabetic order under its respective ca
 
 * [ExLager](https://github.com/khia/exlager) — Basho's [Lager](https://github.com/basho/lager) binding for Elixir
 * [GenX](https://github.com/yrashk/genx) — Elixir-style library for most important OTP functionality
-* [ExActor(https://github.com/sasa1977/exactor) — Helpers for easier implementation of actors in Elixir
+* [ExActor](https://github.com/sasa1977/exactor) — Helpers for easier implementation of actors in Elixir
 * [Lagerex](https://github.com/yrashk/lagerex) — Minimalistic Basho's [Lager](https://github.com/basho/lager) binding for Elixir (logging)
 * [Properex](https://github.com/yrashk/properex) — Basic [PropEr](https://github.com/manopapad/proper) harness for Elixir
 
