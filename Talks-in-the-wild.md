@@ -1,8 +1,19 @@
 In this page we keep links to talks people have given on Elixir or Elixir related projects.
 
-Links are grouped by Month/YEAR, sorted by the date they talks were done. Feel free to add links to your own talks!
+Links are grouped by Month/YEAR. Feel free to add links to your own talks in the following format:
+
+* Talk name (Event) [link to video] [link to slides] - Short description
 
 ### Mar/2013
 
+* Genomu - A concurrency oriented K/V in Elixir [video coming soon] [[slides](https://dl.dropbox.com/u/923732/genomu-efsf13/index.html#/] - Yurii talks about [the Genomu project](http://geno.mu) built on top of Erlang and Elixir
 
-### 
+* Introduction to Elixir [video coming soon] [[slides](http://www.erlang-factory.com/upload/presentations/736/Elixir-Jos%C3%A9Valim.pdf)] - Focused at an Erlang audience, José Valim talks about the design goals behind Elixir
+
+### Nov/2012
+
+* Elixir: Modern Programming for the Erlang VM (Oredev) [[video](http://vimeo.com/53221562)] - José Valim, Elixir's creator, talks about the design goals behind Elixir
+
+### Oct/2012
+
+* Erlang metaprogramming with Elixir (Erlang Factory Lite Vancouver 2012) [[video](http://www.youtube.com/watch?v=qCtoqwQ7x5M)] [[slides](http://www.erlang-factory.com/upload/presentations/678/elixir_talk_eflvan12.pdf)] - Focused at an Erlang audience, Yurii shows how Elixir empowers developers with its metaprogramming capabilities
