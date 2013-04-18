@@ -32,3 +32,4 @@ When adding a new project, keep them in alphabetic order under its respective ca
 ### Web
 
 * [Dynamo](https://github.com/elixir-lang/dynamo) — An in-progress web framework for Elixir
+* [comptool.tf](https://github.com/nickmeharry/comptool.tf) - A webapp for competitive TF2 tools
