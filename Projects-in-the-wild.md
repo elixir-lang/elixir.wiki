@@ -1,8 +1,8 @@
-On this page, we will keep a list of projects built with Elixir.
+On this page, we will keep a list of projects built with Elixir. You will find not only "libraries", that other developers can use in their existing applications, but also sample "applications", that other developers can read, use and study to learn more about Elixir.
 
-The only requirement for adding new projects is that such projects contain a README page with installation instructions and examples.
+The only requirement for adding new projects is that such projects contain a README page with installation instructions and examples. We recommend for those projects to be well documented and tested too, which helps code reusability in the community!
 
-When adding a new project, keep them in alphabetic order under its respective category. Also consider pushing your projects to [expm.co](http://expm.co) where you can find a wider range of projects in Erlang and Elixir.
+When adding a new entry, keep them in alphabetic order under its respective category. Also if you are adding a "library", consider pushing it to [expm.co](http://expm.co) where you can find a wider range of projects in Erlang and Elixir.
 
 ### Build tools
 
