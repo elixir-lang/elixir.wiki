@@ -14,6 +14,14 @@ Yurii talks about [the Genomu project](http://geno.mu) built on top of Erlang an
 
 Focused at an Erlang audience, José Valim talks about the design goals behind Elixir
 
+### Feb/2013
+
+http://www.confreaks.com/videos/2242-erlangdc2013-erlang-meta-programming-with-elixir
+
+* Erlang metaprogramming with Elixir (Erlang DC 2013) [[video](http://www.confreaks.com/videos/2242-erlangdc2013-erlang-meta-programming-with-elixir]
+
+Focused at an Erlang audience, Yurii shows how Elixir empowers developers with its metaprogramming capabilities
+
 ### Nov/2012
 
 * Elixir: Modern Programming for the Erlang VM (Oredev) [[video](http://vimeo.com/53221562)]
