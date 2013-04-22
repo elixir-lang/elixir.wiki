@@ -18,7 +18,7 @@ Focused at an Erlang audience, José Valim talks about the design goals behind E
 
 http://www.confreaks.com/videos/2242-erlangdc2013-erlang-meta-programming-with-elixir
 
-* Erlang metaprogramming with Elixir (Erlang DC 2013) [[video](http://www.confreaks.com/videos/2242-erlangdc2013-erlang-meta-programming-with-elixir]
+* Erlang metaprogramming with Elixir (Erlang DC 2013) [video](http://www.confreaks.com/videos/2242-erlangdc2013-erlang-meta-programming-with-elixir)
 
 Focused at an Erlang audience, Yurii shows how Elixir empowers developers with its metaprogramming capabilities
 
