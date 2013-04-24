@@ -13,6 +13,14 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Couch Normalize](https://github.com/datahogs/couch_normalizer) - Data migration appliance that works inside a CouchDB
 * [Genomu](https://github.com/genomu/genomu) - A concurrency-oriented K/V database
 
+### Docs
+
+* [ExDoc](https://github.com/elixir-lang/ex_doc) - Generates documentation for your Elixir projects
+
+### Finance
+
+* [Bitcoin Arbitrage](https://github.com/ekosz/bitcoin_arbitrage) - An application for finding arbitrage opportunities in Bitcoin markets. 
+
 ### OTP-related
 
 * [ExLager](https://github.com/khia/exlager) — Basho's [Lager](https://github.com/basho/lager) binding for Elixir
@@ -33,7 +41,3 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 * [comptool.tf](https://github.com/nickmeharry/comptool.tf) - A webapp for competitive TF2 tools
 * [Dynamo](https://github.com/elixir-lang/dynamo) — An in-progress web framework for Elixir
-
-### Finance
-
-* [Bitcoin Arbitrage](https://github.com/ekosz/bitcoin_arbitrage) - An application for finding arbitrage opportunities in Bitcoin markets. 
