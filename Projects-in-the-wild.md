@@ -40,7 +40,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 ### Version Management Tool
 
 * [exenv](https://github.com/mururu/exenv) - A version management tool for Elixir inspired by [rbenv](https://github.com/sstephenson/rbenv/) 
-* [elixir-build](https://github.com/mururu/elixir-build) - Am exenv plugin to compile and install Elixir inspired by [ruby-build](https://github.com/sstephenson/ruby-build)
+* [elixir-build](https://github.com/mururu/elixir-build) - An exenv plugin to compile and install Elixir inspired by [ruby-build](https://github.com/sstephenson/ruby-build)
 
 ### Web
 
