@@ -37,6 +37,11 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 * [exmsgpack](https://github.com/yrashk/exmsgpack) - Message Pack bindings for Elixir
 
+### Version Management Tool
+
+* [exenv](https://github.com/mururu/exenv) - A version management tool for Elixir inspired by [rbenv](https://github.com/sstephenson/rbenv/) 
+* [elixir-build](https://github.com/mururu/elixir-build) - Am exenv plugin to compile and install Elixir inspired by [ruby-build](https://github.com/sstephenson/ruby-build)
+
 ### Web
 
 * [comptool.tf](https://github.com/nickmeharry/comptool.tf) - A webapp for competitive TF2 tools
