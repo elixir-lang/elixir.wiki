@@ -35,6 +35,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 ### Net/APIs
 
 * [Tirexs](https://github.com/datahogs/tirexs) - A DSL convenience for the ElasticSearch search engine
+* [socket](https://github.com/meh/elixir-socket) - wrapper around the various `gen_*` socket modules (also implements websockets)
 
 ### Serialization
 
