@@ -12,6 +12,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 * [Couch Normalize](https://github.com/datahogs/couch_normalizer) - Data migration appliance that works inside a CouchDB
 * [Genomu](https://github.com/genomu/genomu) - A concurrency-oriented K/V database
+* [amnesia](https://github.com/meh/amnesia) - a complete mnesia wrapper
 
 ### Docs
 
@@ -20,6 +21,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 ### Finance
 
 * [Bitcoin Arbitrage](https://github.com/ekosz/bitcoin_arbitrage) - An application for finding arbitrage opportunities in Bitcoin markets. 
+* [decimex](https://github.com/meh/decimex) - [decimal](https://github.com/tim/erlang-decimal) wrapper
 
 ### OTP-related
 
@@ -28,6 +30,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [ExActor](https://github.com/sasa1977/exactor) — Helpers for easier implementation of actors in Elixir
 * [Lagerex](https://github.com/yrashk/lagerex) — Minimalistic Basho's [Lager](https://github.com/basho/lager) binding for Elixir (logging)
 * [Properex](https://github.com/yrashk/properex) — Basic [PropEr](https://github.com/manopapad/proper) harness for Elixir
+* [exts](https://github.com/meh/exts) - an ETS wrapper which also provides a Dict
 
 ### Net/APIs
 
@@ -46,3 +49,8 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 * [comptool.tf](https://github.com/nickmeharry/comptool.tf) - A webapp for competitive TF2 tools
 * [Dynamo](https://github.com/elixir-lang/dynamo) — An in-progress web framework for Elixir
+
+### Misc
+
+* [finalizer](https://github.com/meh/elixir-finalier) - a wrapper around [resource](https://github.com/tonyrog/resource)
+* [managed_process](https://github.com/meh/elixir-managed_process) - garbage collected processes
