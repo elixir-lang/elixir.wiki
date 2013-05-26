@@ -53,5 +53,5 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 ### Misc
 
-* [finalizer](https://github.com/meh/elixir-finalier) - a wrapper around [resource](https://github.com/tonyrog/resource)
+* [finalizer](https://github.com/meh/elixir-finalizer) - a wrapper around [resource](https://github.com/tonyrog/resource)
 * [managed_process](https://github.com/meh/elixir-managed_process) - garbage collected processes
