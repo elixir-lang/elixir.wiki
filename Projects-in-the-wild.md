@@ -55,3 +55,4 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 * [finalizer](https://github.com/meh/elixir-finalizer) - a wrapper around [resource](https://github.com/tonyrog/resource)
 * [managed_process](https://github.com/meh/elixir-managed_process) - garbage collected processes
+* [nested](https://github.com/jeremyjh/nested) - a small library to ease manipulation of nested data structures; based on Clojure's assoc-in/update-in functions. 
