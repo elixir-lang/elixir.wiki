@@ -1,6 +1,6 @@
 ### 1. What are the main problem domains Elixir is suitable for?
 
-In short: data processing, network related tasks (from raw sockets to web servers and frameworks), writing reliable, distributed, and highly available software.
+In short: data processing, network related tasks (from plain sockets to web servers and frameworks), writing reliable, distributed, and highly available software.
 
 ### 2. Can Elixir be used to write programs that rely heavily on fast numerical computations?
 
