@@ -1,8 +1,8 @@
-## 1. What are the main problem domains Elixir is suitable for?
+### 1. What are the main problem domains Elixir is suitable for?
 
 In short: data processing, network related tasks (from raw sockets to web servers and frameworks), writing reliable, distributed, and highly available software.
 
-## 2. Can Elixir be used to write programs that rely heavily on fast numerical computations?
+### 2. Can Elixir be used to write programs that rely heavily on fast numerical computations?
 
 Elixir will most likely show worse performance compared to a compiled imperative language when performing a strictly sequential (CPU) or uniformly parallel (GPU) computation. However, there are lots of use-cases where Erlang's concurrency features (that Elixir takes full advantage of) might be put to good use in mathematical computation contexts.
 
