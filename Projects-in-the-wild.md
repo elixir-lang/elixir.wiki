@@ -36,6 +36,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 * [Tirexs](https://github.com/datahogs/tirexs) - A DSL convenience for the ElasticSearch search engine
 * [socket](https://github.com/meh/elixir-socket) - wrapper around the various `gen_*` socket modules (also implements websockets)
+* [BertrpcEx](https://github.com/edgurgel/bertrpcex) - A pool of BERT-RPC clients
 
 ### Serialization
 
