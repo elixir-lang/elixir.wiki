@@ -45,7 +45,6 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 ### Testing
 
 * [Amrita](https://github.com/josephwilk/amrita)
-* [ExUnit](http://elixir-lang.org/getting_started/ex_unit/1.html)
 
 ### Version Management Tool
 
