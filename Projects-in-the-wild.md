@@ -42,6 +42,11 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 * [exmsgpack](https://github.com/yrashk/exmsgpack) - Message Pack bindings for Elixir
 
+### Testing
+
+* [Amrita](https://github.com/josephwilk/amrita)
+* [ExUnit](http://elixir-lang.org/getting_started/ex_unit/1.html)
+
 ### Version Management Tool
 
 * [exenv](https://github.com/mururu/exenv) - A version management tool for Elixir inspired by [rbenv](https://github.com/sstephenson/rbenv/) 
