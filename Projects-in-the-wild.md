@@ -39,6 +39,10 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Lagerex](https://github.com/yrashk/lagerex) — Minimalistic Basho's [Lager](https://github.com/basho/lager) binding for Elixir (logging)
 * [Properex](https://github.com/yrashk/properex) — Basic [PropEr](https://github.com/manopapad/proper) harness for Elixir
 
+### Programming Languages
+
+* [Flect](https://github.com/lycus/flect) - A pragmatic, functional systems programming language (compiler and related tooling implemented in Elixir)
+
 ### Serialization
 
 * [bertex](https://github.com/edgurgel/bertex) - Elixir BERT encoder/decoder
