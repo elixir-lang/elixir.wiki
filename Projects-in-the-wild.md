@@ -42,6 +42,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 ### Serialization
 
 * [exmsgpack](https://github.com/yrashk/exmsgpack) - Message Pack bindings for Elixir
+* [bertex](https://github.com/edgurgel/bertex) - Elixir BERT encoder/decoder
 
 ### Testing
 
