@@ -7,6 +7,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 ### Build tools
 
 * [rebar_elixir_plugin](https://github.com/yrashk/rebar_elixir_plugin) — Elixir plugin for [rebar](https://github.com/basho/rebar)
+* [protobuff compiler](https://github.com/taybin/mix_protobuffs) - Protocol Buffer plugin for mix.
 
 ### Databases
 
