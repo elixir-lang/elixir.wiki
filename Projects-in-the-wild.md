@@ -4,16 +4,16 @@ The only requirement for adding new projects is that such projects contain a REA
 
 When adding a new entry, keep them in alphabetic order under its respective category. Also if you are adding a "library", consider pushing it to [expm.co](http://expm.co) where you can find a wider range of projects in Erlang and Elixir.
 
-### Build tools
+### Build Tools
 
-* [rebar_elixir_plugin](https://github.com/yrashk/rebar_elixir_plugin) — Elixir plugin for [rebar](https://github.com/basho/rebar)
 * [protobuff compiler](https://github.com/taybin/mix_protobuffs) - Protocol Buffer plugin for mix.
+* [rebar_elixir_plugin](https://github.com/yrashk/rebar_elixir_plugin) — Elixir plugin for [rebar](https://github.com/basho/rebar)
 
 ### Databases
 
+* [amnesia](https://github.com/meh/amnesia) - a complete mnesia wrapper
 * [Couch Normalize](https://github.com/datahogs/couch_normalizer) - Data migration appliance that works inside a CouchDB
 * [Genomu](https://github.com/genomu/genomu) - A concurrency-oriented K/V database
-* [amnesia](https://github.com/meh/amnesia) - a complete mnesia wrapper
 
 ### Docs
 
@@ -24,34 +24,34 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Bitcoin Arbitrage](https://github.com/ekosz/bitcoin_arbitrage) - An application for finding arbitrage opportunities in Bitcoin markets. 
 * [decimex](https://github.com/meh/decimex) - [decimal](https://github.com/tim/erlang-decimal) wrapper
 
-### OTP-related
-
-* [ExLager](https://github.com/khia/exlager) — Basho's [Lager](https://github.com/basho/lager) binding for Elixir
-* [GenX](https://github.com/yrashk/genx) — Elixir-style library for most important OTP functionality
-* [ExActor](https://github.com/sasa1977/exactor) — Helpers for easier implementation of actors in Elixir
-* [Lagerex](https://github.com/yrashk/lagerex) — Minimalistic Basho's [Lager](https://github.com/basho/lager) binding for Elixir (logging)
-* [Properex](https://github.com/yrashk/properex) — Basic [PropEr](https://github.com/manopapad/proper) harness for Elixir
-* [exts](https://github.com/meh/exts) - an ETS wrapper which also provides a Dict
-
 ### Net/APIs
 
-* [Tirexs](https://github.com/datahogs/tirexs) - A DSL convenience for the ElasticSearch search engine
-* [socket](https://github.com/meh/elixir-socket) - wrapper around the various `gen_*` socket modules (also implements websockets)
 * [BertrpcEx](https://github.com/edgurgel/bertrpcex) - A pool of BERT-RPC clients
+* [socket](https://github.com/meh/elixir-socket) - wrapper around the various `gen_*` socket modules (also implements websockets)
+* [Tirexs](https://github.com/datahogs/tirexs) - A DSL convenience for the ElasticSearch search engine
+
+### OTP-related
+
+* [exts](https://github.com/meh/exts) - an ETS wrapper which also provides a Dict
+* [ExActor](https://github.com/sasa1977/exactor) — Helpers for easier implementation of actors in Elixir
+* [ExLager](https://github.com/khia/exlager) — Basho's [Lager](https://github.com/basho/lager) binding for Elixir
+* [GenX](https://github.com/yrashk/genx) — Elixir-style library for most important OTP functionality
+* [Lagerex](https://github.com/yrashk/lagerex) — Minimalistic Basho's [Lager](https://github.com/basho/lager) binding for Elixir (logging)
+* [Properex](https://github.com/yrashk/properex) — Basic [PropEr](https://github.com/manopapad/proper) harness for Elixir
 
 ### Serialization
 
-* [exmsgpack](https://github.com/yrashk/exmsgpack) - Message Pack bindings for Elixir
 * [bertex](https://github.com/edgurgel/bertex) - Elixir BERT encoder/decoder
+* [exmsgpack](https://github.com/yrashk/exmsgpack) - Message Pack bindings for Elixir
 
 ### Testing
 
 * [Amrita](https://github.com/josephwilk/amrita)
 
-### Version Management Tool
+### Version Management Tools
 
-* [exenv](https://github.com/mururu/exenv) - A version management tool for Elixir inspired by [rbenv](https://github.com/sstephenson/rbenv/) 
 * [elixir-build](https://github.com/mururu/elixir-build) - An exenv plugin to compile and install Elixir inspired by [ruby-build](https://github.com/sstephenson/ruby-build)
+* [exenv](https://github.com/mururu/exenv) - A version management tool for Elixir inspired by [rbenv](https://github.com/sstephenson/rbenv/) 
 
 ### Web
 
@@ -59,7 +59,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Dynamo](https://github.com/elixir-lang/dynamo) — An in-progress web framework for Elixir
 * [Poxa](https://github.com/edgurgel/poxa) - Open Pusher server implementation compatible with Pusher libraries.
 
-### Misc
+### Miscellaneous
 
 * [finalizer](https://github.com/meh/elixir-finalizer) - a wrapper around [resource](https://github.com/tonyrog/resource)
 * [managed_process](https://github.com/meh/elixir-managed_process) - garbage collected processes
