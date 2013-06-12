@@ -13,6 +13,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 * [amnesia](https://github.com/meh/amnesia) - a complete mnesia wrapper
 * [Couch Normalize](https://github.com/datahogs/couch_normalizer) - Data migration appliance that works inside a CouchDB
+* [Couch Gears](https://github.com/datahogs/couch_gears) - An in-progress framework for adding custom behavior  to CouchDB
 * [Genomu](https://github.com/genomu/genomu) - A concurrency-oriented K/V database
 
 ### Docs
