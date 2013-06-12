@@ -51,7 +51,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 ### Testing
 
-* [Amrita](https://github.com/josephwilk/amrita)
+* [Amrita](http://amrita.io) - Polite testing framework.
 
 ### Version Management Tools
 
