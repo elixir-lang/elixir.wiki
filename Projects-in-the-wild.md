@@ -52,6 +52,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 ### Testing
 
 * [Amrita](http://amrita.io) - Polite testing framework.
+* [dialyxir](https://github.com/jeremyjh/dialyxir) - Mix tasks to simplify use of [Dialyzer](http://www.erlang.org/doc/man/dialyzer.html).
 
 ### Version Management Tools
 
