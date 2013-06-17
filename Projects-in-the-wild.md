@@ -64,6 +64,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [comptool.tf](https://github.com/nickmeharry/comptool.tf) - A webapp for competitive TF2 tools
 * [Dynamo](https://github.com/elixir-lang/dynamo) — An in-progress web framework for Elixir
 * [Poxa](https://github.com/edgurgel/poxa) - Open Pusher server implementation compatible with Pusher libraries.
+* [Cowboy with Elixir](https://github.com/extend/cowboy/tree/master/examples/elixir_hello_world) - This is an example of running [Cowboy](https://github.com/extend/cowboy) with Elixir.
 
 ### Miscellaneous
 
