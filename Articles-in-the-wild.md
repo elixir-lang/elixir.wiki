@@ -2,7 +2,15 @@ In this page we keep links to articles people have written about Elixir.
 
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
+### Jun/2013
+
+* [Elixir for the Lazy Impatient and Busy: Part 2 |> Processes 101](http://benjamintanweihao.github.io/blog/2013/06/25/elixir-for-the-lazy-impatient-and-busy-part-2-processes-101/)
+* [Elixir for the Lazy, Impatient and Busy: Part 1 |> Lists and Recursion](http://benjamintanweihao.github.io/blog/2013/06/13/elixir-for-the-lazy-impatient-and-busy-lists-and-recursion/)
+* [Elixir: It's Not About Syntax](http://devintorr.es/blog/2013/06/11/elixir-its-not-about-syntax/)
+* [Elixir is for programmers](https://peepcode.com/blog/2013/elixir-is-for-programmers)
+
 ### May/2013
+* [A Week with Elixir by Joe Armstrong](http://joearms.github.io/2013/05/31/a-week-with-elixir.html)
 * [Working with immutable data](http://www.theerlangelist.com/2013/05/working-with-immutable-data.html)
 * [Interview with Yurii Rashkovskii on Elixir](http://www.theerlangelist.com/2013/04/interview-with-yurii-rashkovskii.html)
 
