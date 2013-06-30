@@ -33,6 +33,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 ### OTP-related
 
+* [ex2ms](https://github.com/ericmj/ex2ms) - `:ets.fun2ms` for Elixir, translate functions to match specifications
 * [exts](https://github.com/meh/exts) - an ETS wrapper which also provides a Dict
 * [ExActor](https://github.com/sasa1977/exactor) — Helpers for easier implementation of actors in Elixir
 * [ExLager](https://github.com/khia/exlager) — Basho's [Lager](https://github.com/basho/lager) binding for Elixir
