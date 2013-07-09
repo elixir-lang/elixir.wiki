@@ -66,6 +66,8 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Dynamo](https://github.com/elixir-lang/dynamo) — An in-progress web framework for Elixir
 * [Poxa](https://github.com/edgurgel/poxa) - Open Pusher server implementation compatible with Pusher libraries.
 * [Cowboy with Elixir](https://github.com/extend/cowboy/tree/master/examples/elixir_hello_world) - This is an example of running [Cowboy](https://github.com/extend/cowboy) with Elixir.
+* [cauldron](https://github.com/meh/cauldron) - a web server in Elixir
+* [urna](https://github.com/meh/urna) - a REST DSL for cauldron
 
 ### Miscellaneous
 
