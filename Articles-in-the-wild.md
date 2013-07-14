@@ -2,6 +2,11 @@ In this page we keep links to articles people have written about Elixir.
 
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
+### Jul/2013
+
+* [Elixir for the Lazy Impatient and Busy: Part 4 |> Processes 103](http://benjamintanweihao.github.io/blog/2013/07/13/elixir-for-the-lazy-impatient-and-busy-part-4-processes-101/)
+* [Elixir for the Lazy Impatient and Busy: Part 3 |> Processes 102](http://benjamintanweihao.github.io/blog/2013/07/04/elixir-for-the-lazy-impatient-and-busy-part-3-processes-101/)
+
 ### Jun/2013
 
 * [Elixir for the Lazy Impatient and Busy: Part 2 |> Processes 101](http://benjamintanweihao.github.io/blog/2013/06/25/elixir-for-the-lazy-impatient-and-busy-part-2-processes-101/)
