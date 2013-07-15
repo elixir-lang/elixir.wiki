@@ -49,6 +49,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 * [bertex](https://github.com/edgurgel/bertex) - Elixir BERT encoder/decoder
 * [exmsgpack](https://github.com/yrashk/exmsgpack) - Message Pack bindings for Elixir
+* [elixir-json](https://github.com/cblage/elixir-json) - JSON encoder and (eventually) decoder
 
 ### Testing
 
