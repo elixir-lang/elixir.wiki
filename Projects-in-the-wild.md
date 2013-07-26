@@ -44,6 +44,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 ### Programming Languages
 
 * [Flect](https://github.com/lycus/flect) - A pragmatic, functional systems programming language (compiler and related tooling implemented in Elixir)
+* [Lisir](https://github.com/mrshankly/lisir) - A simple lisp interpreter
 
 ### Serialization
 
