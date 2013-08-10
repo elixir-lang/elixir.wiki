@@ -6,6 +6,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 ### Build Tools
 
+* [ExMake](https://github.com/lycus/exmake) - A modern Make-style build tool with Elixir scripting.
 * [protobuff compiler](https://github.com/taybin/mix_protobuffs) - Protocol Buffer plugin for mix.
 * [rebar_elixir_plugin](https://github.com/yrashk/rebar_elixir_plugin) — Elixir plugin for [rebar](https://github.com/basho/rebar)
 
