@@ -17,6 +17,6 @@ Here are a few resources on the subject that describe technical computing in Erl
 
 Install erlang from a precompiled bottle using `brew install https://gist.github.com/AlexanderEkdahl/6126022/raw/erlang.rb`
 
-### 4. "How do I start a shell (IEx) with my project and all its dependencies loaded and started?
+### 4. How do I start a shell (IEx) with my project and all its dependencies loaded and started?
 
 `iex -S mix` inside your project's directory.
