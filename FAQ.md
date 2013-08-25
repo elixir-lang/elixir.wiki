@@ -16,3 +16,7 @@ Here are a few resources on the subject that describe technical computing in Erl
 ### 3. `brew install erlang-r16` fails on 2013 Macbook Air or Mavericks?
 
 Install erlang from a precompiled bottle using `brew install https://gist.github.com/AlexanderEkdahl/6126022/raw/erlang.rb`
+
+### 4. How do I load the configuration from mix.exs (including dependencies) in IEx?
+
+`iex -S mix` inside your project's directory.
