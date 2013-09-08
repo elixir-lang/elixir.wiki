@@ -29,12 +29,13 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 ### Net/APIs
 
 * [BertrpcEx](https://github.com/edgurgel/bertrpcex) - A pool of BERT-RPC clients
+* [reagent](https://github.com/meh/reagent) - an acceptor pool like ranch, but more Elixirish
 * [socket](https://github.com/meh/elixir-socket) - wrapper around the various `gen_*` socket modules (also implements websockets)
 * [Tirexs](https://github.com/datahogs/tirexs) - A DSL convenience for managing the ElasticSearch related stuff such as indexes/mappings/facets and so on
-* [reagent](https://github.com/meh/reagent) - an acceptor pool like ranch, but more Elixirish
 
 ### OTP-related
 
+* [derp](https://github.com/meh/derp) - Elixir aware TTY error_logger
 * [ex2ms](https://github.com/ericmj/ex2ms) - `:ets.fun2ms` for Elixir, translate functions to match specifications
 * [exts](https://github.com/meh/exts) - an ETS wrapper which also provides a Dict
 * [ExActor](https://github.com/sasa1977/exactor) — Helpers for easier implementation of actors in Elixir
@@ -42,7 +43,6 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [GenX](https://github.com/yrashk/genx) — Elixir-style library for most important OTP functionality
 * [Lagerex](https://github.com/yrashk/lagerex) — Minimalistic Basho's [Lager](https://github.com/basho/lager) binding for Elixir (logging)
 * [Properex](https://github.com/yrashk/properex) — Basic [PropEr](https://github.com/manopapad/proper) harness for Elixir
-* [derp](https://github.com/meh/derp) - Elixir aware TTY error_logger
 
 ### Programming Languages
 
@@ -68,19 +68,18 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 ### Web
 
+* [cauldron](https://github.com/meh/cauldron) - a web server in Elixir
+* [Cowboy with Elixir](https://github.com/extend/cowboy/tree/master/examples/elixir_hello_world) - This is an example of running [Cowboy](https://github.com/extend/cowboy) with Elixir.
 * [comptool.tf](https://github.com/nickmeharry/comptool.tf) - A webapp for competitive TF2 tools
 * [Dynamo](https://github.com/elixir-lang/dynamo) — An in-progress web framework for Elixir
 * [Poxa](https://github.com/edgurgel/poxa) - Open Pusher server implementation compatible with Pusher libraries.
-* [Cowboy with Elixir](https://github.com/extend/cowboy/tree/master/examples/elixir_hello_world) - This is an example of running [Cowboy](https://github.com/extend/cowboy) with Elixir.
-* [cauldron](https://github.com/meh/cauldron) - a web server in Elixir
 * [tryelixir](https://github.com/tryelixir/tryelixir) - a webapp to help expose Elixir to new users (uses [Dynamo](https://github.com/elixir-lang/dynamo))
 * [urna](https://github.com/meh/urna) - a REST DSL for cauldron
 
 ### Miscellaneous
 
-* [finalizer](https://github.com/meh/elixir-finalizer) - a wrapper around [resource](https://github.com/tonyrog/resource)
+* [datastructures](https://github.com/meh/elixir-datastructures) - sane protocols, implementations and wrappers for various datastructures
+* [exquisite](https://github.com/meh/exquisite) - query language to generate match_specs, useful for mnesia, ets and dets* [finalizer](https://github.com/meh/elixir-finalizer) - a wrapper around [resource](https://github.com/tonyrog/resource)
 * [managed_process](https://github.com/meh/elixir-managed_process) - garbage collected processes
 * [nested](https://github.com/jeremyjh/nested) - a small library to ease manipulation of nested data structures; based on Clojure's assoc-in/update-in functions.
 * [mambo](https://github.com/mrshankly/mambo) - extensible irc-style teamspeak 3 bot
-* [datastructures](https://github.com/meh/elixir-datastructures) - sane protocols, implementations and wrappers for various datastructures
-* [exquisite](https://github.com/meh/exquisite) - query language to generate match_specs, useful for mnesia, ets and dets
