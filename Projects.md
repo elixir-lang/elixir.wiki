@@ -31,6 +31,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [BertrpcEx](https://github.com/edgurgel/bertrpcex) - A pool of BERT-RPC clients
 * [socket](https://github.com/meh/elixir-socket) - wrapper around the various `gen_*` socket modules (also implements websockets)
 * [Tirexs](https://github.com/datahogs/tirexs) - A DSL convenience for managing the ElasticSearch related stuff such as indexes/mappings/facets and so on
+* [reagent](https://github.com/meh/reagent) - an acceptor pool like ranch, but more Elixirish
 
 ### OTP-related
 
