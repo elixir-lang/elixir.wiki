@@ -83,3 +83,4 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [nested](https://github.com/jeremyjh/nested) - a small library to ease manipulation of nested data structures; based on Clojure's assoc-in/update-in functions.
 * [mambo](https://github.com/mrshankly/mambo) - extensible irc-style teamspeak 3 bot
 * [datastructures](https://github.com/meh/elixir-datastructures) - sane protocols, implementations and wrappers for various datastructures
+* [exquisite](https://github.com/meh/exquisite) - query language to generate match_specs, useful for mnesia, ets and dets
