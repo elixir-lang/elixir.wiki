@@ -4,7 +4,7 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 
 ### Sep/2013
 
-* [Elixir's Enumerable](http://pminten.github.io/elixir/2013/09/05/elixirs-enumerable/)
+* [Elixir's Enumerable](http://pminten.github.io/blog/2013/09/05/elixirs-enumerable/)
 
 ### Aug/2013
 
