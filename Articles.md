@@ -4,6 +4,7 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 
 ### Sep/2013
 
+* [Elixir Patterns: Mixins](http://pminten.github.io/blog/2013/09/11/elixir-patterns-mixins/)
 * [Elixir's Enumerable](http://pminten.github.io/blog/2013/09/05/elixirs-enumerable/)
 
 ### Aug/2013
