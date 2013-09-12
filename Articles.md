@@ -14,6 +14,7 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 
 ### Jul/2013
 
+* [Sets in Elixir](http://blog.josephwilk.net/elixir/sets-in-elixir.html)
 * [Elixir for the Lazy Impatient and Busy: Part 4 |> Processes 103](http://benjamintanweihao.github.io/blog/2013/07/13/elixir-for-the-lazy-impatient-and-busy-part-4-processes-101/)
 * [Elixir for the Lazy Impatient and Busy: Part 3 |> Processes 102](http://benjamintanweihao.github.io/blog/2013/07/04/elixir-for-the-lazy-impatient-and-busy-part-3-processes-101/)
 
