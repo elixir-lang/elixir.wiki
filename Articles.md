@@ -4,6 +4,7 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 
 ### Sep/2013
 
+* [Elixir Patterns: Abstract Data Structures](http://pminten.github.io/blog/2013/09/12/elixir-patterns-abstract-data-structures/)
 * [Elixir Patterns: Mixins](http://pminten.github.io/blog/2013/09/11/elixir-patterns-mixins/)
 * [Elixir's Enumerable](http://pminten.github.io/blog/2013/09/05/elixirs-enumerable/)
 
