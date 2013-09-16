@@ -75,6 +75,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Poxa](https://github.com/edgurgel/poxa) - Open Pusher server implementation compatible with Pusher libraries.
 * [tryelixir](https://github.com/tryelixir/tryelixir) - a webapp to help expose Elixir to new users (uses [Dynamo](https://github.com/elixir-lang/dynamo))
 * [urna](https://github.com/meh/urna) - a REST DSL for cauldron
+* [Weber](https://github.com/0xAX/weber) - MVC Web framework for Elixir
 
 ### Miscellaneous
 
