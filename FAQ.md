@@ -16,3 +16,24 @@ Here are a few resources on the subject that describe technical computing in Erl
 ### 3. How do I start a shell (IEx) with my project and all its dependencies loaded and started?
 
 `iex -S mix` inside your project's directory.
+
+### 4. Why is my list of integers is printed as a string?
+
+For example,
+
+```
+iex(1)> [27, 35, 51]
+'\e#3'
+```
+
+Pretty-printing of lists is done by using Erlang's native function, it is designed to print lists as strings when all elements of the list are valid ASCII codes.
+
+You can avoid this by appending 0 to your list, or by using `:io.format`:
+
+```
+iex(2)> [27, 35, 51] ++ [0]
+[27, 35, 51, 0]
+
+iex(3)> :io.format('~w~n', [[27,35,51]])
+[27,35,51]
+```
