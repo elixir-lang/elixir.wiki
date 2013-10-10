@@ -17,7 +17,7 @@ Here are a few resources on the subject that describe technical computing in Erl
 
 `iex -S mix` inside your project's directory.
 
-### 4. Why is my list of integers is printed as a string?
+### 4. Why is my list of integers printed as a string?
 
 For example,
 
