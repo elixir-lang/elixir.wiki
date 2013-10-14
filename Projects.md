@@ -7,6 +7,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 ### Build Tools
 
 * [ExMake](https://github.com/lycus/exmake) - A modern Make-style build tool with Elixir scripting.
+* [protobuff](https://github.com/azukiapp/elixir-protobuf) - Defines records of a .proto file.
 * [protobuff compiler](https://github.com/taybin/mix_protobuffs) - Protocol Buffer plugin for mix.
 * [rebar_elixir_plugin](https://github.com/yrashk/rebar_elixir_plugin) — Elixir plugin for [rebar](https://github.com/basho/rebar)
 
@@ -17,6 +18,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Couch Gears](https://github.com/datahogs/couch_gears) - An in-progress framework for adding custom behavior  to CouchDB
 * [Genomu](https://github.com/genomu/genomu) - A concurrency-oriented K/V database
 * [Postgrex](https://github.com/ericmj/postgrex) - PostgreSQL driver
+* [Rethinkdb](https://github.com/azukiapp/elixir-rethinkdb) - Rethinkdb driver
 
 ### Docs
 
