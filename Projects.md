@@ -16,6 +16,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Couch Normalize](https://github.com/datahogs/couch_normalizer) - Data migration appliance that works inside a CouchDB
 * [Couch Gears](https://github.com/datahogs/couch_gears) - An in-progress framework for adding custom behavior  to CouchDB
 * [Genomu](https://github.com/genomu/genomu) - A concurrency-oriented K/V database
+* [Postgrex](https://github.com/ericmj/postgrex) - PostgreSQL driver
 
 ### Docs
 
