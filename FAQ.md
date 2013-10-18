@@ -26,7 +26,7 @@ iex(1)> [27, 35, 51]
 '\e#3'
 ```
 
-Pretty-printing of lists is done by using Erlang's native function, it is designed to print lists as strings when all elements of the list are valid ASCII codes.
+Pretty-printing of lists is done by using Erlang's native function. It is designed to print lists as strings when all elements of the list are valid ASCII codes.
 
 You can avoid this by appending 0 to your list, or by using `:io.format`:
 
