@@ -1,4 +1,4 @@
-On this page, we will keep a list of projects built with Elixir. You will find not only "libraries", that other developers can use in their existing applications, but also sample "applications", that other developers can read, use and study to learn more about Elixir.
+On this page, we will keep a list of projects built with Elixir. You will find not only "libraries" that other developers can use in their existing applications, but also sample "applications" that other developers can read, use, and study to learn more about Elixir.
 
 The only requirement for adding new projects is that such projects contain a README page with installation instructions and examples. We recommend for those projects to be well documented and tested too, which helps code reusability in the community!
 
@@ -6,16 +6,16 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 ### Build Tools
 
-* [ExMake](https://github.com/lycus/exmake) - A modern Make-style build tool with Elixir scripting.
-* [protobuff](https://github.com/azukiapp/elixir-protobuf) - Defines records of a .proto file.
-* [protobuff compiler](https://github.com/taybin/mix_protobuffs) - Protocol Buffer plugin for mix.
+* [ExMake](https://github.com/lycus/exmake) - A modern Make-style build tool with Elixir scripting
+* [protobuff](https://github.com/azukiapp/elixir-protobuf) - Defines records of a .proto file
+* [protobuff compiler](https://github.com/taybin/mix_protobuffs) - Protocol Buffer plugin for mix
 * [rebar_elixir_plugin](https://github.com/yrashk/rebar_elixir_plugin) — Elixir plugin for [rebar](https://github.com/basho/rebar)
 
 ### Databases
 
 * [amnesia](https://github.com/meh/amnesia) - a complete mnesia wrapper
 * [Couch Normalize](https://github.com/datahogs/couch_normalizer) - Data migration appliance that works inside a CouchDB
-* [Couch Gears](https://github.com/datahogs/couch_gears) - An in-progress framework for adding custom behavior  to CouchDB
+* [Couch Gears](https://github.com/datahogs/couch_gears) - An in-progress framework for adding custom behavior to CouchDB
 * [Genomu](https://github.com/genomu/genomu) - A concurrency-oriented K/V database
 * [Postgrex](https://github.com/ericmj/postgrex) - PostgreSQL driver
 * [Rethinkdb](https://github.com/azukiapp/elixir-rethinkdb) - Rethinkdb driver
@@ -26,7 +26,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 ### Finance
 
-* [Bitcoin Arbitrage](https://github.com/ekosz/bitcoin_arbitrage) - An application for finding arbitrage opportunities in Bitcoin markets. 
+* [Bitcoin Arbitrage](https://github.com/ekosz/bitcoin_arbitrage) - An application for finding arbitrage opportunities in Bitcoin markets
 * [decimex](https://github.com/meh/decimex) - [decimal](https://github.com/tim/erlang-decimal) wrapper
 
 ### Net/APIs
@@ -61,8 +61,8 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 ### Testing
 
-* [Amrita](http://amrita.io) - Polite testing framework.
-* [dialyxir](https://github.com/jeremyjh/dialyxir) - Mix tasks to simplify use of [Dialyzer](http://www.erlang.org/doc/man/dialyzer.html).
+* [Amrita](http://amrita.io) - Polite testing framework
+* [dialyxir](https://github.com/jeremyjh/dialyxir) - Mix tasks to simplify use of [Dialyzer](http://www.erlang.org/doc/man/dialyzer.html)
 
 ### Version Management Tools
 
@@ -76,7 +76,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [comptool.tf](https://github.com/nickmeharry/comptool.tf) - A webapp for competitive TF2 tools
 * [Dynamo](https://github.com/elixir-lang/dynamo) — An in-progress web framework for Elixir
 * [Exboard](https://github.com/mrshankly/exboard) - A FEN viewer made with Elixir and Dynamo
-* [Poxa](https://github.com/edgurgel/poxa) - Open Pusher server implementation compatible with Pusher libraries.
+* [Poxa](https://github.com/edgurgel/poxa) - Open Pusher server implementation compatible with Pusher libraries
 * [tryelixir](https://github.com/tryelixir/tryelixir) - a webapp to help expose Elixir to new users (uses [Dynamo](https://github.com/elixir-lang/dynamo))
 * [urna](https://github.com/meh/urna) - a REST DSL for cauldron
 * [Weber](https://github.com/0xAX/weber) - MVC Web framework for Elixir
