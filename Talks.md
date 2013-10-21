@@ -8,30 +8,30 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 * Elixir, Erlang, and Cucumberl (Cukeup NYC) [video not available] [[slides](http://skillsmatter.com/podcast/design-architecture/elixir-erlang-and-cucumberl)]
 
-Ian Dees presents Cucumberl, a new port of Ruby's Cucumber testing framework for Elixir.
+  Ian Dees presents Cucumberl, a new port of Ruby's Cucumber testing framework for Elixir.
 
 ### July/2013
 
 * Elixir: Power of Erlang, Joy of Ruby (Lone Star Ruby Conference) [[video](http://confreaks.com/videos/2591-lonestarruby2013-elixir-power-of-erlang-joy-of-ruby)][slides]
 
-Dave Thomas offers up an introduction to Elixir.
+  Dave Thomas offers up an introduction to Elixir.
 
 
 ### Mar/2013
 
 * Genomu - A concurrency oriented K/V in Elixir (Erlang Factory SF) [[video](http://www.youtube.com/watch?v=ujaoprIKY9M)] [[slides](https://dl.dropbox.com/u/923732/genomu-efsf13/index.html#/)]
 
-Yurii talks about [the Genomu project](http://geno.mu) built on top of Erlang and Elixir
+  Yurii talks about [the Genomu project](http://geno.mu) built on top of Erlang and Elixir
 
 * Introduction to Elixir (Erlang Factory SF) [[video](http://www.youtube.com/watch?v=41PvAPSX0wg)] [[slides](http://www.erlang-factory.com/upload/presentations/736/Elixir-Jos%C3%A9Valim.pdf)]
 
-Focused at an Erlang audience, José Valim talks about the design goals behind Elixir
+  Focused at an Erlang audience, José Valim talks about the design goals behind Elixir
 
 ### Feb/2013
 
 * Erlang metaprogramming with Elixir (Erlang DC 2013) [[video](http://www.confreaks.com/videos/2242-erlangdc2013-erlang-meta-programming-with-elixir)]
 
-Focused at an Erlang audience, Yurii shows how Elixir empowers developers with its metaprogramming capabilities
+  Focused at an Erlang audience, Yurii shows how Elixir empowers developers with its metaprogramming capabilities
 
 ### Nov/2012
 
