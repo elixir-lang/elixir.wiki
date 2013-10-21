@@ -37,17 +37,10 @@ Focused at an Erlang audience, Yurii shows how Elixir empowers developers with i
 
 * Elixir: Modern Programming for the Erlang VM (Oredev) [[video](http://vimeo.com/53221562)]
 
-José Valim, Elixir's creator, talks about the design goals behind Elixir
+  José Valim, Elixir's creator, talks about the design goals behind Elixir
 
 ### Oct/2012
 
 * Erlang metaprogramming with Elixir (Erlang Factory Lite Vancouver 2012) [[video](http://www.youtube.com/watch?v=qCtoqwQ7x5M)] [[slides](http://www.erlang-factory.com/upload/presentations/678/elixir_talk_eflvan12.pdf)]
 
-Focused at an Erlang audience, Yurii shows how Elixir empowers developers with its metaprogramming capabilities
-
-
-### Sept/2011
-
-* Keynote: Writing your own programming language to understand Ruby better (Golden Gate Ruby Conference 2011) [[video](http://confreaks.com/videos/643-gogaruco2011-keynote-writing-your-own-programming-language-to-understand-ruby-better)] [slides]
-
-José Valim describes how writing Elixir led him to understand Ruby better.
+  Focused at an Erlang audience, Yurii shows how Elixir empowers developers with its metaprogramming capabilities
