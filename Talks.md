@@ -1,8 +1,14 @@
-In this page we keep links to talks people have given on Elixir or Elixir related projects.
+In this page we keep links to talks people have given on Elixir or Elixir-related projects.
 
 Links are grouped by Month/YEAR. Feel free to add links to your own talks in the following format:
 
 * Talk name (Event) [link to video] [link to slides]
+
+### Sept/2013
+
+* Elixir, Erlang, and Cucumberl (Cukeup NYC) [video not available] [[slides](http://skillsmatter.com/podcast/design-architecture/elixir-erlang-and-cucumberl)]
+
+Ian Dees presents Cucumberl, a new port of Ruby's Cucumber testing framework for Elixir.
 
 ### Mar/2013
 
@@ -16,9 +22,7 @@ Focused at an Erlang audience, José Valim talks about the design goals behind E
 
 ### Feb/2013
 
-http://www.confreaks.com/videos/2242-erlangdc2013-erlang-meta-programming-with-elixir
-
-* Erlang metaprogramming with Elixir (Erlang DC 2013) [video](http://www.confreaks.com/videos/2242-erlangdc2013-erlang-meta-programming-with-elixir)
+* Erlang metaprogramming with Elixir (Erlang DC 2013) [[video](http://www.confreaks.com/videos/2242-erlangdc2013-erlang-meta-programming-with-elixir)]
 
 Focused at an Erlang audience, Yurii shows how Elixir empowers developers with its metaprogramming capabilities
 
