@@ -4,21 +4,20 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [Elixir Sips](http://elixirsips.com)
 
-A twice-weekly screencast series about Elixir by Josh Adams.  All screencasts are available for $9 a month.  [One free episode is available to all](http://elixirsips.com/episodes/007_dynamo_part_1.html) as a sample.
-
+  A twice-weekly screencast series about Elixir by Josh Adams.  All screencasts are available for $9 a month.  [One free episode is available to all](http://elixirsips.com/episodes/007_dynamo_part_1.html) as a sample.
 
 ##Specific Episodes
 
 Links are grouped by Month/Year. Feel free to add links to additional podcasts.  Please link to the page that has the show notes for that specific episode.
 
-### July/2013
-
-* [The Ruby Rogues #114](http://rubyrogues.com/114-rr-elixir-with-jose-valim/)
-
-José Valim discusses creating a new functional language with Ruby-like syntax
-
 ### October/2013
 
 * [Mostly Erlang #19](http://mostlyerlang.com/2013/10/07/019-elixir-with-jose-valim/)
 
-José Valim appears in a panel discussion with, amongst others, Erlang's co-creator, Joe Armstrong.  They talk about the differences in the two languages and functional programming in general.
+  José Valim appears in a panel discussion with, amongst others, Erlang's co-creator, Joe Armstrong.  They talk about the differences in the two languages and functional programming in general.
+
+### July/2013
+
+* [The Ruby Rogues #114](http://rubyrogues.com/114-rr-elixir-with-jose-valim/)
+
+  José Valim discusses creating a new functional language with Ruby-like syntax
