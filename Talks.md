@@ -10,6 +10,13 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 Ian Dees presents Cucumberl, a new port of Ruby's Cucumber testing framework for Elixir.
 
+### July/2013
+
+* Elixir: Power of Erlang, Joy of Ruby (Lone Star Ruby Conference) [[video](http://confreaks.com/videos/2591-lonestarruby2013-elixir-power-of-erlang-joy-of-ruby)][slides]
+
+Dave Thomas offers up an introduction to Elixir.
+
+
 ### Mar/2013
 
 * Genomu - A concurrency oriented K/V in Elixir (Erlang Factory SF) [[video](http://www.youtube.com/watch?v=ujaoprIKY9M)] [[slides](https://dl.dropbox.com/u/923732/genomu-efsf13/index.html#/)]
@@ -37,3 +44,10 @@ José Valim, Elixir's creator, talks about the design goals behind Elixir
 * Erlang metaprogramming with Elixir (Erlang Factory Lite Vancouver 2012) [[video](http://www.youtube.com/watch?v=qCtoqwQ7x5M)] [[slides](http://www.erlang-factory.com/upload/presentations/678/elixir_talk_eflvan12.pdf)]
 
 Focused at an Erlang audience, Yurii shows how Elixir empowers developers with its metaprogramming capabilities
+
+
+### Sept/2011
+
+* Keynote: Writing your own programming language to understand Ruby better (Golden Gate Ruby Conference 2011) [[video](http://confreaks.com/videos/643-gogaruco2011-keynote-writing-your-own-programming-language-to-understand-ruby-better)] [slides]
+
+José Valim describes how writing Elixir led him to understand Ruby better.
