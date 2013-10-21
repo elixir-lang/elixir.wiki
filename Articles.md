@@ -15,6 +15,7 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 
 ### Aug/2013
 
+* [Two Days with Elixir](http://www.neo.com/2013/08/27/two-days-with-elixir)
 * [Elixir for the Lazy Impatient and Busy: Part 5 |> Streams, Streaming and Dynamo!](http://benjamintanweihao.github.io/blog/2013/08/14/elixir-for-the-lazy-impatient-and-busy-part-5-streams-streaming-dynamo/)
 
 ### Jul/2013
