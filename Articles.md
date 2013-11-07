@@ -2,6 +2,10 @@ In this page we keep links to articles people have written about Elixir.
 
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
+### Nov/2013
+
+* [Elixir – The Love Child of Ruby and Erlang](http://www.sitepoint.com/elixir-love-child-ruby-erlang/)
+
 ### Oct/2013
 
 * [Elixir by Example: The Ring I](http://benjamintanweihao.github.io/blog/2013/10/09/elixir-by-example-ring/)
