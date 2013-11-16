@@ -72,9 +72,9 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 ### Web
 
 * [cauldron](https://github.com/meh/cauldron) - a web server in Elixir
-* [Cowboy with Elixir](https://github.com/extend/cowboy/tree/master/examples/elixir_hello_world) - This is an example of running [Cowboy](https://github.com/extend/cowboy) with Elixir.
 * [comptool.tf](https://github.com/nickmeharry/comptool.tf) - A webapp for competitive TF2 tools
 * [Dynamo](https://github.com/elixir-lang/dynamo) — An in-progress web framework for Elixir
+* [Elixir Cowboy Examples](https://github.com/joshrotenberg/elixir_cowboy_examples) - Elixir analogs of [Cowboy](https://github.com/extend/cowboy) examples.
 * [Exboard](https://github.com/mrshankly/exboard) - A FEN viewer made with Elixir and Dynamo
 * [Poxa](https://github.com/edgurgel/poxa) - Open Pusher server implementation compatible with Pusher libraries
 * [tryelixir](https://github.com/tryelixir/tryelixir) - a webapp to help expose Elixir to new users (uses [Dynamo](https://github.com/elixir-lang/dynamo))
