@@ -4,6 +4,10 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 * Talk name (Event) [link to video] [link to slides]
 
+### Nov/2013
+
+* Hello, Elixir! (Singapore Ruby Brigade Meetup) [video not available][[slides](https://speakerdeck.com/benjamintan/hello-elixir)]
+
 ### Sept/2013
 
 * Elixir, Erlang, and Cucumberl (Cukeup NYC) [video not available] [[slides](http://skillsmatter.com/podcast/design-architecture/elixir-erlang-and-cucumberl)]
