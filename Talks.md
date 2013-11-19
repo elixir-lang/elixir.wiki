@@ -6,7 +6,7 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 ### Nov/2013
 
-* Hello, Elixir! (Singapore Ruby Brigade Meetup) [video not available][[slides](https://speakerdeck.com/benjamintan/hello-elixir)]
+* Hello, Elixir! (Singapore Ruby Brigade Meetup) [[slides](https://speakerdeck.com/benjamintan/hello-elixir)]
 
 ### Sept/2013
 
