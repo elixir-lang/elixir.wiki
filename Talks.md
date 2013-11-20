@@ -14,6 +14,9 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
   Ian Dees presents Cucumberl, a new port of Ruby's Cucumber testing framework for Elixir.
 
+### Aug/2013
+
+* Introducing Elixir (at #kievfprog meetup) [[video in Russian](http://www.youtube.com/watch?v=zF3xy1M6SFk)] [[slides in English](http://alexeisholik.com/elixir-talk/?full#Cover)]
 ### July/2013
 
 * Elixir: Power of Erlang, Joy of Ruby (Lone Star Ruby Conference) [[video](http://confreaks.com/videos/2591-lonestarruby2013-elixir-power-of-erlang-joy-of-ruby)][slides]
