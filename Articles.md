@@ -4,6 +4,7 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 
 ### Nov/2013
 
+* [Elixir File Module Tutorial](http://www.elixirdose.com/file-module/)
 * [Elixir – The Love Child of Ruby and Erlang](http://www.sitepoint.com/elixir-love-child-ruby-erlang/)
 
 ### Oct/2013
