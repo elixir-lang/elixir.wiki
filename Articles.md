@@ -2,8 +2,12 @@ In this page we keep links to articles people have written about Elixir.
 
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
+### Dec/2013
+* [Concurrent and Distributed Programming with Erlang and Elixir: Part 2](http://www.huffingtonpost.com/jose-valim/concurrent-and-distribute_1_b_4373367.html)
+
 ### Nov/2013
 
+* [Concurrent and Distributed Programming with Erlang and Elixir: Part 1](http://www.huffingtonpost.com/jose-valim/concurrent-and-distribute_b_4350533.html)
 * [Elixir File Module Tutorial](http://www.elixirdose.com/file-module/)
 * [Elixir – The Love Child of Ruby and Erlang](http://www.sitepoint.com/elixir-love-child-ruby-erlang/)
 
