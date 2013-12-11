@@ -59,6 +59,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [exmsgpack](https://github.com/yrashk/exmsgpack) - Message Pack bindings for Elixir
 * [elixir-json](https://github.com/cblage/elixir-json) - JSON encoder and (eventually) decoder
 * [jazz](https://github.com/meh/jazz) - JSON encoder/decoder with a nice API
+* [exjson](https://github.com/guedes/exjson) - Encode and decode JSON.
 
 ### Testing
 
