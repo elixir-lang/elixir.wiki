@@ -3,10 +3,13 @@ In this page we keep links to articles people have written about Elixir.
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
 ### Jan/2014
+
 * [Using OTP from Elixir](http://blog.jonharrington.org/elixir/2014/01/06/using-otp-from-elixir/)
 
 ### Dec/2013
+
 * [Concurrent and Distributed Programming with Erlang and Elixir: Part 2](http://www.huffingtonpost.com/jose-valim/concurrent-and-distribute_1_b_4373367.html)
+
 
 ### Nov/2013
 
@@ -17,6 +20,7 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 ### Oct/2013
 
 * [Elixir by Example: The Ring I](http://benjamintanweihao.github.io/blog/2013/10/09/elixir-by-example-ring/)
+* [Managing Processes with Poolboy in Elixir](http://akash.im/2013/10/03/managing-processes-with-poolboy-in-elixir.html)
 
 ### Sep/2013
 
