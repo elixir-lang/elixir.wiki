@@ -1,5 +1,7 @@
 In this page we keep links to articles people have written about Elixir.
 
+An [Elixir Planet](http://planet.elixircentral.com/) meta blog is now online. If you have a Elixir related blog, please consider adding your feed to it.
+
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
 ### Jan/2014
