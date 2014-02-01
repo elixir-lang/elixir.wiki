@@ -37,6 +37,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Tirexs](https://github.com/datahogs/tirexs) - A DSL convenience for managing the ElasticSearch related stuff such as indexes/mappings/facets and so on
 * [ExIrc](https://github.com/bitwalker/exirc) - An IRC client library for Elixir.
 * [HTTPotion](https://github.com/myfreeweb/httpotion) - An HTTP client based on ibrowse.
+* [HTTPoison](https://github.com/edgurgel/httpoison) - An HTTP client based on HTTPotion, but using [hackney](https://github.com/benoitc/hackney).
 
 ### OTP-related
 
@@ -83,6 +84,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [tryelixir](https://github.com/tryelixir/tryelixir) - a webapp to help expose Elixir to new users (uses [Dynamo](https://github.com/elixir-lang/dynamo))
 * [urna](https://github.com/meh/urna) - a REST DSL for cauldron
 * [Weber](https://github.com/0xAX/weber) - MVC Web framework for Elixir
+* [HTTParrot](https://github.com/edgurgel/httparrot) - HTTP Request & Response service 'clone' of [httpbin](https://github.com/kennethreitz/httpbin)
 
 ### Miscellaneous
 
