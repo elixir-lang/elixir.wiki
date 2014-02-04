@@ -6,6 +6,8 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 
 ### Jan/2014
 
+* [Elixir and the Internet of Things (Part 2) – What's in a Process?](http://www.neo.com/2014/01/30/elixir-and-the-internet-of-things-part-2-what-s-in-a-process)
+* [Elixir and the Internet of Things – Handling a Stampede](https://www.neo.com/2014/01/14/elixir-and-the-internet-of-things-handling-a-stampede)
 * [Using OTP from Elixir](http://blog.jonharrington.org/elixir/2014/01/06/using-otp-from-elixir/)
 
 ### Dec/2013
