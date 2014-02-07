@@ -28,6 +28,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 * [Bitcoin Arbitrage](https://github.com/ekosz/bitcoin_arbitrage) - An application for finding arbitrage opportunities in Bitcoin markets
 * [decimex](https://github.com/meh/decimex) - [decimal](https://github.com/tim/erlang-decimal) wrapper
+* [Decimal](https://github.com/ericmj/decimal) - Arbitrary precision decimal arithmetic
 
 ### Net/APIs
 
