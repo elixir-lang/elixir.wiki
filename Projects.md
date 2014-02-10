@@ -19,6 +19,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Genomu](https://github.com/genomu/genomu) - A concurrency-oriented K/V database
 * [Postgrex](https://github.com/ericmj/postgrex) - PostgreSQL driver
 * [Rethinkdb](https://github.com/azukiapp/elixir-rethinkdb) - Rethinkdb driver
+* [exredis](https://github.com/artemeff/exredis) - Redis client
 
 ### Docs
 
