@@ -4,6 +4,10 @@ An [Elixir Planet](http://planet.elixircentral.com/) meta blog is now online. If
 
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
+### Feb/2014
+
+* [The Phoenix Web Framework for Elixir and Websockets](http://benjamintanweihao.github.io/blog/2014/02/12/phoenix-elixir-web-framework-and-websockets/)
+
 ### Jan/2014
 
 * [Elixir and the Internet of Things (Part 2) – What's in a Process?](http://www.neo.com/2014/01/30/elixir-and-the-internet-of-things-part-2-what-s-in-a-process)
