@@ -90,6 +90,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 
 ### Miscellaneous
 
+* [timex](https://github.com/bitwalker/timex) - Date and Time modules.
 * [datastructures](https://github.com/meh/elixir-datastructures) - sane protocols, implementations and wrappers for various datastructures
 * [exquisite](https://github.com/meh/exquisite) - query language to generate match_specs, useful for mnesia, ets and dets* [finalizer](https://github.com/meh/elixir-finalizer) - a wrapper around [resource](https://github.com/tonyrog/resource)
 * [managed_process](https://github.com/meh/elixir-managed_process) - garbage collected processes
