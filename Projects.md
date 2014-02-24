@@ -20,6 +20,7 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Postgrex](https://github.com/ericmj/postgrex) - PostgreSQL driver
 * [Rethinkdb](https://github.com/azukiapp/elixir-rethinkdb) - Rethinkdb driver
 * [exredis](https://github.com/artemeff/exredis) - Redis client
+* [Riak](https://github.com/drewkerrigan/riak-elixir-client) - Riak Client
 
 ### Docs
 
