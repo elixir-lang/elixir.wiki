@@ -1,9 +1,10 @@
 Welcome to the Elixir wiki, where we keep user generated content and contributions!
 
-* [Articles](https://github.com/elixir-lang/elixir/wiki/Articles)
-* [Projects](https://github.com/elixir-lang/elixir/wiki/Projects)
-* [Talks](https://github.com/elixir-lang/elixir/wiki/Talks)
-* [Podcasts and Screencasts](https://github.com/elixir-lang/elixir/wiki/Podcasts-and-Screencasts)
+* [[Articles]]
+* [[Projects]]
+* [[Talks]]
+* [[Books]]
+* [[Podcasts and Screencasts]]
 * [[Technical discussions]]
 * [[FAQ]]
 
