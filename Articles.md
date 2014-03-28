@@ -4,6 +4,10 @@ An [Elixir Planet](http://planet.elixircentral.com/) meta blog is now online. If
 
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
+### Mar/2014
+
+* [The Best Resources For Learning Elixir](http://gaslight.co/blog/the-best-resources-for-learning-elixir)
+
 ### Feb/2014
 
 * [The Phoenix Web Framework for Elixir and Websockets](http://benjamintanweihao.github.io/blog/2014/02/12/phoenix-elixir-web-framework-and-websockets/)
