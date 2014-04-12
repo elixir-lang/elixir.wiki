@@ -4,6 +4,23 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 * Talk name (Event) [link to video] [link to slides]
 
+### Mar/2014
+
+* Series of introductory Elixir videos by @bitwalker on [Developer Download](https://www.youtube.com/playlist?list=PLAxC812czpLGh5nYPu3kKBBk3AMiufzHB)
+  * An Overview on Elixir [[video](https://www.youtube.com/watch?v=V4NYQ2ihPq0)]
+  * Show me the code! [[video](https://www.youtube.com/watch?v=CNjfi0PRnvc)]
+  * Resources & Libraries [[video](https://www.youtube.com/watch?v=rag1ehwCqhA)]
+
+* Intro to Elixir (Solution Street hangout) [[video](https://www.youtube.com/watch?v=lly-1UYmnFI)]
+
+### Jan/2014
+
+* Programming Elixir: The magic of today's tonic (Linux.conf.au 2014) [[video](https://www.youtube.com/watch?v=uWSGBpW3xEQ)]
+
+### Dec/2013
+
+* Ecto: A language integrated query for Elixir (Code Mesh London 2013) [[video](https://www.youtube.com/watch?v=SJRfujy9vLA)]
+
 ### Nov/2013
 
 * Hello, Elixir! (Singapore Ruby Brigade Meetup) [[slides](https://speakerdeck.com/benjamintan/hello-elixir)]
@@ -46,6 +63,8 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 * Elixir: Modern Programming for the Erlang VM (Oredev) [[video](http://vimeo.com/53221562)]
 
   José Valim, Elixir's creator, talks about the design goals behind Elixir
+
+* Elixir - A modern approach to programming for the Erlang VM (RuPy 2012) [[video](https://www.youtube.com/watch?v=q2Hxt0tOR0k)]
 
 ### Oct/2012
 
