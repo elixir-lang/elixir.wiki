@@ -11,6 +11,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 * [[Articles]]
 * [[Projects]]
+* [[Newsletters]]
 
 ### Misc
 
