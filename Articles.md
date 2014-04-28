@@ -4,6 +4,10 @@ An [Elixir Planet](http://planet.elixircentral.com/) meta blog is now online. If
 
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
+### Apr/2014
+
+* [A Gentle Introduction to OTP](https://www.neo.com/2014/04/24/a-gentle-introduction-to-otp)
+
 ### Mar/2014
 
 * [The Best Resources For Learning Elixir](http://gaslight.co/blog/the-best-resources-for-learning-elixir)
