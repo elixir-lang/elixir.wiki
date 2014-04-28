@@ -4,7 +4,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [Elixir Sips](http://elixirsips.com)
 
-  A twice-weekly screencast series about Elixir by [Josh Adams](https://github.com/knewter).  All screencasts are available for $9 a month.  [A few episodes are available for free](http://elixirsips.com/free_episodes.htmll) as a sample.
+  A twice-weekly screencast series about Elixir by [Josh Adams](https://github.com/knewter).  All screencasts are available for $9 a month.  [A few episodes are available for free](http://elixirsips.com/free_episodes.html) as a sample.
 
 ##Specific Episodes
 
