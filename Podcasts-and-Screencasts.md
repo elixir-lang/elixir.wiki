@@ -10,6 +10,12 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 Links are grouped by Month/Year. Feel free to add links to additional podcasts.  Please link to the page that has the show notes for that specific episode.
 
+### April/2014
+
+* [Fun, functional, and teachable?](http://programming.oreilly.com/2014/04/fun-functional-and-teachable.html)
+
+  An interview with Dave Thomas and Simon St. Laurent.
+
 ### October/2013
 
 * [Mostly Erlang #19](http://mostlyerlang.com/2013/10/07/019-elixir-with-jose-valim/)
