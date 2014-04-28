@@ -1,6 +1,6 @@
 ### Public Service Announcement
 
-Elixir's v0.13.0 release in April 2014 introduced [hex.pm](https://hex.pm) which is a hosting service for Elixir libraries. It is tightly integrated with mix and is destined to obsolete [expm.co](http://expm.co) and some of the projects on this wiki page. If you are a library author, consider pushing your project to [hex.pm](https://hex.pm).
+Elixir's [v0.13.0 release](http://elixir-lang.org/blog/2014/04/21/elixir-v0-13-0-released/) in April 2014 introduced [hex.pm](https://hex.pm) which is a hosting service for Elixir libraries. It is tightly integrated with mix and is destined to obsolete [expm.co](http://expm.co) and some of the projects on this wiki page. If you are a library author, consider pushing your project to [hex.pm](https://hex.pm).
 
 This wiki pages remains a suitable place for projects that are not supposed to be used as libraries (like build tools or programming languages).
 
