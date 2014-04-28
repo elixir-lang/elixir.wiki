@@ -1,10 +1,19 @@
 Welcome to the Elixir wiki, where we keep user generated content and contributions!
 
-* [[Articles]]
-* [[Projects]]
+### Learning resources
+
+* [[Blogs]]
+* [[Podcasts and Screencasts]]
 * [[Talks]]
 * [[Books]]
-* [[Podcasts and Screencasts]]
+
+### Other Elixir-related resources
+
+* [[Articles]]
+* [[Projects]]
+
+### Misc
+
 * [[Technical discussions]]
 * [[FAQ]]
 
