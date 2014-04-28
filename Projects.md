@@ -1,3 +1,11 @@
+### Public Service Announcement
+
+Elixir's v0.13.0 release in April 2014 introduced [hex.pm](https://hex.pm) which is a hosting service for Elixir libraries. It is tightly integrated with mix and is destined to obsolete [expm.co](http://expm.co) and some of the projects on this wiki page. If you are a library author, consider pushing your project to [hex.pm](https://hex.pm).
+
+This wiki pages remains a suitable place for projects that are not supposed to be used as libraries (like build tools or programming languages).
+
+### Projects
+
 On this page, we will keep a list of projects built with Elixir. You will find not only "libraries" that other developers can use in their existing applications, but also sample "applications" that other developers can read, use, and study to learn more about Elixir.
 
 The only requirement for adding new projects is that such projects contain a README page with installation instructions and examples. We recommend for those projects to be well documented and tested too, which helps code reusability in the community!
