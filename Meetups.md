@@ -3,10 +3,11 @@ Community-supported list of active Elixir meetups in any part of the world.
 Also, I don't know how this works, but it seems to have some info about Elixir meetups around the world: http://elixir.meetup.com/
 
 ## Americas
-
+* Erlang and Elixir Buenos Aires User Group [[site](http://erlangba.com/)] [[meetup.com site](http://www.meetup.com/Erlang-Buenos-Aires/)]
 ## Europe
 
 * London meetup [[site](http://www.meetup.com/Elixir-London/)] [[@ElixirLangUK](https://twitter.com/ElixirLangUK)]
+* Zagreb Elixir [[Site](http://www.meetup.com/ZgElixir/)]
 
 ## Asia/Pacific
 
