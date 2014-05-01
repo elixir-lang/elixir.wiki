@@ -4,7 +4,7 @@ Also, I don't know how this works, but it seems to have some info about Elixir m
 
 ## Americas
 * Erlang and Elixir Buenos Aires User Group [[site](http://erlangba.com/)] [[meetup.com site](http://www.meetup.com/Erlang-Buenos-Aires/)]
-
+* Dayton Elixir (Dayton, Ohio) [[meetup.com site](http://www.meetup.com/DaytonElixir/)]
 
 ## Europe
 * Austrian meetup [[site](http://www.meetup.com/Vienna-BEAMers)] [[@ViennaBEAMers](https://twitter.com/viennabeamers)]
