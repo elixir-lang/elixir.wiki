@@ -6,7 +6,7 @@ Also, I don't know how this works, but these seem to have some info about Elixir
 * Erlang and Elixir Buenos Aires User Group [[site](http://erlangba.com/)] [[meetup.com site](http://www.meetup.com/Erlang-Buenos-Aires/)]
 * Dayton Elixir (Dayton, Ohio) [[meetup.com site](http://www.meetup.com/DaytonElixir/)]
 * Austin Elixir (Austin, Texas) [[meetup.com site](http://www.meetup.com/Austin-Elixir/)]
-* NashFP (Nashville, Tennessee) [[site](http://nashfp.org/)] (not strictly Elixir focused, but lots of Elixirists and Elixir-related content)
+* NashFP (Nashville, Tennessee) [[site](http://nashfp.org/)] - not strictly Elixir focused, but lots of Elixirists and Elixir-related content
 
 ## Europe
 * Austrian meetup [[site](http://www.meetup.com/Vienna-BEAMers)] [[@ViennaBEAMers](https://twitter.com/viennabeamers)]
