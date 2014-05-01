@@ -4,8 +4,9 @@ Also, I don't know how this works, but it seems to have some info about Elixir m
 
 ## Americas
 * Erlang and Elixir Buenos Aires User Group [[site](http://erlangba.com/)] [[meetup.com site](http://www.meetup.com/Erlang-Buenos-Aires/)]
-## Europe
 
+## Europe
+* Berlin meetup [[site](http://www.meetup.com/Elixir-Berlin/)]
 * London meetup [[site](http://www.meetup.com/Elixir-London/)] [[@ElixirLangUK](https://twitter.com/ElixirLangUK)]
 * Zagreb Elixir [[Site](http://www.meetup.com/ZgElixir/)]
 
