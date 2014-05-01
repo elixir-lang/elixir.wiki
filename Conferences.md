@@ -2,4 +2,4 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 ## July 2014
 
-* ElixirConf in Austin, TX [[site](http://elixirconf.com/)]
+* [ElixirConf](http://elixirconf.com/) in Austin, TX
