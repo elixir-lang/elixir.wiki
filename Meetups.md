@@ -6,7 +6,7 @@ Also, I don't know how this works, but it seems to have some info about Elixir m
 
 ## Europe
 
-* London meetup ([site](http://www.meetup.com/Elixir-London/) [@ElixirLangUK](https://twitter.com/ElixirLangUK)
+* London meetup [[site](http://www.meetup.com/Elixir-London/)] [[@ElixirLangUK](https://twitter.com/ElixirLangUK)]
 
 ## Asia/Pacific
 
