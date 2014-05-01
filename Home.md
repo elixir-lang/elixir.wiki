@@ -13,6 +13,12 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 * [[Projects]]
 * [[Newsletters]]
 
+### Real life activities
+
+* [[Meetups]]
+* [[Conferences]]
+* [[Jobs]]
+
 ### Misc
 
 * [[Technical discussions]]
