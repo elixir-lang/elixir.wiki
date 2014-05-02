@@ -2,6 +2,8 @@ Community-supported list of active Elixir meetups in any part of the world.
 
 Also, I don't know how this works, but these seem to have some info about Elixir meetups around the world: http://elixir.meetup.com/ and http://elixir-programming.meetup.com/
 
+If you are using Elixir or organizing a meetup, please add yourself to the [elixir-users](https://github.com/HashNuke/elixir-users) map. Anyone planning to organize a meetup can get a head count of local Elixir users.
+
 ## Americas
 * Erlang and Elixir Buenos Aires User Group [[site](http://erlangba.com/)] [[meetup.com site](http://www.meetup.com/Erlang-Buenos-Aires/)]
 * Dayton Elixir (Dayton, Ohio) [[meetup.com site](http://www.meetup.com/DaytonElixir/)]
