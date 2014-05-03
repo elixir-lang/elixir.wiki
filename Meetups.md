@@ -17,7 +17,8 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * FP AMS (Amsterdam) [[meetup.com site](http://www.meetup.com/fp-ams)] - not strictly Elixir focused, but quite a few Elixirists
 * Gothenburg meetup [[meetup.com site](http://www.meetup.com/Got-ex/)]
 * London meetup [[site](http://www.meetup.com/Elixir-London/)] [[@ElixirLangUK](https://twitter.com/ElixirLangUK)]
-* Zagreb Elixir [[Site](http://www.meetup.com/ZgElixir/)]
+* Northwest Alchemists (Russia, St. Petersburg) [[site](http://www.meetup.com/Northwest-Alchemists-Elixir-User-Group/)] [[G+](https://plus.google.com/communities/104090345216279616509)]
+* Zagreb Elixir [[site](http://www.meetup.com/ZgElixir/)]
 
 
 ## Asia/Pacific
