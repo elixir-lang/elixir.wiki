@@ -14,6 +14,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 ## Europe
 * Austrian meetup [[site](http://www.meetup.com/Vienna-BEAMers)] [[@ViennaBEAMers](https://twitter.com/viennabeamers)]
 * Berlin meetup [[site](http://www.meetup.com/Elixir-Berlin/)]
+* FP AMS (Amsterdam) [[meetup.com site](http://www.meetup.com/fp-ams)] - not strictly Elixir focused, but quite a few Elixirists
 * Gothenburg meetup [[meetup.com site](http://www.meetup.com/Got-ex/)]
 * London meetup [[site](http://www.meetup.com/Elixir-London/)] [[@ElixirLangUK](https://twitter.com/ElixirLangUK)]
 * Zagreb Elixir [[Site](http://www.meetup.com/ZgElixir/)]
