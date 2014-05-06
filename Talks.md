@@ -14,6 +14,8 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 * Catalyse Change by José Valim and Dave Thomas (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=Djv4C9H9yz4)]
 
+* Write Less, Do More (and Have Fun!) with Elixir Macros, by Chris McCord (Erlang Factory 2014) [[video](http://chrismccord.com/blog/2014/03/13/write-less-do-more-and-have-fun-with-elixir-macros/)]
+
 * Series of introductory Elixir videos by @bitwalker on [Developer Download](https://www.youtube.com/playlist?list=PLAxC812czpLGh5nYPu3kKBBk3AMiufzHB)
   * An Overview on Elixir [[video](https://www.youtube.com/watch?v=V4NYQ2ihPq0)]
   * Show me the code! [[video](https://www.youtube.com/watch?v=CNjfi0PRnvc)]
