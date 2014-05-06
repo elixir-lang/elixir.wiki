@@ -6,6 +6,8 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 ### Mar/2014
 
+* Distributed Robots with Elixir by Robby Clements, Josh Adams (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=7VTF3vqY0Y0)]
+
 * Bitcoin & Elixir: Living the Cutting Edge by Yurii Rashkovskii (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=ySkC4vxBfko)]
 
 * Pipe Dreams - Getting More out of Elixir Pipes by Bruce Tate (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=QP3Ffc5cU_U)]
@@ -32,6 +34,8 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 * Ecto: A language integrated query for Elixir (Code Mesh London 2013) [[video](https://www.youtube.com/watch?v=SJRfujy9vLA)]
 
 ### Nov/2013
+
+* The Polyglot in the Code - An Elixir/Ruby Mashup by Johnny Winn (Ruby Conf 2013) [[video](https://www.youtube.com/watch?v=71v21C-zx3Y)]
 
 * Hello, Elixir! (Singapore Ruby Brigade Meetup) [[slides](https://speakerdeck.com/benjamintan/hello-elixir)]
 
