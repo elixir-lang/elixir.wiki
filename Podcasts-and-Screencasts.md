@@ -22,6 +22,10 @@ Links are grouped by Month/Year. Feel free to add links to additional podcasts. 
 
   José Valim appears in a panel discussion with, amongst others, Erlang's co-creator, Joe Armstrong.  They talk about the differences in the two languages and functional programming in general.
 
+* [1 Elixir - Getting Started with Elixir](https://www.youtube.com/watch?v=gu-OTFz6kfg)
+
+  A 5-minute screencast introducing Elixir on Windows.
+
 ### July/2013
 
 * [The Ruby Rogues #114](http://rubyrogues.com/114-rr-elixir-with-jose-valim/)
