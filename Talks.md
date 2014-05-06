@@ -6,12 +6,22 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 ### Mar/2014
 
+* Bitcoin & Elixir: Living the Cutting Edge by Yurii Rashkovskii (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=ySkC4vxBfko)]
+
+* Pipe Dreams - Getting More out of Elixir Pipes by Bruce Tate (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=QP3Ffc5cU_U)]
+
+* Catalyse Change by José Valim and Dave Thomas (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=Djv4C9H9yz4)]
+
 * Series of introductory Elixir videos by @bitwalker on [Developer Download](https://www.youtube.com/playlist?list=PLAxC812czpLGh5nYPu3kKBBk3AMiufzHB)
   * An Overview on Elixir [[video](https://www.youtube.com/watch?v=V4NYQ2ihPq0)]
   * Show me the code! [[video](https://www.youtube.com/watch?v=CNjfi0PRnvc)]
   * Resources & Libraries [[video](https://www.youtube.com/watch?v=rag1ehwCqhA)]
 
 * Intro to Elixir (Solution Street hangout) [[video](https://www.youtube.com/watch?v=lly-1UYmnFI)]
+
+### Feb/2014
+
+* Macros, and protocols and metaprogramming! Oh My! by Jim McCoy (London Erlang User Group) [[video](https://www.youtube.com/watch?v=6rWeGt71DnI)]
 
 ### Jan/2014
 
@@ -24,6 +34,10 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 ### Nov/2013
 
 * Hello, Elixir! (Singapore Ruby Brigade Meetup) [[slides](https://speakerdeck.com/benjamintan/hello-elixir)]
+
+### Oct/2013
+
+* Meta-Programming with Elixir by Yurii Rashkovskii (Erlang User Conference 2013) [[video](https://www.youtube.com/watch?v=a3eJoM5FFiQ)]
 
 ### Sept/2013
 
