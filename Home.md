@@ -6,6 +6,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 * [[Podcasts and Screencasts]]
 * [[Talks]]
 * [[Books]]
+* [[Translations]]
 
 ### Other Elixir-related resources
 
