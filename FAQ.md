@@ -37,3 +37,62 @@ iex(2)> [27, 35, 51] ++ [0]
 iex(3)> :io.format('~w~n', [[27,35,51]])
 [27,35,51]
 ```
+
+### 5. Which functions are allowed in guards?
+
+The Erlang VM only allows a limited set of expressions in guards:
+
+* comparison operators (`==`, `!=`, `===`, `!==`, `>`, `<`, `<=`, `>=`)
+* boolean operators (`and`, `or`) and negation operators (`not`, `!`)
+* arithmetic operators (`+`, `-`, `*`, `/`)
+* `<>` and `++` as long as the left side is a literal
+* the `in` operator
+
+* all the following type check functions:
+       * `is_atom/1`
+       * `is_binary/1`
+       * `is_bitstring/1`
+       * `is_boolean/1`
+       * `is_float/1`
+       * `is_function/1`
+       * `is_function/2`
+       * `is_integer/1`
+       * `is_list/1`
+       * `is_map/1`
+       * `is_number/1`
+       * `is_pid/1`
+       * `is_port/1`
+       * `is_reference/1`
+       * `is_tuple/1`
+
+* plus these functions:
+       * `abs(number)`
+       * `bit_size(bitstring)`
+       * `byte_size(bitstring)`
+       * `div(integer, integer)`
+       * `elem(tuple, n)`
+       * `hd(list)`
+       * `length(list)`
+       * `map_size(map)`
+       * `node()`
+       * `node(pid | ref | port)`
+       * `rem(integer, integer)`
+       * `round(number)`
+       * `self()`
+       * `size(tuple | bitstring)`
+       * `tl(list)`
+       * `trunc(number)`
+       * `tuple_size(tuple)`
+
+Keep in mind errors in guards do not leak but simply make the guard fail:
+
+```elixir
+iex> hd(1)
+** (ArgumentError) argument error
+    :erlang.hd(1)
+iex> case 1 do
+...>   x when hd(x) -> "Won't match"
+...>   x -> "Got: #{x}"
+...> end
+"Got 1"
+```
