@@ -4,6 +4,12 @@ An [Elixir Planet](http://planet.elixircentral.com/) meta blog is now online. If
 
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
+### May/2014
+
+* [Connecting Elixir Nodes on the same LAN](http://benjamintanweihao.github.io/blog/2014/05/25/connecting-elixir-nodes-on-the-same-lan/)
+
+* [Beginner Elixir Project Ideas](http://benjamintanweihao.github.io/blog/2014/05/20/beginner-elixir-project-ideas/)
+
 ### Apr/2014
 
 * [A Gentle Introduction to OTP](https://www.neo.com/2014/04/24/a-gentle-introduction-to-otp)
