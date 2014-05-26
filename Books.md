@@ -1,3 +1,7 @@
+* **[The Little Elixir & OTP Guidebook](http://www.exotpbook.com) by Benjamin Tan Wei Hao, 2014**
+
+  Learn Elixir and OTP through small to medium-sized projects. (To be released around July, 2014).
+
 * **[Elixir in Action (MEAP)](http://www.manning.com/juric/) by Saša Jurić, 2014**
 
   A brief intro to the language followed by a more detailed look at building production-ready systems in Elixir.
