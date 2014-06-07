@@ -7,6 +7,7 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 ### Jun/2014
 
 * [Getting Started with Elixir and Nitrous.IO](http://blog.nitrous.io/2014/06/03/intro-to-elixir.html)
+* [Understanding Elixir Macros, Part 1 - Basics](http://theerlangelist.com/2014/06/understanding-elixir-macros-part-1.html)
 
 ### May/2014
 
