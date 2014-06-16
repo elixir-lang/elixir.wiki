@@ -9,6 +9,8 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 * [Elixir Bit Syntax and ID3](http://benjamintanweihao.github.io/blog/2014/06/10/elixir-bit-syntax-and-id3/)
 * [Getting Started with Elixir and Nitrous.IO](http://blog.nitrous.io/2014/06/03/intro-to-elixir.html)
 * [Understanding Elixir Macros, Part 1 - Basics](http://theerlangelist.com/2014/06/understanding-elixir-macros-part-1.html)
+* [Understanding Elixir Macros, Part 2 - Micro Theory](http://theerlangelist.com/2014/06/understanding-elixir-macros-part-2.html)
+* [Understanding Elixir Macros, Part 3 - Getting into the AST](http://theerlangelist.com/2014/06/understanding-elixir-macros-part-3.html)
 
 ### May/2014
 
