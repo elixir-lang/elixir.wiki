@@ -4,6 +4,10 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 * Talk name (Event) [link to video] [link to slides]
 
+### May/2014
+
+* Elixir = Ruby, A Pattern Matching by Johnny Winn (Scottish Ruby Conference) [[video](http://programme2014.scottishrubyconference.com/proposals/131/video)]
+
 ### Apr/2014
 
 * All Aboard The Elixir Express! (Workshop) by Chris McCord (RailsConf 2014) [[video](https://www.youtube.com/watch?v=5kYmOyJjGDM)]
