@@ -4,6 +4,11 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 * Talk name (Event) [link to video] [link to slides]
 
+
+### June 2014
+
+* "A Sip Of Elixir" by Onorio Catenacci ([PghTechFest](http://pghtechfest.com/) in Pittsburgh, PA)  
+
 ### May/2014
 
 * Elixir = Ruby, A Pattern Matching by Johnny Winn (Scottish Ruby Conference) [[video](http://programme2014.scottishrubyconference.com/proposals/131/video)]
