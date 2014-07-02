@@ -1,33 +1,33 @@
 In this page we keep links to talks people have given on Elixir or Elixir-related projects.
 
-Links are grouped by Month/YEAR. Feel free to add links to your own talks in the following format:
+Links are grouped by months. Feel free to add links to your own talks in the following format:
 
-* Talk name (Event) [link to video] [link to slides]
+* "Talk name" by Author (Event) [link to video] [link to slides]
 
 
 ### June 2014
 
 * "A Sip Of Elixir" by Onorio Catenacci ([PghTechFest](http://pghtechfest.com/) in Pittsburgh, PA)  
 
-### May/2014
+### May 2014
 
-* Elixir = Ruby, A Pattern Matching by Johnny Winn (Scottish Ruby Conference) [[video](http://programme2014.scottishrubyconference.com/proposals/131/video)]
+* "Elixir = Ruby, A Pattern Matching" by Johnny Winn (Scottish Ruby Conference) [[video](http://programme2014.scottishrubyconference.com/proposals/131/video)]
 
-### Apr/2014
+### Apr 2014
 
-* All Aboard The Elixir Express! (Workshop) by Chris McCord (RailsConf 2014) [[video](https://www.youtube.com/watch?v=5kYmOyJjGDM)]
+* "All Aboard The Elixir Express!" – workshop by Chris McCord (RailsConf 2014) [[video](https://www.youtube.com/watch?v=5kYmOyJjGDM)]
 
-### Mar/2014
+### Mar 2014
 
-* Distributed Robots with Elixir by Robby Clements, Josh Adams (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=7VTF3vqY0Y0)]
+* "Distributed Robots with Elixir" by Robby Clements, Josh Adams (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=7VTF3vqY0Y0)]
 
-* Bitcoin & Elixir: Living the Cutting Edge by Yurii Rashkovskii (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=ySkC4vxBfko)]
+* "Bitcoin & Elixir: Living the Cutting Edge" by Yurii Rashkovskii (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=ySkC4vxBfko)]
 
-* Pipe Dreams - Getting More out of Elixir Pipes by Bruce Tate (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=QP3Ffc5cU_U)]
+* "Pipe Dreams - Getting More out of Elixir Pipes" by Bruce Tate (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=QP3Ffc5cU_U)]
 
-* Catalyse Change by José Valim and Dave Thomas (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=Djv4C9H9yz4)]
+* "Catalyse Change" by José Valim and Dave Thomas (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=Djv4C9H9yz4)]
 
-* Write Less, Do More (and Have Fun!) with Elixir Macros, by Chris McCord (Erlang Factory 2014) [[video](http://chrismccord.com/blog/2014/03/13/write-less-do-more-and-have-fun-with-elixir-macros/)]
+* "Write Less, Do More (and Have Fun!) with Elixir Macros" by Chris McCord (Erlang Factory 2014) [[video](http://chrismccord.com/blog/2014/03/13/write-less-do-more-and-have-fun-with-elixir-macros/)]
 
 * Series of introductory Elixir videos by @bitwalker on [Developer Download](https://www.youtube.com/playlist?list=PLAxC812czpLGh5nYPu3kKBBk3AMiufzHB)
   * An Overview on Elixir [[video](https://www.youtube.com/watch?v=V4NYQ2ihPq0)]
@@ -36,62 +36,57 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 * Intro to Elixir (Solution Street hangout) [[video](https://www.youtube.com/watch?v=lly-1UYmnFI)]
 
-### Feb/2014
+### Feb 2014
 
-* Macros, and protocols and metaprogramming! Oh My! by Jim McCoy (London Erlang User Group) [[video](https://www.youtube.com/watch?v=6rWeGt71DnI)]
+* "Macros, and protocols and metaprogramming! Oh My!" by Jim McCoy (London Erlang User Group) [[video](https://www.youtube.com/watch?v=6rWeGt71DnI)]
 
-### Jan/2014
+### Jan 2014
 
-* Programming Elixir: The magic of today's tonic (Linux.conf.au 2014) [[video](https://www.youtube.com/watch?v=uWSGBpW3xEQ)]
+* "Programming Elixir: The magic of today's tonic" by Katie Miller (Linux.conf.au 2014) [[video](https://www.youtube.com/watch?v=uWSGBpW3xEQ)]
 
-### Dec/2013
+### Dec 2013
 
-* Ecto: A language integrated query for Elixir (Code Mesh London 2013) [[video](https://www.youtube.com/watch?v=SJRfujy9vLA)]
+* "Ecto: A language integrated query for Elixir" by José Valim (Code Mesh London 2013) [[video](https://www.youtube.com/watch?v=SJRfujy9vLA)]
 
-### Nov/2013
+### Nov 2013
 
-* The Polyglot in the Code - An Elixir/Ruby Mashup by Johnny Winn (Ruby Conf 2013) [[video](https://www.youtube.com/watch?v=71v21C-zx3Y)]
+* "The Polyglot in the Code - An Elixir/Ruby Mashup" by Johnny Winn (Ruby Conf 2013) [[video](https://www.youtube.com/watch?v=71v21C-zx3Y)]
 
-* Hello, Elixir! (Singapore Ruby Brigade Meetup) [[slides](https://speakerdeck.com/benjamintan/hello-elixir)]
+* "Hello, Elixir!" (Singapore Ruby Brigade Meetup) [[slides](https://speakerdeck.com/benjamintan/hello-elixir)]
 
-### Oct/2013
+### Oct 2013
 
-* Meta-Programming with Elixir by Yurii Rashkovskii (Erlang User Conference 2013) [[video](https://www.youtube.com/watch?v=a3eJoM5FFiQ)]
+* "Meta-Programming with Elixir" by Yurii Rashkovskii (Erlang User Conference 2013) [[video](https://www.youtube.com/watch?v=a3eJoM5FFiQ)]
 
-### Sept/2013
+### Sept 2013
 
-* Elixir, Erlang, and Cucumberl (Cukeup NYC) [video not available] [[slides](http://skillsmatter.com/podcast/design-architecture/elixir-erlang-and-cucumberl)]
+* "Elixir, Erlang, and Cucumberl" by Ian Dees (Cukeup NYC) [video not available] [[slides](http://skillsmatter.com/podcast/design-architecture/elixir-erlang-and-cucumberl)]
 
-  Ian Dees presents Cucumberl, a new port of Ruby's Cucumber testing framework for Elixir.
+### Aug 2013
 
-### Aug/2013
+* "Introducing Elixir" by Alexei Sholik (#kievfprog meetup in Kyiv, Ukraine) [[video in Russian](http://www.youtube.com/watch?v=zF3xy1M6SFk)] [[slides in English](http://alexeisholik.com/elixir-talk/?full#Cover)]
 
-* Introducing Elixir (at #kievfprog meetup) [[video in Russian](http://www.youtube.com/watch?v=zF3xy1M6SFk)] [[slides in English](http://alexeisholik.com/elixir-talk/?full#Cover)]
+### July 2013
 
-### July/2013
+* "Elixir: Power of Erlang, Joy of Ruby" by Dave Thomas (Lone Star Ruby Conference) [[video](http://confreaks.com/videos/2591-lonestarruby2013-elixir-power-of-erlang-joy-of-ruby)][slides]
 
-* Elixir: Power of Erlang, Joy of Ruby (Lone Star Ruby Conference) [[video](http://confreaks.com/videos/2591-lonestarruby2013-elixir-power-of-erlang-joy-of-ruby)][slides]
-
-  Dave Thomas offers up an introduction to Elixir.
-
-
-### Mar/2013
+### Mar 2013
 
 * Genomu - A concurrency oriented K/V in Elixir (Erlang Factory SF) [[video](http://www.youtube.com/watch?v=ujaoprIKY9M)] [[slides](https://dl.dropbox.com/u/923732/genomu-efsf13/index.html#/)]
 
-  Yurii talks about [the Genomu project](http://geno.mu) built on top of Erlang and Elixir
+  Yurii Rashkovskii talks about [the Genomu project](http://geno.mu) built on top of Erlang and Elixir
 
 * Introduction to Elixir (Erlang Factory SF) [[video](http://www.youtube.com/watch?v=41PvAPSX0wg)] [[slides](http://www.erlang-factory.com/upload/presentations/736/Elixir-Jos%C3%A9Valim.pdf)]
 
   Focused at an Erlang audience, José Valim talks about the design goals behind Elixir
 
-### Feb/2013
+### Feb 2013
 
 * Erlang metaprogramming with Elixir (Erlang DC 2013) [[video](http://www.confreaks.com/videos/2242-erlangdc2013-erlang-meta-programming-with-elixir)]
 
-  Focused at an Erlang audience, Yurii shows how Elixir empowers developers with its metaprogramming capabilities
+  Focused at an Erlang audience, Yurii Rashkovskii shows how Elixir empowers developers with its metaprogramming capabilities
 
-### Nov/2012
+### Nov 2012
 
 * Elixir: Modern Programming for the Erlang VM (Oredev) [[video](http://vimeo.com/53221562)]
 
@@ -99,8 +94,8 @@ Links are grouped by Month/YEAR. Feel free to add links to your own talks in the
 
 * Elixir - A modern approach to programming for the Erlang VM (RuPy 2012) [[video](https://www.youtube.com/watch?v=q2Hxt0tOR0k)]
 
-### Oct/2012
+### Oct 2012
 
 * Erlang metaprogramming with Elixir (Erlang Factory Lite Vancouver 2012) [[video](http://www.youtube.com/watch?v=qCtoqwQ7x5M)] [[slides](http://www.erlang-factory.com/upload/presentations/678/elixir_talk_eflvan12.pdf)]
 
-  Focused at an Erlang audience, Yurii shows how Elixir empowers developers with its metaprogramming capabilities
+  Focused at an Erlang audience, Yurii Rashkovskii shows how Elixir empowers developers with its metaprogramming capabilities
