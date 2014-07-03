@@ -7,7 +7,7 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 ### June 2014
 
-* "Ruby + Elixir: Polyglottin' FTW!" by Benjamin Tan Wei Hao ([RedDotRubyConf](http://www.reddotrubyconf.com/) in Singapore) [slides](https://speakerdeck.com/benjamintan/ruby-plus-elixir-polyglottin-ftw)
+* "Ruby + Elixir: Polyglottin' FTW!" by Benjamin Tan Wei Hao ([RedDotRubyConf](http://www.reddotrubyconf.com/) in Singapore) [[slides]](https://speakerdeck.com/benjamintan/ruby-plus-elixir-polyglottin-ftw)
 * "A Sip Of Elixir" by Onorio Catenacci ([PghTechFest](http://pghtechfest.com/) in Pittsburgh, PA)  
 
 ### May 2014
