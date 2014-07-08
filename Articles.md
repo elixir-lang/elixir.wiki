@@ -4,6 +4,9 @@ An [Elixir Planet](http://planet.elixircentral.com/) meta blog is now online. If
 
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
+### Jul/2014
+* [Understanding Elixir Macros, Part 6 - In-place code generation](http://www.theerlangelist.com/2014/07/understanding-elixir-macros-part-6.html)
+
 ### Jun/2014
 
 * [Elixir Bit Syntax and ID3](http://benjamintanweihao.github.io/blog/2014/06/10/elixir-bit-syntax-and-id3/)
@@ -11,6 +14,8 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 * [Understanding Elixir Macros, Part 1 - Basics](http://theerlangelist.com/2014/06/understanding-elixir-macros-part-1.html)
 * [Understanding Elixir Macros, Part 2 - Micro Theory](http://theerlangelist.com/2014/06/understanding-elixir-macros-part-2.html)
 * [Understanding Elixir Macros, Part 3 - Getting into the AST](http://theerlangelist.com/2014/06/understanding-elixir-macros-part-3.html)
+* [Understanding Elixir Macros, Part 4 - Diving deeper](http://theerlangelist.com/2014/06/understanding-elixir-macros-part-4.html)
+* [Understanding Elixir Macros, Part 5 - Reshaping the AST](http://theerlangelist.com/2014/06/understanding-elixir-macros-part-5.html)
 
 ### May/2014
 
