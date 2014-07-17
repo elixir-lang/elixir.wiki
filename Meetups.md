@@ -24,5 +24,6 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
+* Sapporo-beam (Sapporo, Japan) [[site](http://sapporo-beam.github.io/)][Github](https://github.com/sapporo-beam)]
 
 ## Australia/New Zealand
