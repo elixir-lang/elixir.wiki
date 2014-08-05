@@ -28,14 +28,14 @@ iex(1)> [27, 35, 51]
 
 Pretty-printing of lists is done by using Erlang's native function. It is designed to print lists as strings when all elements of the list are valid ASCII codes.
 
-You can avoid this by appending 0 to your list, or by using `:io.format`:
+You can avoid this by appending 0 to your list, or by disabling char list printing:
 
 ```
 iex(2)> [27, 35, 51] ++ [0]
 [27, 35, 51, 0]
 
-iex(3)> :io.format('~w~n', [[27,35,51]])
-[27,35,51]
+iex(3)> inspect [27, 35, 51], char_lists: false
+"[27,35,51]"
 ```
 
 ### 5. Which functions are allowed in guards?
@@ -79,7 +79,6 @@ The Erlang VM only allows a limited set of expressions in guards:
        * `rem(integer, integer)`
        * `round(number)`
        * `self()`
-       * `size(tuple | bitstring)`
        * `tl(list)`
        * `trunc(number)`
        * `tuple_size(tuple)`
