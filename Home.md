@@ -21,7 +21,6 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 ### Misc
 
-* [[Technical discussions]]
 * [[FAQ]]
 
 The wiki is everyone's home! So help keep it tidy and organized!
