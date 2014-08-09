@@ -21,9 +21,9 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Northwest Alchemists (Russia, St. Petersburg) [[site](http://www.meetup.com/Northwest-Alchemists-Elixir-User-Group/)] [[G+](https://plus.google.com/communities/104090345216279616509)]
 * Zagreb Elixir [[site](http://www.meetup.com/ZgElixir/)]
 
-
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
 * Sapporo.beam (Sapporo, Japan) [[site](http://sapporo-beam.github.io/)] [[Github](https://github.com/sapporo-beam)]
+* Elixir Chiang Mai [[G+](https://plus.google.com/communities/104373497559311644664)] 
 
 ## Australia/New Zealand
