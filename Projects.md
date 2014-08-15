@@ -98,6 +98,11 @@ When adding a new entry, keep them in alphabetic order under its respective cate
 * [Weber](https://github.com/0xAX/weber) - MVC Web framework for Elixir
 * [HTTParrot](https://github.com/edgurgel/httparrot) - HTTP Request & Response service 'clone' of [httpbin](https://github.com/kennethreitz/httpbin)
 
+### Logger
+* [raven](https://github.com/vishnevskiy/raven-elixir) - Raven is an Elixir client for [Sentry](https://www.getsentry.com)
+* [syslog](https://github.com/smpallen99/syslog) - Syslog is an Elixir port of the erlang Twig logger. It is an Elixir logger backend providing UDP support to a syslog server.
+
+
 ### Miscellaneous
 
 * [timex](https://github.com/bitwalker/timex) - Date and Time modules.
