@@ -19,6 +19,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Gothenburg meetup [[meetup.com site](http://www.meetup.com/Got-ex/)]
 * London meetup [[site](http://www.meetup.com/Elixir-London/)] [[@ElixirLangUK](https://twitter.com/ElixirLangUK)]
 * Northwest Alchemists (Russia, St. Petersburg) [[site](http://www.meetup.com/Northwest-Alchemists-Elixir-User-Group/)] [[G+](https://plus.google.com/communities/104090345216279616509)]
+* Stockholm Elixir [[meetup.com site](http://www.meetup.com/stockholm-elixir/)]
 * Zagreb Elixir [[site](http://www.meetup.com/ZgElixir/)]
 
 ## Asia/Pacific
