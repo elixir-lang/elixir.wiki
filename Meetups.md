@@ -21,6 +21,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Northwest Alchemists (Russia, St. Petersburg) [[site](http://www.meetup.com/Northwest-Alchemists-Elixir-User-Group/)] [[G+](https://plus.google.com/communities/104090345216279616509)]
 * Stockholm Elixir [[meetup.com site](http://www.meetup.com/stockholm-elixir/)]
 * Zagreb Elixir [[site](http://www.meetup.com/ZgElixir/)]
+* Belgian Elixir Study Group [[site](http://www.meetup.com/devspace-elixir-study-group/)]
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
