@@ -4,7 +4,12 @@ An [Elixir Planet](http://planet.elixircentral.com/) meta blog is now online. If
 
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
+### Sep/2014
+
+* [Introduction to Elixir v1.0.0 by Example (I)](http://www.watchsumo.com/posts/introduction-to-elixir-v1-0-0-by-example-i)
+
 ### Jul/2014
+
 * [Understanding Elixir Macros, Part 6 - In-place code generation](http://www.theerlangelist.com/2014/07/understanding-elixir-macros-part-6.html)
 
 ### Jun/2014
