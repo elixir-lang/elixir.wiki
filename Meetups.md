@@ -23,6 +23,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Stockholm Elixir [[meetup.com site](http://www.meetup.com/stockholm-elixir/)] [[@StockholmElixir](https://twitter.com/StockholmElixir)]
 * Zagreb Elixir [[site](http://www.meetup.com/ZgElixir/)]
 * Belgian Elixir Study Group [[site](http://www.meetup.com/devspace-elixir-study-group/)]
+* CPHex (Copenhagen Elixir) [[twitter](https://twitter.com/cph_ex)]
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
