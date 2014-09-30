@@ -11,6 +11,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * NashFP (Nashville, Tennessee) [[site](http://nashfp.org/)] - not strictly Elixir focused, but lots of Elixirists and Elixir-related content
 * ChicagoElixir [[meetup.com site](http://www.meetup.com/ChicagoElixir/)]
 * Pittsburgh Code & Supply [[meetup.com site](http://meetup.com/Pittsburgh-Code-Supply/)]
+* Portland Erlang and Elixir User Group [[meetup.com site](http://www.meetup.com/Portland-Erlang-User-Group/)]
 
 ## Europe
 * Austrian meetup [[site](http://www.meetup.com/Vienna-BEAMers)] [[@ViennaBEAMers](https://twitter.com/viennabeamers)]
