@@ -9,3 +9,6 @@ List of blogs that are exclusively (or almost exclusively) dedicated to Elixir.
 * [Playing with Fire](http://blog.distortedthinking.agency)
 
   > Looking at Elixir with Ewebmachine and Mustache.
+
+* [Elixir Fountain](http://elixir-fountain.com/)
+  > Elixir Fountain, a weekly newsletter about all things Elixir
