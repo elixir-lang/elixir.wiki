@@ -4,6 +4,10 @@ An [Elixir Planet](http://planet.elixircentral.com/) meta blog is now online. If
 
 Links are grouped by Month/YEAR, sorted by the date they were published. Feel free to add links to your own articles! For Elixir related announcements, [visit Elixir's website](http://elixir-lang.org).
 
+### Oct/2014
+
+* [Parsing the Wikipedia XML Dump in Elixir Using Erlsom (or, Big Data in Elixir)](http://benjamintanweihao.github.io/blog/2014/10/02/parsing-wikipedia-xml-dump-in-elixir-using-erlsom/)
+
 ### Sep/2014
 
 * [Introduction to Elixir v1.0.0 by Example (I)](http://www.watchsumo.com/posts/introduction-to-elixir-v1-0-0-by-example-i)
