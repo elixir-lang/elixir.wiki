@@ -22,6 +22,6 @@
 
 ---
 
-* **[Programming Elixir (beta)](http://pragprog.com/book/elixir/programming-elixir) by Dave Thomas, 2014**
+* **[Programming Elixir](http://pragprog.com/book/elixir/programming-elixir) by Dave Thomas, 2014**
   
-  The book provides introduction to functional and concurrent programming with Elixir. Electronic version is available for purchase. Paper book will go to print after Elixir 1.0 comes out.
+  The book provides introduction to functional and concurrent programming with Elixir. Available both as electronic version and in print.
