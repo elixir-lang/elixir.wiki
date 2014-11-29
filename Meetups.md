@@ -14,6 +14,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Portland Erlang and Elixir User Group [[meetup.com site](http://www.meetup.com/Portland-Erlang-User-Group/)]
 * Detroit Erlang and Elixir Meetup [[meetup.com site](http://www.meetup.com/Detroit-Erlang-and-Elixir-Meetup/)]
 * Seattle Erlang and Elixir User Group
+* Boston Elixir [[meetup.com site](http://www.meetup.com/Boston-Elixir/)]
 [[meetup.com site](http://www.meetup.com/Seattle-Erlang-User-Group/)]
 
 ## Europe
