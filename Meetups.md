@@ -9,12 +9,12 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Dayton Elixir (Dayton, Ohio) [[meetup.com site](http://www.meetup.com/DaytonElixir/)]
 * Austin Elixir (Austin, Texas) [[meetup.com site](http://www.meetup.com/Austin-Elixir/)]
 * NashFP (Nashville, Tennessee) [[site](http://nashfp.org/)] - not strictly Elixir focused, but lots of Elixirists and Elixir-related content
-* ChicagoElixir [[meetup.com site](http://www.meetup.com/ChicagoElixir/)][[@BostonElixir](http://twitter.com/bostonelixir)]
+* ChicagoElixir [[meetup.com site](http://www.meetup.com/ChicagoElixir/)]
 * Pittsburgh Code & Supply [[meetup.com site](http://meetup.com/Pittsburgh-Code-Supply/)]
 * Portland Erlang and Elixir User Group [[meetup.com site](http://www.meetup.com/Portland-Erlang-User-Group/)]
 * Detroit Erlang and Elixir Meetup [[meetup.com site](http://www.meetup.com/Detroit-Erlang-and-Elixir-Meetup/)]
 * Seattle Erlang and Elixir User Group [[meetup.com site](http://www.meetup.com/Seattle-Erlang-User-Group/)]
-* Boston Elixir [[meetup.com site](http://www.meetup.com/Boston-Elixir/)]
+* Boston Elixir [[meetup.com site](http://www.meetup.com/Boston-Elixir/)][[@BostonElixir](http://twitter.com/bostonelixir)]
 
 ## Europe
 * Austrian meetup [[site](http://www.meetup.com/Vienna-BEAMers)] [[@ViennaBEAMers](https://twitter.com/viennabeamers)]
