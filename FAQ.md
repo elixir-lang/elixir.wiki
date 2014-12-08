@@ -1,6 +1,9 @@
 ### 1. What are the main problem domains Elixir is suitable for?
 
-In short: data processing, network related tasks (from plain sockets to web servers and frameworks), writing reliable, distributed, and highly available software.
+In short:
+* data processing
+* network related tasks: from plain sockets to web servers and frameworks
+* writing reliable, distributed, and highly available software.
 
 ### 2. Can Elixir be used to write programs that rely heavily on fast numerical computations?
 
@@ -19,7 +22,7 @@ Here are a few resources on the subject that describe technical computing in Erl
 
 ### 4. Why is my list of integers printed as a string?
 
-For example,
+For example:
 
 ```
 iex(1)> [27, 35, 51]
@@ -28,7 +31,7 @@ iex(1)> [27, 35, 51]
 
 Pretty-printing of lists is done by using Erlang's native function. It is designed to print lists as strings when all elements of the list are valid ASCII codes.
 
-You can avoid this by appending 0 to your list, or by disabling char list printing:
+You can avoid this by appending `0` to your list, or by disabling char list printing:
 
 ```
 iex(2)> [27, 35, 51] ++ [0]
