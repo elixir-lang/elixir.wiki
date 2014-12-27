@@ -7,7 +7,7 @@ Links are grouped by Month/YEAR, sorted by the date they were published. Feel fr
 ### Oct/2014
 
 * [Producer-Consumer problem in Elixir](http://benjamintanweihao.github.io/blog/2014/10/11/producer-consumer-problem-in-elixir/)
-* [Parsing the Wikipedia XML Dump in Elixir Using Erlsom (or, Big Data in Elixir)](http://benjamintanweihao.github.io/blog/2014/10/02/parsing-wikipedia-xml-dump-in-elixir-using-erlsom/)
+* [Parsing the Wikipedia XML Dump in Elixir Using Erlsom (or, Big Data in Elixir)](http://benjamintanweihao.github.io/blog/2014/10/01/parsing-wikipedia-xml-dump-in-elixir-using-erlsom/)
 
 ### Sep/2014
 
