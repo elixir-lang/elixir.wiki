@@ -21,9 +21,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Hamburg meetup [[site](http://www.meetup.com/Hamburg-BEAMers)] [[@HamburgBEAMers](https://twitter.com/hamburgbeamers)]
 * Berlin meetup [[site](http://www.meetup.com/Elixir-Berlin/)]
 * FP AMS (Amsterdam) [[meetup.com site](http://www.meetup.com/fp-ams)] - not strictly Elixir focused, but quite a few Elixirists
-* Gothenburg meetup [[meetup.com site](http://www.meetup.com/Got-ex/)]
 * London meetup [[site](http://www.meetup.com/Elixir-London/)] [[@ElixirLangUK](https://twitter.com/ElixirLangUK)]
-* Northwest Alchemists (Russia, St. Petersburg) [[site](http://www.meetup.com/Northwest-Alchemists-Elixir-User-Group/)] [[G+](https://plus.google.com/communities/104090345216279616509)]
 * Stockholm Elixir [[meetup.com site](http://www.meetup.com/stockholm-elixir/)] [[@StockholmElixir](https://twitter.com/StockholmElixir)]
 * Zagreb Elixir [[site](http://www.meetup.com/ZgElixir/)]
 * Belgian Elixir Study Group [[site](http://www.meetup.com/devspace-elixir-study-group/)]
