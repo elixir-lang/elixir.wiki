@@ -10,6 +10,12 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 Links are grouped by Month/Year. Feel free to add links to additional podcasts.  Please link to the page that has the show notes for that specific episode.
 
+### December/2014
+
+* [.NET Rocks podcast: Programming in Elixir with Bryan Hunter](http://www.dotnetrocks.com/default.aspx?showNum=1080)
+
+  An interview with Bryan Hunter, who is explaining Elixir advantages.
+
 ### April/2014
 
 * [Fun, functional, and teachable?](http://programming.oreilly.com/2014/04/fun-functional-and-teachable.html)
