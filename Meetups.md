@@ -16,6 +16,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Seattle Erlang and Elixir User Group [[meetup.com site](http://www.meetup.com/Seattle-Erlang-User-Group/)]
 * Boston Elixir [[meetup.com site](http://www.meetup.com/Boston-Elixir/)][[@BostonElixir](http://twitter.com/bostonelixir)]
 * Northern Virginia - NoVA Elixir [[meetup.com site](http://www.meetup.com/NoVA-Elixir-Meetup/)][[@NoVAElixir](http://twitter.com/NoVAElixir)]
+* Bogotá |> Elixir [[meetup.com site](http://www.meetup.com/Bogota-Elixir/)][[@BogotaElixir]
 
 ## Europe
 * Austrian meetup [[site](http://www.meetup.com/Vienna-BEAMers)] [[@ViennaBEAMers](https://twitter.com/viennabeamers)]
