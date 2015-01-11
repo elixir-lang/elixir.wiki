@@ -16,6 +16,12 @@ Links are grouped by Month/Year. Feel free to add links to additional podcasts. 
 
   An interview with Bryan Hunter, who is explaining Elixir advantages.
 
+### October/2014
+
+* [Functional Geekery Episode 17 – José Valim](http://www.functionalgeekery.com/episode-17-jose-valim/)
+  Functional Geekery
+  In this episode Steven Proctor talks to José about the decision to create a new language, design of Elixir and much, much more.
+
 ### April/2014
 
 * [Fun, functional, and teachable?](http://programming.oreilly.com/2014/04/fun-functional-and-teachable.html)
