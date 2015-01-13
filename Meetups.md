@@ -29,6 +29,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Belgian Elixir Study Group [[site](http://www.meetup.com/devspace-elixir-study-group/)]
 * CPHex (Copenhagen Elixir) [[twitter](https://twitter.com/cph_ex)]
 * Lisbon Elixir Meetup [[meetup.com site](http://www.meetup.com/lisbon-elixir/)] [[github](https://github.com/lisbon-elixir)] [[@lisbonelixir](https://twitter.com/lisbonelixir)]
+* Amsterdam Elixir Meetup [[meetup.com site](http://www.meetup.com/Amsterdam-exs/)] [[@amselixir](https://twitter.com/amselixir)]
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
