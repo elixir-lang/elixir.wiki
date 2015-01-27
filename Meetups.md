@@ -7,6 +7,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 ## Americas
 * Erlang and Elixir Buenos Aires User Group [[site](http://erlangba.com/)] [[meetup.com site](http://www.meetup.com/Erlang-Buenos-Aires/)]
 * Dayton Elixir (Dayton, Ohio) [[meetup.com site](http://www.meetup.com/DaytonElixir/)]
+* Cincinnati Elixir (Cincinnati, Ohio) [[meetup.com site](http://www.meetup.com/Cincinnati-Elixir-Meetup/)]
 * Austin Elixir (Austin, Texas) [[meetup.com site](http://www.meetup.com/Austin-Elixir/)]
 * NashFP (Nashville, Tennessee) [[site](http://nashfp.org/)] - not strictly Elixir focused, but lots of Elixirists and Elixir-related content
 * ChicagoElixir [[meetup.com site](http://www.meetup.com/ChicagoElixir/)]
