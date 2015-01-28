@@ -10,6 +10,12 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 Links are grouped by Month/Year. Feel free to add links to additional podcasts.  Please link to the page that has the show notes for that specific episode.
 
+### January/2015
+
+* [Mostly Erlang podcast: 053 Elixir Tools and Testing for Erlang](http://mostlyerlang.com/2015/01/13/053-elixir-tools-and-testing-for-erlang/)
+
+  The meta programming of Elixir makes for some very powerful testing tools for testing systems, Bruce Tate joins the podcast to talk about what they are doing and how we can learn from it.
+
 ### December/2014
 
 * [.NET Rocks podcast: Programming in Elixir with Bryan Hunter](http://www.dotnetrocks.com/default.aspx?showNum=1080)
