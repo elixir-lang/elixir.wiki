@@ -4,6 +4,9 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 * "Talk name" by Author (Event) [link to video] [link to slides]
 
+### August 2014
+
+* [Elixir Conf 2014](http://confreaks.tv/events/elixirconf2014)
 
 ### June 2014
 
