@@ -11,11 +11,12 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 ### June 2014
 
 * "Ruby + Elixir: Polyglottin' FTW!" by Benjamin Tan Wei Hao ([RedDotRubyConf](http://www.reddotrubyconf.com/) in Singapore) [[slides](https://speakerdeck.com/benjamintan/ruby-plus-elixir-polyglottin-ftw)]
+
 * "A Sip Of Elixir" by Onorio Catenacci ([PghTechFest](http://pghtechfest.com/) in Pittsburgh, PA)  
 
 ### May 2014
 
-* "Elixir: The Power of Erlang, the Joy of Ruby" by Dave Thomas (goto; conference) [[video](https://www.youtube.com/watch?v=lww1aZ-ldz0)] [[slides](http://gotocon.com/dl/goto-chicago-2014/slides/DaveThomas_ElixirThePowerOfErlangTheJoyOfRuby.pdf)]
+* "Elixir: The Power of Erlang, the Joy of Ruby" by Dave Thomas (goto - Intl. Software Dev. Conf.) [[video](https://www.youtube.com/watch?v=lww1aZ-ldz0)] [[slides](http://gotocon.com/dl/goto-chicago-2014/slides/DaveThomas_ElixirThePowerOfErlangTheJoyOfRuby.pdf)]
 
 * "Elixir = Ruby, A Pattern Matching" by Johnny Winn (Scottish Ruby Conference) [[video](http://programme2014.scottishrubyconference.com/proposals/131/video)]
 
