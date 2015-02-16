@@ -7,7 +7,23 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 ### August 2014
 
 * [Elixir Conf 2014](http://confreaks.tv/events/elixirconf2014)
- 
+  * "Elixir Elevated"                                              by Greg Vaughn             [[video](https://www.youtube.com/watch?v=R_8ehmGTVbw)]
+  * "Elixir - Evaluating Performance of Language"                  by Filipe Varjão           [[video](https://www.youtube.com/watch?v=zNNGTiTArJw)]
+  * "Elixir in an Enterprise Telecommunications Product"           by Stephen Pallen          [[video](https://www.youtube.com/watch?v=aV80O9cvDDw)]
+  * "Erlang Rationale"                                             by Robert Virding          [[video](https://www.youtube.com/watch?v=rt8h_xeESLg)]
+  * "Fear and the Evolution of Languages"                          by Bruce Tate              [[video](https://www.youtube.com/watch?v=hxNalzuBbSw)]
+  * "Hex - How it was built"                                       by Eric Meadows–Jönsson    [[video](https://www.youtube.com/watch?v=VAa7YnZo0hU)]
+  * "Introduction to Elixir for Rubyists"                       by Josh Adams & Robby Clement [[video](https://www.youtube.com/watch?v=XbD1Emhm31w)]
+  * "Keynote: Elixir"                                              by José Valim              [[video](https://www.youtube.com/watch?v=aZXc11eOEpI)]
+  * "Keynote: Think Different"                                     by Dave Thomas             [[video](https://www.youtube.com/watch?v=5hDVftaPQwY)]
+  * "OTP In Production: The Nitty-Gritty Details Of Game Servers"  by Martin Schurrer         [[video](https://www.youtube.com/watch?v=5LRDICEETRE)]
+  * "Rise of The Phoenix - Building an Elixir Web Framework"       by Chris McCord            [[video](https://www.youtube.com/watch?v=3jMbzGv_6tA)]
+  * "Speaker Panel" by Dave Thomas, José Valim, Robert Virding, Francesco Cesarini, Chris McCord, Bruce Tate          [[video](https://www.youtube.com/watch?v=kMLmy4hCx3c)]
+  * "The Excitement of Elixir"                                     by Devin Torres            [[video](https://www.youtube.com/watch?v=W9BOAuM20NI)]
+  * "The First Few Sips"                                           by Richard Bishop          [[video](https://www.youtube.com/watch?v=ptZHBePX0oI)]
+  * "Thinking in a Highly Concurrent, Mostly-functional Language"  by Francesco Cesarini      [[video](https://www.youtube.com/watch?v=d5G3P2iosmA)]
+  * "Writing Command Line Applications with Elixir"                by James Smith             [[video](https://www.youtube.com/watch?v=7l_fDU86pr4)]
+
 ### June 2014
 
 * "Ruby + Elixir: Polyglottin' FTW!" by Benjamin Tan Wei Hao ([RedDotRubyConf](http://www.reddotrubyconf.com/) in Singapore) [[slides](https://speakerdeck.com/benjamintan/ruby-plus-elixir-polyglottin-ftw)]
