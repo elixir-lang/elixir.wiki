@@ -42,15 +42,12 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 ### Mar 2014
 
-* "Distributed Robots with Elixir" by Robby Clements, Josh Adams (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=7VTF3vqY0Y0)]
-
-* "Bitcoin & Elixir: Living the Cutting Edge" by Yurii Rashkovskii (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=ySkC4vxBfko)]
-
-* "Pipe Dreams - Getting More out of Elixir Pipes" by Bruce Tate (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=QP3Ffc5cU_U)]
-
-* "Catalyse Change" by José Valim and Dave Thomas (Erlang Factory 2014) [[video](https://www.youtube.com/watch?v=Djv4C9H9yz4)]
-
-* "Write Less, Do More (and Have Fun!) with Elixir Macros" by Chris McCord (Erlang Factory 2014) [[video](http://chrismccord.com/blog/2014/03/13/write-less-do-more-and-have-fun-with-elixir-macros/)]
+* [Erlang Factory 2014](http://confreaks.tv/events/elixirconf2014)
+  * "Bitcoin & Elixir: Living the Cutting Edge"                by Yurii Rashkovskii [[video](https://www.youtube.com/watch?v=ySkC4vxBfko)]
+  * "Catalyse Change"                                          by José Valim and Dave Thomas  [[video](https://www.youtube.com/watch?v=Djv4C9H9yz4)]
+  * "Distributed Robots with Elixir"                           by Robby Clements, Josh Adams [[video](https://www.youtube.com/watch?v=7VTF3vqY0Y0)]
+  * "Pipe Dreams - Getting More out of Elixir Pipes"           by Bruce Tate [[video](https://www.youtube.com/watch?v=QP3Ffc5cU_U)]
+  * "Write Less, Do More (and Have Fun!) with Elixir Macros"   by Chris McCord [[video](http://chrismccord.com/blog/2014/03/13/write-less-do-more-and-have-fun-with-elixir-macros/)]
 
 * Series of introductory Elixir videos by @bitwalker on [Developer Download](https://www.youtube.com/playlist?list=PLAxC812czpLGh5nYPu3kKBBk3AMiufzHB)
   * An Overview on Elixir [[video](https://www.youtube.com/watch?v=V4NYQ2ihPq0)]
