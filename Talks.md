@@ -42,7 +42,7 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 ### Mar 2014
 
-* [Erlang Factory 2014](http://confreaks.tv/events/elixirconf2014)
+* [Erlang Factory 2014](http://www.erlang-factory.com/sfbay2014/)
   * "Bitcoin & Elixir: Living the Cutting Edge"                by Yurii Rashkovskii [[video](https://www.youtube.com/watch?v=ySkC4vxBfko)]
   * "Catalyse Change"                                          by José Valim and Dave Thomas  [[video](https://www.youtube.com/watch?v=Djv4C9H9yz4)]
   * "Distributed Robots with Elixir"                           by Robby Clements, Josh Adams [[video](https://www.youtube.com/watch?v=7VTF3vqY0Y0)]
