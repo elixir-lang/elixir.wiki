@@ -27,6 +27,7 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
   * "The First Few Sips"                                           by Richard Bishop          [[video](https://www.youtube.com/watch?v=ptZHBePX0oI)]
   * "Thinking in a Highly Concurrent, Mostly-functional Language"  by Francesco Cesarini      [[video](https://www.youtube.com/watch?v=d5G3P2iosmA)]
   * "Writing Command Line Applications with Elixir"                by James Smith             [[video](https://www.youtube.com/watch?v=7l_fDU86pr4)]
+* "Taming the Command Line and Erlang Ports" by Alexei Sholik [[video] (https://www.youtube.com/watch?v=uxGMfr0jDPU)]
 
 ### June 2014
 
