@@ -4,6 +4,10 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 * "Talk name" by Author (Event) [link to video] [link to slides]
 
+### September 2014
+
+* "Idioms for Building Distributed Fault-Tolerant Applications with Elixir" by José Valim (GOTO Aarhus Conference) [[video](https://www.youtube.com/watch?v=B4rOG9Bc65Q)]
+
 ### August 2014
 
 * [Elixir Conf 2014](http://confreaks.tv/events/elixirconf2014)
