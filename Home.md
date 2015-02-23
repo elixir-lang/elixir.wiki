@@ -13,7 +13,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 * [[Meetups]]
 * [[Conferences]]
 
-### Projects
+### Project aggregators
 
 * [hex.pm](http://hex.pm/) - Hex is a package manager for the Erlang VM ecosystem
 * [Awesome Elixir](https://github.com/h4cc/awesome-elixir) - a curated list of Elixir projects
