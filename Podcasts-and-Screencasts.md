@@ -16,6 +16,10 @@ Links are grouped by Month/Year. Feel free to add links to additional podcasts. 
 
   The meta programming of Elixir makes for some very powerful testing tools for testing systems, Bruce Tate joins the podcast to talk about what they are doing and how we can learn from it.
 
+* [Grok podcast: 125, 126 and 127](http://www.grokpodcast.com/series/elixir/)
+
+  A brazilian podcast talking to José Valim about the origins of Elixir, some technical aspects, the community and the future of this language (in portuguese).
+
 ### December/2014
 
 * [.NET Rocks podcast: Programming in Elixir with Bryan Hunter](http://www.dotnetrocks.com/default.aspx?showNum=1080)
