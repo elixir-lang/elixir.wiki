@@ -2,22 +2,21 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 ### Learning resources
 
-* [[Blogs]]
+* [[Articles]]
 * [[Podcasts and Screencasts]]
 * [[Talks]]
-* [[Books]]
 * [[Translations]]
-
-### Other Elixir-related resources
-
-* [[Articles]]
-* [[Projects]]
-* [[Newsletters]]
+* [Learning resources on elixir-lang.org](http://elixir-lang.org/learning.html)
 
 ### Real life activities
 
 * [[Meetups]]
 * [[Conferences]]
+
+### Projects
+
+* [hex.pm](http://hex.pm/) - Hex is a package manager for the Erlang VM ecosystem
+* [Awesome Elixir](https://github.com/h4cc/awesome-elixir) - a curated list of Elixir projects
 
 ### Misc
 
