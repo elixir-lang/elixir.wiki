@@ -2,7 +2,7 @@ In this page we keep links to articles people have written about Elixir.
 
 ## Aggregators
 
-* [Elixir Radar](http://blog.plataformatec.com.br/2015/01/introducing-elixir-radar-the-weekly-email-newsletter-about-elixir/) is a newsletter by Plataformatec containing news about Elixir and the ecossystem
+* [Elixir Radar](http://plataformatec.com.br/elixir-radar) is a newsletter by Plataformatec containing news about Elixir and the ecossystem
 
 * An [Elixir Planet](http://planet.elixircentral.com/) meta blog is available. If you have a Elixir related blog, please consider adding your feed to it.
 
