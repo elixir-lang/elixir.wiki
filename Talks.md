@@ -10,6 +10,8 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 * "Implementing Languages on the BEAM" by Robert Virding (Code Mesh London 2014) [[video](https://www.youtube.com/watch?v=c-YwBpJu3vc)]
 
+* "Tackling Dirty Jobs with Erlang's Schedulers" by Steve Vinoski [[video](https://www.youtube.com/watch?v=nw2eIB6bTxY)]
+
 ### September 2014
 
 * "Idioms for Building Distributed Fault-Tolerant Applications with Elixir" by José Valim (GOTO Aarhus Conference) [[video](https://www.youtube.com/watch?v=B4rOG9Bc65Q)]
