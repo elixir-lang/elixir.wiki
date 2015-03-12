@@ -4,6 +4,10 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 * "Talk name" by Author (Event) [link to video] [link to slides]
 
+### December 2014
+
+* "Implementing Languages on the BEAM" by Robert Virding (Code Mesh London 2014) [[video](https://www.youtube.com/watch?v=c-YwBpJu3vc)]
+
 ### September 2014
 
 * "Idioms for Building Distributed Fault-Tolerant Applications with Elixir" by José Valim (GOTO Aarhus Conference) [[video](https://www.youtube.com/watch?v=B4rOG9Bc65Q)]
