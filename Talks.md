@@ -6,6 +6,8 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 ### December 2014
 
+* "Connecting Things Together is Really Difficult but it Could and Should be Rather Easy" by Joe Armstrong (Code Mesh London 2014) [[video](https://www.youtube.com/watch?v=FqlewYgUcZU)]
+
 * "Implementing Languages on the BEAM" by Robert Virding (Code Mesh London 2014) [[video](https://www.youtube.com/watch?v=c-YwBpJu3vc)]
 
 ### September 2014
