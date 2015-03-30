@@ -4,6 +4,16 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 * "Talk name" by Author (Event) [link to video] [link to slides]
 
+### March 2015
+
+* [Erlang Factory 2015](http://www.erlang-factory.com/sfbay2015/)
+  * "Hex Package Manager"                                      by Eric Meadows Jonsson [[video](https://www.youtube.com/watch?v=sNE5Tu1NGjc)]
+  * "MongooseIM + Phoenix"                                     by Michal Slaski & Sonny Scroggin [[video](https://www.youtube.com/watch?v=1TpK4NDEEVA)]
+  * "Panel Discussion"  by Bruce Tate, Guido van Rossum, John Hughes, José Valim, Robert Virding [[video](https://www.youtube.com/watch?v=oZwfi8JZ3kU)]
+  * "Tests Can Be Beautiful"                                   by Bruce Tate [[video](https://www.youtube.com/watch?v=sDMngNP7pOw)]
+  * "Testing for Concurrency Errors in Elixir Code with QuickCheck" by Thomas Arts [[video](https://www.youtube.com/watch?v=zkL9VGIN5HA)]
+  * "What Elixir is About"                                     by José Valim [[video](https://www.youtube.com/watch?v=Lqo9-pQuRKE)]
+
 ### December 2014
 
 * "Connecting Things Together is Really Difficult but it Could and Should be Rather Easy" by Joe Armstrong (Code Mesh London 2014) [[video](https://www.youtube.com/watch?v=FqlewYgUcZU)]
