@@ -20,6 +20,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Bogotá |> Elixir [[meetup.com site](http://www.meetup.com/Bogota-Elixir/)][[@BogotaElixir](https://twitter.com/BogotaElixir)]
 * LA Elixir Programming Language Meetup [[meetup.com site](http://www.meetup.com/LA-Elixir-Meetup/)]
 * Monterrey, Mexico meetup [[meetup.com site](http://www.meetup.com/Usuarios-de-Elixir-Erlang-de-Monterrey/)]
+* Atlanta Elixir meetup [[meetup.com site](http://www.meetup.com/atlantaelixir/)]
 
 ## Europe
 * Austrian meetup [[site](http://www.meetup.com/Vienna-BEAMers)] [[@ViennaBEAMers](https://twitter.com/viennabeamers)]
