@@ -9,6 +9,7 @@ This table provides a canonical location and format for recording test results.
 | OS X       | 10.9.5     | + | Booker Bense      |
 | OS X       | 10.10.2    | + | Stéphane Wirtel   |
 | RHEL       | 6          | + | Booker Bense      | 
+| Ubuntu     | 14.10 arm7l| + | Jim Tittsler      |
 
 ## Issues
 
