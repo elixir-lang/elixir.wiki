@@ -35,6 +35,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Lisbon Elixir Meetup [[meetup.com site](http://www.meetup.com/lisbon-elixir/)] [[github](https://github.com/lisbon-elixir)] [[@lisbonelixir](https://twitter.com/lisbonelixir)]
 * Amsterdam Elixir Meetup [[meetup.com site](http://www.meetup.com/Amsterdam-Elixir/)] [[@amselixir](https://twitter.com/amselixir)]
 * Paris Elixir Mixer [[meetup.com site](http://www.meetup.com/elixir/)] [[@parix_ex](https://twitter.com/paris_ex)]
+* Kraków meetup [[site](http://www.meetup.com/Elixir-Krakow/)] 
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
