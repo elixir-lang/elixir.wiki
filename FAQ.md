@@ -20,6 +20,10 @@ Here are a few resources on the subject that describe technical computing in Erl
 
 `iex -S mix` inside your project's directory.
 
+#### 3.1. How to have my IEx session history to be persistent over different IEx sessions?
+
+There's a very nice module [[erlang-history](https://github.com/ferd/erlang-history.git)] that does the trick for both elixir and erlang shells.
+
 ### 4. Why is my list of integers printed as a string?
 
 For example:
