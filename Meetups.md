@@ -10,6 +10,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Cincinnati Elixir (Cincinnati, Ohio) [[meetup.com site](http://www.meetup.com/Cincinnati-Elixir-Meetup/)]
 * Austin Elixir (Austin, Texas) [[meetup.com site](http://www.meetup.com/Austin-Elixir/)]
 * NashFP (Nashville, Tennessee) [[site](http://nashfp.org/)] - not strictly Elixir focused, but lots of Elixirists and Elixir-related content
+* elixir-nash (Nashville, Tennessee) [[site](http://www.meetup.com/elixir-nash/)]
 * ChicagoElixir [[meetup.com site](http://www.meetup.com/ChicagoElixir/)]
 * Pittsburgh Code & Supply [[meetup.com site](http://meetup.com/Pittsburgh-Code-Supply/)]
 * Portland Erlang and Elixir User Group [[meetup.com site](http://www.meetup.com/Portland-Erlang-User-Group/)]
