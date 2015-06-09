@@ -24,19 +24,21 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Atlanta Elixir meetup [[meetup.com site](http://www.meetup.com/atlantaelixir/)]
 
 ## Europe
-* Austrian meetup [[site](http://www.meetup.com/Vienna-BEAMers)] [[@ViennaBEAMers](https://twitter.com/viennabeamers)]
+* Elixir Austria (Vienna) [[site](http://www.meetup.com/Elixir-Vienna)] 
 * Hamburg meetup [[site](http://www.meetup.com/Hamburg-BEAMers)] [[@HamburgBEAMers](https://twitter.com/hamburgbeamers)]
 * Berlin meetup [[site](http://www.meetup.com/Elixir-Berlin/)]
 * FP AMS (Amsterdam) [[meetup.com site](http://www.meetup.com/fp-ams)] - not strictly Elixir focused, but quite a few Elixirists
 * London meetup [[site](http://www.meetup.com/Elixir-London/)] [[@ElixirLangUK](https://twitter.com/ElixirLangUK)]
 * Stockholm Elixir [[meetup.com site](http://www.meetup.com/stockholm-elixir/)] [[@StockholmElixir](https://twitter.com/StockholmElixir)]
 * Zagreb Elixir [[site](http://www.meetup.com/ZgElixir/)]
+* Elixir Slovenia [[site](http://www.meetup.com/Elixir-Slovenia)] 
 * Belgian Elixir Study Group [[site](http://www.meetup.com/devspace-elixir-study-group/)]
 * CPHex (Copenhagen Elixir) [[twitter](https://twitter.com/cph_ex)]
 * Lisbon Elixir Meetup [[meetup.com site](http://www.meetup.com/lisbon-elixir/)] [[github](https://github.com/lisbon-elixir)] [[@lisbonelixir](https://twitter.com/lisbonelixir)]
 * Amsterdam Elixir Meetup [[meetup.com site](http://www.meetup.com/Amsterdam-Elixir/)] [[@amselixir](https://twitter.com/amselixir)]
 * Paris Elixir Mixer [[meetup.com site](http://www.meetup.com/elixir/)] [[@parix_ex](https://twitter.com/paris_ex)]
 * Kraków meetup [[site](http://www.meetup.com/Elixir-Krakow/)] 
+* Elixir Bulgaria (Sofia) [[site](http://www.meetup.com/Elixir-Sofia)] 
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
