@@ -39,6 +39,8 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Paris Elixir Mixer [[meetup.com site](http://www.meetup.com/elixir/)] [[@parix_ex](https://twitter.com/paris_ex)]
 * Kraków meetup [[site](http://www.meetup.com/Elixir-Krakow/)] 
 * Elixir Bulgaria (Sofia) [[site](http://www.meetup.com/Elixir-Sofia)] 
+* The Basel Erlang & Elixir Guild (Switzerland) [[site]](http://www.meetup.com/The-Basel-Erlang-Guild/)
+* Zürich Erlang & Elixir User Group (Switzerland) [[site]](http://www.meetup.com/Zurich-Erlang-User-Group/)
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
