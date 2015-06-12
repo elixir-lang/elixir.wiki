@@ -22,6 +22,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * LA Elixir Programming Language Meetup [[meetup.com site](http://www.meetup.com/LA-Elixir-Meetup/)]
 * Monterrey, Mexico meetup [[meetup.com site](http://www.meetup.com/Usuarios-de-Elixir-Erlang-de-Monterrey/)] [[@CodersMty_org](https://twitter.com/codersmty_org)]
 * Atlanta Elixir meetup [[meetup.com site](http://www.meetup.com/atlantaelixir/)]
+* Kansas City Elixir Users Group [[metup.com site](http://www.meetup.com/KC-Elixir-Users-Group/)]
 
 ## Europe
 * Elixir Austria (Vienna) [[site](http://www.meetup.com/Elixir-Vienna)] 
