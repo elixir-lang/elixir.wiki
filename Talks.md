@@ -4,6 +4,10 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 * "Talk name" by Author (Event) [link to video] [link to slides]
 
+### April 2015
+
+* "Rewriting a Ruby application in Elixir" by Claudio Ortolina (ElixirConf EU 2015) [[video](https://www.youtube.com/watch?v=lho1e04Gzzs&index=8&list=PLWbHc_FXPo2jBXpr1IjyUgJ7hNS1eTf7H)]
+
 ### March 2015
 
 * [Erlang Factory 2015](http://www.erlang-factory.com/sfbay2015/)
