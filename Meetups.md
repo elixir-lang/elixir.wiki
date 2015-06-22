@@ -50,3 +50,5 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Elixir-Chennai (Chennai, India) [[site](http://elixir-chennai.github.io/)] [[Github](https://github.com/elixir-chennai)]
 
 ## Australia/New Zealand
+
+* Brisbane, Queensland, Australia [[site](http://www.meetup.com/brisbane-elixir)]
