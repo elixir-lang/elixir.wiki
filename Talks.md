@@ -6,7 +6,9 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 ### April 2015
 
-* "Rewriting a Ruby application in Elixir" by Claudio Ortolina (ElixirConf EU 2015) [[video](https://www.youtube.com/watch?v=lho1e04Gzzs&index=8&list=PLWbHc_FXPo2jBXpr1IjyUgJ7hNS1eTf7H)]
+* [ElixirConf EU 2015](http://www.elixirconf.eu/)
+  * "Rewriting a Ruby application in Elixir" by Claudio Ortolina [[video](https://www.youtube.com/watch?v=lho1e04Gzzs&index=8&list=PLWbHc_FXPo2jBXpr1IjyUgJ7hNS1eTf7H)]
+  * "What's Ahead for Elixir?" by José Valim [[video](https://www.youtube.com/watch?v=EaP0y4pdKD0)]
 
 ### March 2015
 
