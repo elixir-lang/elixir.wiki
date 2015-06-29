@@ -52,3 +52,4 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 ## Australia/New Zealand
 
 * Brisbane, Queensland, Australia [[site](http://www.meetup.com/brisbane-elixir)]
+* Melbourne, Victoria, Australia [[site](http://www.meetup.com/Elixir-Melbourne/)]
