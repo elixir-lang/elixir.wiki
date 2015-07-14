@@ -24,6 +24,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Monterrey, Mexico meetup [[meetup.com site](http://www.meetup.com/Usuarios-de-Elixir-Erlang-de-Monterrey/)] [[@CodersMty_org](https://twitter.com/codersmty_org)]
 * Atlanta Elixir meetup [[meetup.com site](http://www.meetup.com/atlantaelixir/)]
 * Kansas City Elixir Users Group [[metup.com site](http://www.meetup.com/KC-Elixir-Users-Group/)]
+* ElixirMN (Minneapolis/St. Paul) [[site](http://elixir.mn)][[@ElixirMN](https://twitter.com/ElixirMN)]
 
 ## Europe
 * Elixir Austria (Vienna) [[site](http://www.meetup.com/Elixir-Vienna)] 
