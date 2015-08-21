@@ -48,6 +48,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Elixir Bulgaria (Sofia) [[site](http://www.meetup.com/Elixir-Sofia)] 
 * The Basel Erlang & Elixir Guild (Switzerland) [[site](http://www.meetup.com/The-Basel-Erlang-Guild/)]
 * Zürich Erlang & Elixir User Group (Switzerland) [[site](http://www.meetup.com/Zurich-Erlang-User-Group/)]
+* Halle Elixir Meetup [[site](http://www.meetup.com/de/Halle-Elixir/)]
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
