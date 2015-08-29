@@ -4,6 +4,10 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 * "Talk name" by Author (Event) [link to video] [link to slides]
 
+### June 2015
+
+* "Implementing the logic for a board game in Elixir" by Torben Hoffmann (NDC OSLO 2015) [[video](https://vimeo.com/131757761)]
+
 ### April 2015
 
 * [ElixirConf EU 2015](http://www.elixirconf.eu/)
