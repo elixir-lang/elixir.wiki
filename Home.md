@@ -2,7 +2,6 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 ### Learning resources
 
-* [[Articles]]
 * [[Podcasts and Screencasts]]
 * [[Talks]]
 * [[Translations]]
