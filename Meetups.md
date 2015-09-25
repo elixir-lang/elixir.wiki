@@ -56,6 +56,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Sapporo.beam (Sapporo, Japan) [[site](http://sapporo-beam.github.io/)] [[Github](https://github.com/sapporo-beam)]
 * Elixir Chiang Mai [[G+](https://plus.google.com/communities/104373497559311644664)] 
 * Elixir-Chennai (Chennai, India) [[site](http://elixir-chennai.github.io/)] [[Github](https://github.com/elixir-chennai)]
+* Elixir-Bangalore (Bangalore, India) [[meetup](http://www.meetup.com/Bangalore-Elixir-Meetup/)] [[twitter](https://twitter.com/ElixirBLR)]
 
 ## Australia/New Zealand
 
