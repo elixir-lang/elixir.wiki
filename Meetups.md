@@ -27,7 +27,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Kansas City Elixir Users Group [[meetup.com](http://www.meetup.com/KC-Elixir-Users-Group/)]
 * ElixirMN (Minneapolis/St. Paul) [[site](http://elixir.mn)][[@ElixirMN](https://twitter.com/ElixirMN)]
 * San Francisco/Bay Area Elixir Meetup [[meetup.com](http://www.meetup.com/Bay-Area-Elixir-Meetup)]
-* Silicon Valley Erlang/Elixir Group [[meetup.com site](http://www.meetup.com/Erlang-SV)][[chat room](https://elixir-lang.slack.com/messages/silicon_valley)]
+* Silicon Valley Erlang/Elixir Group [[meetup.com](http://www.meetup.com/Erlang-SV)][[chat room](https://elixir-lang.slack.com/messages/silicon_valley)]
 * Elixir Louisville (Louisville, Kentucky) [[meetup.com](http://www.meetup.com/elixir-louisville)][[@elixir_lou](https://twitter.com/elixir_lou)]
 * Western New York Elixir/Erlang Meetup [[meetup.com](http://www.meetup.com/WNY-Elixir-Erlang-Meetup/)]
 
