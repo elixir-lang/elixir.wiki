@@ -9,6 +9,11 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 * [Elixir Fountain](https://soundcloud.com/elixirfountain)
 
   This former newsletter is now your bi-weekly source for news & interviews from around the Elixir Community. Host [Johnny Winn](https://github.com/nurugger07) reviews the top 5 stories and introduces you to the people behind the code.
+
+* [ExCasts](https://excasts.com)
+
+  Elixir-based screencasts for all skill levels by [Jason Harrelson](https://github.com/midas) and [Josh Rieken](https://github.com/facto). All screencasts are currently free (as of 10/2/15).
+
 ## Specific Episodes
 
 Links are grouped by Month/Year. Feel free to add links to additional podcasts.  Please link to the page that has the show notes for that specific episode.
