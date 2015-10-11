@@ -63,3 +63,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 
 * Brisbane, Queensland, Australia [[site](http://www.meetup.com/brisbane-elixir)]
 * Melbourne, Victoria, Australia [[site](http://www.meetup.com/Elixir-Melbourne/)]
+
+## Africa
+* Accra BEAMers[[site](http://accrabeamers.github.io/)] [[@AccraBEAMers](https://twitter.com/accrabeamers)]
+
