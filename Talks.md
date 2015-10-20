@@ -4,6 +4,39 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 * "Talk name" by Author (Event) [link to video] [link to slides]
 
+### October 2015
+
+* [ElixirConf US 2015](http://confreaks.tv/events/elixirconf2015)
+
+  * "Keynote" by José Valim [[video](http://confreaks.tv/videos/elixirconf2015-keynote)]
+  * "Keynote: The Pendulum" by Bruce Tate [[video](http://confreaks.tv/videos/elixirconf2015-keynote-the-pendulum)]
+  * "Keynote: Elixir Should Take Over the World" by Jessica Kerr [[video](http://confreaks.tv/videos/elixirconf2015-keynote-elixir-should-take-over-the-world)]
+  * "What's Next for Phoenix" by Chris McCord [[video](http://confreaks.tv/videos/elixirconf2015-what-s-next-for-phoenix)]
+  * "Confident Elixir" by Lance Halvorsen [[video](http://confreaks.tv/videos/elixirconf2015-confident-elixir)]
+  * "Release Management with Exrm and Conform" by Paul Schoenfelder [[video](http://confreaks.tv/videos/elixirconf2015-release-management-with-exrm-and-conform)]
+  * "CRDT: Datatype for the Apocalypse" by Alexander Songe [[video](http://confreaks.tv/videos/elixirconf2015-crdt-datatype-for-the-apocalypse)]
+  * "Building a visual programming tool using Elixir" by Josh Adams and Robby Clements [[video](http://confreaks.tv/videos/elixirconf2015-building-a-visual-programming-tool-using-elixir)]
+  * "Taking Phoenix beyond the browser with iOS and Apple Watch" by Justin Schneck [[video](http://confreaks.tv/videos/elixirconf2015-taking-phoenix-beyond-the-browser-with-ios-and-apple-watch)]
+  * "An Elixir Voice Survey Application" by Stephen Pallen [[video](http://confreaks.tv/videos/elixirconf2015-an-elixir-voice-survey-application)]
+  * "Breach Your Firewall Using Phoenix Channels" by Scott Smith [[video](http://confreaks.tv/videos/elixirconf2015-breach-your-firewall-using-phoenix-channels)]
+  * "Phoenix with Elm" by Alan Gardner [[video](http://confreaks.tv/videos/elixirconf2015-phoenix-with-elm)]
+  * "You spent HOW much?": Elixir for high-throughput real-time accounting" by Dan Swain [[video](http://confreaks.tv/videos/elixirconf2015-you-spent-how-much-elixir-for-high-throughput-real-time-accounting)]
+  * "Into Production" by Jamie Winsor [[video](http://confreaks.tv/videos/elixirconf2015-into-production)]
+  * "Elixir in the Browser" by Bryan Joseph [[video](http://confreaks.tv/videos/elixirconf2015-elixir-in-the-browser)]
+  * "Virtually Instructional" by Lennart Fridén [[video](http://confreaks.tv/videos/elixirconf2015-virtually-instructional)]
+  * "How To Contribute to Elixir and Phoenix" by Wendy Smoak [[video](http://confreaks.tv/videos/elixirconf2015-how-to-contribute-to-elixir-and-phoenix)]
+  * "BEAMing with Joy" by Steven Proctor [[video](http://confreaks.tv/videos/elixirconf2015-beaming-with-joy)]
+  * "The road to intellij-elixir 1.0.0" by Luke Imhoff [[video](http://confreaks.tv/videos/elixirconf2015-the-road-to-intellij-elixir-1-0-0)]
+  * "Mastering date/time handling with Elixir" by Lau Taarnskov [[video](http://confreaks.tv/videos/elixirconf2015-mastering-date-time-handling-with-elixir)]
+  * "OTP Has Done It" by Nick DeMonner [[video](http://confreaks.tv/videos/elixirconf2015-otp-has-done-it)]
+  * "Embedded Elixir in Action" by Garth Hitchens [[video](http://confreaks.tv/videos/elixirconf2015-embedded-elixir-in-action)]
+  * "Streams, External Services, and OTP" by Ben Wilson [[video](http://confreaks.tv/videos/elixirconf2015-streams-external-services-and-otp)]
+  * "Interoperability in Elixir: Dealing With the World Outside of the Beam" by James Smith [[video](http://confreaks.tv/videos/elixirconf2015-interoperability-in-elixir-dealing-with-the-world-outside-of-the-beam)]
+  * "A Deep Dive into Binaries" by Chris Maddox [[video](http://confreaks.tv/videos/elixirconf2015-a-deep-dive-into-binaries)]
+  * "Gettext for Elixir - getting serious at compile time" by Andrea Leopardi [[video](http://confreaks.tv/videos/elixirconf2015-gettext-for-elixir-getting-serious-at-compile-time)]
+  * "Composable Queries with Ecto" by Drew Olson [[video](http://confreaks.tv/videos/elixirconf2015-composable-queries-with-ecto)]
+  * "Expert Panel - Elixir Fountain Live! hosted by Johnny Winn" featuring Alan Gardner, Johnny Winn, Chris McCord, Eric Meadows-Jönsson, Bryan Joseph, José Valim, and Lennart Fridén [[video](http://confreaks.tv/videos/elixirconf2015-expert-panel-elixir-fountain-live-hosted-by-johnny-winn)]
+
 ### June 2015
 
 * "Implementing the logic for a board game in Elixir" by Torben Hoffmann (NDC OSLO 2015) [[video](https://vimeo.com/131757761)]
