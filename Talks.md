@@ -56,7 +56,7 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
   * "Lessons from Erlang VM" by Michał Ślaski [[video](https://www.youtube.com/watch?v=TkCftBMJyy0)]
   * "High Availability" by Saša Jurić [[video](https://www.youtube.com/watch?v=wYttHG3S76Y)]
   * "One project rebuilt 4 times" by Miloš Mošić and Marco Herbst [[video](https://www.youtube.com/watch?v=h_HtO8KPvsM)]
-  * "Scale, Manage and Prevent!" by Francesco Cesarian and Viktória Fördős [[video](https://www.youtube.com/watch?v=wGAc_QwD_6Q)]
+  * "Scale, Manage and Prevent!" by Francesco Cesarini and Viktória Fördős [[video](https://www.youtube.com/watch?v=wGAc_QwD_6Q)]
   * "Chat Bot: A Practical Walkthrough of the powerful Features Elixir/Erlang/OTP" by Jeff Weiss [[video](https://www.youtube.com/watch?v=NrrUyRt_B1w)]
 
 ### March 2015
