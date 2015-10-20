@@ -44,8 +44,20 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 ### April 2015
 
 * [ElixirConf EU 2015](http://www.elixirconf.eu/)
-  * "Rewriting a Ruby application in Elixir" by Claudio Ortolina [[video](https://www.youtube.com/watch?v=lho1e04Gzzs&index=8&list=PLWbHc_FXPo2jBXpr1IjyUgJ7hNS1eTf7H)]
-  * "What's Ahead for Elixir?" by José Valim [[video](https://www.youtube.com/watch?v=EaP0y4pdKD0)]
+  * "Keynote: What's Ahead for Elixir?" by José Valim [[video](https://www.youtube.com/watch?v=EaP0y4pdKD0)]
+  * "Keynote: Phoenix Takes Flight" by Chris McCord [[video](https://www.youtube.com/watch?v=fLlItGWiVFc)]
+  * "QuickCheck for Elixir - Generate Tests Automatically" by Thomas Arts [[video](https://www.youtube.com/watch?v=nbpZRm9gl50)]
+  * "Individualized Content at Web-scale" by Michael Schaefermeyer [[video](https://www.youtube.com/watch?v=xT8vDHIvurs)]
+  * "Collaborative Web-based Tetris with Phoenix" by Josh Adams [[video](https://www.youtube.com/watch?v=e_QefYcKkfk)]
+  * "Building Lego Robots with Elixir" by Torben Hoffmann [[video](https://www.youtube.com/watch?v=C8SZaV96_vk)]
+  * "Ecto" by Eric Meadows-Jönsson [[video](https://www.youtube.com/watch?v=snka1bAtZS0)]
+  * "Fast Continuous Deployment of an Elixir Gameserver" by Martin Kavalar [[video](https://www.youtube.com/watch?v=RoT8RnQHvgo)]
+  * "Rewriting a Ruby application in Elixir" by Claudio Ortolina [[video](https://www.youtube.com/watch?v=lho1e04Gzzs)]
+  * "Lessons from Erlang VM" by Michał Ślaski [[video](https://www.youtube.com/watch?v=TkCftBMJyy0)]
+  * "High Availability" by Saša Jurić [[video](https://www.youtube.com/watch?v=wYttHG3S76Y)]
+  * "One project rebuilt 4 times" by Miloš Mošić and Marco Herbst [[video](https://www.youtube.com/watch?v=h_HtO8KPvsM)]
+  * "Scale, Manage and Prevent!" by Francesco Cesarian and Viktória Fördős [[video](https://www.youtube.com/watch?v=wGAc_QwD_6Q)]
+  * "Chat Bot: A Practical Walkthrough of the powerful Features Elixir/Erlang/OTP" by Jeff Weiss [[video](https://www.youtube.com/watch?v=NrrUyRt_B1w)]
 
 ### March 2015
 
