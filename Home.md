@@ -6,6 +6,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 * [[Talks]]
 * [[Translations]]
 * [Learning resources on elixir-lang.org](http://elixir-lang.org/learning.html)
+* [[Exercism.io - Elixir](http://exercism.io/languages/elixir) - problems to solve with community involvement
 
 ### Real life activities
 
