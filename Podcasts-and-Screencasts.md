@@ -12,7 +12,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [ExCasts](https://excasts.com)
 
-  Elixir-based screencasts for all skill levels by [Jason Harrelson](https://github.com/midas) and [Josh Rieken](https://github.com/facto). All screencasts are currently free (as of 10/2/15).
+  Elixir and Phoenix screencasts for all skill levels by [Jason Harrelson](https://github.com/midas) and [Josh Rieken](https://github.com/facto). All screencasts are currently free (as of 10/2/15).
 
 ## Specific Episodes
 
