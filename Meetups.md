@@ -31,6 +31,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Elixir Louisville (Louisville, Kentucky) [[meetup.com](http://www.meetup.com/elixir-louisville)][[@elixir_lou](https://twitter.com/elixir_lou)]
 * Western New York Elixir/Erlang Meetup [[meetup.com](http://www.meetup.com/WNY-Elixir-Erlang-Meetup/)]
 * Elixir - POA (Brazil) [[meetup.com site](http://www.meetup.com/pt/Elixir-POA)]
+* Elixir |> Baltimore [[meetup.com](http://www.meetup.com/Elixir-Baltimore/)][[@baltiex](https://twitter.com/baltiex)]
 
 ## Europe
 * Elixir Austria (Vienna) [[site](http://www.meetup.com/Elixir-Vienna)] 
