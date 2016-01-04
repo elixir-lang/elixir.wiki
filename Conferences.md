@@ -1,5 +1,9 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## May 2016
+
+* [Elixir Conf EU 2016](http://www.elixirconf.eu/) in Berlin, Germany
+
 ## March 2016
 
 * [ElixirDaze](http://elixirdaze.com/) in St. Augustine, FL
@@ -10,7 +14,7 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 ## April 2015
 
-* [Elixir Conf EU 2015](http://www.elixirconf.eu/) in Kraków, Poland
+* [Elixir Conf EU 2015](http://www.elixirconf.eu/elixirconf2015) in Kraków, Poland
 
 ## July 2014
 
