@@ -58,6 +58,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Bucharest/Romania Elixir User Group [[meetup.com site](http://www.meetup.com/Bucharest-Elixir-User-Group/)] [[@ElixirLangRO](https://twitter.com/ElixirLangRO)]
 * Elixir Ruhr [[site](http://elixir.ruhr/)] [[@ElixirRuhr](https://twitter.com/ElixirRuhr)]
 * Budapest |> Elixir [[meetup.com site](http://www.meetup.com/budapest-elixir/)]
+* Silesian BEAMers [[site](http://silesian-beamers.github.io/)][[meetup.com site](http://www.meetup.com/Silesian-BEAMers/)][[@silesianbeamers](https://twitter.com/silesianbeamers)]
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
