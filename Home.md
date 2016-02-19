@@ -20,9 +20,17 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 ### Online communities
 
-* [Elixir Forum](http://elixirforum.com) - A modern, clean looking fully-featured forum launched early 2016
+**Official channels:**
+  * [#elixir-lang on freenode IRC](irc://irc.freenode.net/elixir-lang)
+  * [elixir-talk mailing list](https://groups.google.com/group/elixir-lang-talk) - Question and discussions in general about the language.
+  * [elixir-core mailing list (development)](https://groups.google.com/group/elixir-lang-core) -  Announcements and discussions related to Elixir Core (patches, features, etc).
+  * [@elixirlang on Twitter](https://twitter.com/elixirlang)
 
-
+**Community operated channels:**
+  * [Elixir on Slack](https://elixir-slackin.herokuapp.com/)
+  * [elixir tag on StackOverflow](https://stackoverflow.com/questions/tagged/elixir)
+  * [Elixir Forum](http://elixirforum.com) - A modern, clean looking fully-featured forum launched early 2016.
+  * [Meetups around the world](http://elixir.meetup.com)
 
 ### Misc
 
