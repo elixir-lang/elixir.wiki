@@ -17,6 +17,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 * [hex.pm](http://hex.pm/) - Hex is a package manager for the Erlang VM ecosystem
 * [Awesome Elixir](https://github.com/h4cc/awesome-elixir) - a curated list of Elixir projects
+* [ElixirStatus](http://elixirstatus.com) - service for announcing new projects and version updates ([written in Elixir](https://github.com/rrrene/elixirstatus-web)).
 
 ### Online communities
 
