@@ -34,7 +34,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Western New York Elixir/Erlang Meetup [[meetup.com](http://www.meetup.com/WNY-Elixir-Erlang-Meetup/)]
 * Elixir - POA (Brazil) [[meetup.com site](http://www.meetup.com/pt/Elixir-POA)]
 * Elixir |> Baltimore [[meetup.com](http://www.meetup.com/Elixir-Baltimore/)][[@baltiex](https://twitter.com/baltiex)]
-* Triangle |> Elixir [[meetup.com site](http://www.meetup.com/Triangle-Elixir/]
+* Triangle |> Elixir [meetup.com site](http://www.meetup.com/Triangle-Elixir/)
 
 ## Europe
 * Elixir Austria (Vienna) [[site](http://www.meetup.com/Elixir-Vienna)] 
