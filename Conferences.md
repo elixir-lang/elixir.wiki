@@ -3,6 +3,7 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 ## May 2016
 
 * [Elixir Conf EU 2016](http://www.elixirconf.eu/) in Berlin, Germany
+* [Empire City Elixir Conference](http://empex.co/) in New York City, NY
 
 ## March 2016
 
