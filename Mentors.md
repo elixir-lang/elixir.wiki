@@ -5,3 +5,5 @@ The following members of the Elixir community are willing and able to help with 
 [Vignesh Rajagopalan](https://twitter.com/aarvay) E-mail: _me at aarvay dot com_
 
 [J Phani Mahesh](https://twitter.com/Phani_Mahesh) Email: _contact at phanimahesh dot me_
+
+[Theron Boerner](https://twitter.com/hunterboerner) Email: _hunterboerner at gmail dot com_
