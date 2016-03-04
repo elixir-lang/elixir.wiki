@@ -11,6 +11,7 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 ## March 2016
 
 * [ElixirDaze](http://elixirdaze.com/) in St. Augustine, FL
+* [Erlang Factory SF 2016](http://www.erlang-factory.com/sfbay2016) in San Francisco, CA
 
 ## October 2015
 
