@@ -4,6 +4,13 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 * "Talk name" by Author (Event) [link to video] [link to slides]
 
+### March 2016
+* [Erlang Factory SF Bay 2016](https://www.youtube.com/playlist?list=PLWbHc_FXPo2i4xDdRd-sGvZZiKjSABOk4)
+  * "Keynote Phoenix and Elm - Making the Web Functional by Chris McCord and Evan Czaplicki [[video](https://www.youtube.com/watch?v=XJ9ckqCMiKk)]
+  * "We Are All Blessed" by Dave Thomas and Bruce Tate [[video](https://www.youtube.com/watch?v=fklep3sUSWo)]
+  * "Reactive Programming with Elixir and RethinkDB" by Peter Hamilton [[video](https://www.youtube.com/watch?v=6K0Tjvn6PV8)]
+  * "Taking Off with Phoenix" by Sonny Scroggin [[video](https://www.youtube.com/watch?v=eSWNi5vRxU8)]
+
 ### October 2015
 
 * [ElixirConf US 2015](http://confreaks.tv/events/elixirconf2015)
