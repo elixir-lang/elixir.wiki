@@ -70,6 +70,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Elixir-Chennai (Chennai, India) [[site](http://elixir-chennai.github.io/)] [[Github](https://github.com/elixir-chennai)] [[meetup](http://www.meetup.com/Chennai-Elixir-Users-Group/)] [[twitter](https://twitter.com/elixirchennai)]
 * Elixir-Bangalore (Bangalore, India) [[meetup](http://www.meetup.com/Bangalore-Elixir-Meetup/)] [[twitter](https://twitter.com/ElixirBLR)]
 * Singapore [[site](http://www.meetup.com/Singapore-Elixir-Meetup/)]
+* Elixir-Pune (Pune, India) [[site](http://www.meetup.com/Pune-Elixir-Meetup/)]
 
 ## Australia/New Zealand
 
