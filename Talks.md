@@ -5,8 +5,19 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 * "Talk name" by Author (Event) [link to video] [link to slides]
 
 ### March 2016
+* [ElixirDaze 2016](https://www.youtube.com/playlist?list=PLE7tQUdRKcya6djUzNtQQYiMdP4_juhHH)
+  * "Keynote: New Heights" by Chris McCord [[video](https://www.youtube.com/watch?v=E6RTBlO9TZQ)]
+  * "Elixir, Phoenix, and WebRTC - An Enterprise Class Soft Phone in the Browser" by Steve Pallen [[video](https://www.youtube.com/watch?v=rbCb1KEkOSY)]
+  * "Building and Testing API Endpoints with Phoenix" by Brian Cardarella [[video](https://www.youtube.com/watch?v=zoP-XFuWstw)]
+  * "Nerves - Getting Started and the Road Ahead" by Garth Hitchens [[video](https://www.youtube.com/watch?v=poWoCWDLxRU)]
+  * "Adventures in Robotics with Elixir" by Jean-François Cloutier [[video](https://www.youtube.com/watch?v=N_PXas9LtzU)]
+  * "Learn Elixir: Building a Neural Network from Scratch" by Karmen Blake [[video](https://www.youtube.com/watch?v=YE0h9DURSOo)]
+  * "Processing 2.7 Million Images with Elixir (vs. Ruby)" by David Padilla [[video](https://www.youtube.com/watch?v=xoNRtWl4fZU)]
+  * "Design by Contract in Elixir: 'Let it crash' means 'it shouldn't crash'" by Guillermo Iguana [[video](https://www.youtube.com/watch?v=-3OuorNPlaE)]
+  * "Explicit Elixir" by Paul Lamb [[video](https://www.youtube.com/watch?v=sr5I5ncg0kU)]
+
 * [Erlang Factory SF Bay 2016](https://www.youtube.com/playlist?list=PLWbHc_FXPo2i4xDdRd-sGvZZiKjSABOk4)
-  * "Keynote Phoenix and Elm - Making the Web Functional by Chris McCord and Evan Czaplicki [[video](https://www.youtube.com/watch?v=XJ9ckqCMiKk)]
+  * "Keynote Phoenix and Elm - Making the Web Functional" by Chris McCord and Evan Czaplicki [[video](https://www.youtube.com/watch?v=XJ9ckqCMiKk)]
   * "We Are All Blessed" by Dave Thomas and Bruce Tate [[video](https://www.youtube.com/watch?v=fklep3sUSWo)]
   * "Reactive Programming with Elixir and RethinkDB" by Peter Hamilton [[video](https://www.youtube.com/watch?v=6K0Tjvn6PV8)]
   * "Taking Off with Phoenix" by Sonny Scroggin [[video](https://www.youtube.com/watch?v=eSWNi5vRxU8)]
