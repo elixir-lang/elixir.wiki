@@ -13,7 +13,7 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
   * "Adventures in Robotics with Elixir" by Jean-François Cloutier [[video](https://www.youtube.com/watch?v=N_PXas9LtzU)]
   * "Learn Elixir: Building a Neural Network from Scratch" by Karmen Blake [[video](https://www.youtube.com/watch?v=YE0h9DURSOo)]
   * "Processing 2.7 Million Images with Elixir (vs. Ruby)" by David Padilla [[video](https://www.youtube.com/watch?v=xoNRtWl4fZU)]
-  * "Design by Contract in Elixir: 'Let it crash' means 'it shouldn't crash'" by Elba Márquez and Guillermo Suarez [[video](https://www.youtube.com/watch?v=-3OuorNPlaE)]
+  * "Design by Contract in Elixir: 'Let it crash' means 'it shouldn't crash'" by Elba Márquez and Guillermo Iguarán [[video](https://www.youtube.com/watch?v=-3OuorNPlaE)]
   * "Explicit Elixir" by Paul Lamb [[video](https://www.youtube.com/watch?v=sr5I5ncg0kU)]
 
 * [Erlang Factory SF Bay 2016](https://www.youtube.com/playlist?list=PLWbHc_FXPo2i4xDdRd-sGvZZiKjSABOk4)
