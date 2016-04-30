@@ -83,3 +83,6 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 
 ## Africa
 * Accra BEAMers[[site](http://accrabeamers.github.io/)] [[@AccraBEAMers](https://twitter.com/accrabeamers)]
+
+## Europe
+* Madrid |> Elixir [[site](http://www.meetup.com/Madrid-Elixir/)]
