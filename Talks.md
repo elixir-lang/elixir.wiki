@@ -4,7 +4,15 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 * "Talk name" by Author (Event) [link to video] [link to slides]
 
+### May 2016
+
+* [ElixirConf EU 2016](http://www.elixirconf.eu)
+  * "What's Ahead for Elixir?" by José Valim [[video](https://www.youtube.com/watch?v=A60nxws_iVs)]
+  * "Phoenix 1.2 and Beyond" by Chris McCord [[video](https://www.youtube.com/watch?v=n338leKvqnA)]
+  * "Enhanced Embedded Systems with Nerves" by Justin Schneck [[video](https://www.youtube.com/watch?v=118-g0ODfgg)]
+
 ### March 2016
+
 * [ElixirDaze 2016](https://www.youtube.com/playlist?list=PLE7tQUdRKcya6djUzNtQQYiMdP4_juhHH)
   * "Keynote: New Heights" by Chris McCord [[video](https://www.youtube.com/watch?v=E6RTBlO9TZQ)]
   * "Elixir, Phoenix, and WebRTC - An Enterprise Class Soft Phone in the Browser" by Steve Pallen [[video](https://www.youtube.com/watch?v=rbCb1KEkOSY)]
