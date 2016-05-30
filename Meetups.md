@@ -86,3 +86,4 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 
 ## Europe
 * Madrid |> Elixir [[site](http://www.meetup.com/Madrid-Elixir/)]
+* Stockholm Elixir [[site](http://www.meetup.com/stockholm-elixir/)]
