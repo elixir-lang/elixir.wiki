@@ -42,7 +42,6 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Berlin meetup [[site](http://www.meetup.com/Elixir-Berlin/)]
 * FP AMS (Amsterdam) [[meetup.com site](http://www.meetup.com/fp-ams)] - not strictly Elixir focused, but quite a few Elixirists
 * London meetup [[site](http://www.meetup.com/Elixir-London/)] [[@ElixirLangUK](https://twitter.com/ElixirLangUK)]
-* Stockholm Elixir [[meetup.com site](http://www.meetup.com/stockholm-elixir/)] [[@StockholmElixir](https://twitter.com/StockholmElixir)]
 * Elixir Addicts (Gothenburg) [[meetup.com site](http://www.meetup.com/elixir-addicts/)] [[@ElixirAddicts](https://twitter.com/elixiraddicts)]
 * Helsinki Elixir [[meetup.com site](http://www.meetup.com/Helsinki-Elixir/)] [[@ElixirHelsinki](https://twitter.com/ElixirHelsinki)]
 * Zagreb Elixir [[site](http://www.meetup.com/ZgElixir/)]
@@ -86,4 +85,4 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 
 ## Europe
 * Madrid |> Elixir [[site](http://www.meetup.com/Madrid-Elixir/)]
-* Stockholm Elixir [[site](http://www.meetup.com/stockholm-elixir/)]
+* Stockholm Elixir [[meetup.com site](http://www.meetup.com/stockholm-elixir/)] [[@StockholmElixir](https://twitter.com/StockholmElixir)]
