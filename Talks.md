@@ -6,10 +6,23 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 ### May 2016
 
-* [ElixirConf EU 2016](http://www.elixirconf.eu)
+* [ElixirConf EU 2016](https://www.youtube.com/playlist?list=PLWbHc_FXPo2gB7HUE-2H61HAEyszAph3H)
   * "What's Ahead for Elixir?" by José Valim [[video](https://www.youtube.com/watch?v=A60nxws_iVs)]
   * "Phoenix 1.2 and Beyond" by Chris McCord [[video](https://www.youtube.com/watch?v=n338leKvqnA)]
   * "Enhanced Embedded Systems with Nerves" by Justin Schneck [[video](https://www.youtube.com/watch?v=118-g0ODfgg)]
+  * "Credo - Analyzing AST for Fun and Profit" by René Föhring [[video](https://www.youtube.com/watch?v=gQJPusuG0vI)]
+  * "Building Multiplayer Games with Phoenix and Phaser" by Keith Salisbury [[video](https://www.youtube.com/watch?v=I5L9_cXwBcU)]
+  * "Discovering Processes" by Saša Jurić [[video](https://www.youtube.com/watch?v=y_b6RTes83c)]
+  * "Scaling Distributed Erlang" by Zandra Norman [[video](https://www.youtube.com/watch?v=usEs3GPnZDg)]
+  * "Concurrent and Resilient Connections to Outside the BEAM" by Andrea Leopardi [[video](https://www.youtube.com/watch?v=U1Ry7STEFiY)]
+  * "Ecto - The Past, the Present, the Future" by Michał Muskała [[video](https://www.youtube.com/watch?v=msdYuidWYQA)]
+  * "Three Games in Elixir" by Roope Kangas [[video](https://www.youtube.com/watch?v=QQsOYe4zyVM)]
+  * "How to build a Slack-Controlled Saxophone-Playing Robot" by Paul Wilson [[video](https://www.youtube.com/watch?v=-MzJ-HxRcVI)]
+  * "From a Ruby on Rails Monolith to Elixir and Elm Microservices" by Volker Rabe [[video](https://www.youtube.com/watch?v=ZCYEX6ZIJgM)]
+  * "The Road to 2 Million Websocket Connections in Phoenix" by Gary Rennie [[video](https://www.youtube.com/watch?v=c6JcVwbOGXc)]
+  * "Securing Elixir Applications" by Bram Verburg [[video](https://www.youtube.com/watch?v=r0DuAse9tK8)]
+  * "Phoenix on Riak_Core" by Ben Tyler [[video](https://www.youtube.com/watch?v=sYYOLaJ-VDQ)]
+  * "Phoenix is Not Your Application" by Lance Halvorsen [[video](https://www.youtube.com/watch?v=lDKCSheBc-8)]
 
 ### March 2016
 
