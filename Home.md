@@ -8,6 +8,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 * [Learning resources on elixir-lang.org](http://elixir-lang.org/learning.html)
 * [Exercism.io for Elixir](http://exercism.io/languages/elixir) - problems to solve with community involvement
 * [Codewars for Elixir](http://www.codewars.com/r/Br8C6w) - problems to solve with community involvement
+* [Elixir Koans](https://github.com/elixirkoans/elixir-koans)
 
 ### Real life activities
 
