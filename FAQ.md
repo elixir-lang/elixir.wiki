@@ -49,3 +49,14 @@ iex(3)> inspect [27, 35, 51], char_lists: false
 
 The Erlang VM only allows a limited set of expressions in guards.
 For an up to date list please read [Expressions in guard clauses](http://elixir-lang.org/getting-started/case-cond-and-if.html#expressions-in-guard-clauses) in the Elixir Website.
+
+### 6. Where's `List.append`?
+
+For a few good reasons, Elixir doesn't include an `append` function in the [`List`](http://elixir-lang.org/docs/stable/elixir/List.html) module. In no particular order:
+
+* Due to the underlying implementation of Elixir's lists, appending to a list is an O(n) operation.  It's always much more efficient to prepend to the list and reverse the list.  Prepending is O(1).
+
+* If you need to append to a list there's the [`++`](http://elixir-lang.org/docs/stable/elixir/Kernel.html#++/2) operator available.  Since that's implemented in Erlang and Elixir avoids re-implementing things in Erlang unless it's necessary, we suggest people use the ++ to append to a list e. g. `l ++ [new_list]`
+
+
+
