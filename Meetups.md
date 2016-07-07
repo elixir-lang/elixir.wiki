@@ -62,6 +62,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Silesian BEAMers [[site](http://silesian-beamers.github.io/)][[meetup.com site](http://www.meetup.com/Silesian-BEAMers/)][[@silesianbeamers](https://twitter.com/silesianbeamers)]
 * Lyon meetup (France) [[site](http://www.meetup.com/Lyon-Elixir/)]
 * Orange County Elixir [[site](http://www.meetup.com/Orange-County-Elixir/)]
+* Elixir-SC (Florianópolis, Santa Catarina) [[site](http://www.meetup.com/elixirsc/)]
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
