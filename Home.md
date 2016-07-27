@@ -34,6 +34,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
   * [elixir tag on StackOverflow](https://stackoverflow.com/questions/tagged/elixir)
   * [Elixir Forum](http://elixirforum.com) - A modern, clean looking fully-featured forum launched early 2016.
   * [Meetups around the world](http://elixir.meetup.com)
+  * [Russian Telegram community](https://telegram.me/proelixir)
 
 ### Misc
 
