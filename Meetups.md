@@ -77,6 +77,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 
 * Brisbane, Queensland, Australia [[site](http://www.meetup.com/brisbane-elixir)]
 * Melbourne, Victoria, Australia [[site](http://www.meetup.com/Elixir-Melbourne/)]
+* Sydney, New South Wales, Australia [[site](http://www.meetup.com/sydney-ex/)]
 
 * Auckland, New Zealand [[site](http://www.meetup.com/Auckland-Erlang-Elixir-and-Phoenix-Meetup/)]
 * Wellington, New Zealand [[site](http://www.meetup.com/Wellington-Elixir-User-Group/)]
