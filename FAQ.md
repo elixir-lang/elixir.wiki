@@ -45,6 +45,8 @@ iex(3)> inspect [27, 35, 51], char_lists: false
 "[27,35,51]"
 ```
 
+Also see this post to the Elixir-Lang mailing list for a bit more on the reasoning behind this decision choice: <https://groups.google.com/d/msg/elixir-lang-talk/0xxH9HxdQnU/LHgK8elhEQAJ>
+
 ### 5. Which functions are allowed in guards?
 
 The Erlang VM only allows a limited set of expressions in guards.
