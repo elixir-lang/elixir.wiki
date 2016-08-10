@@ -72,6 +72,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Elixir-Bangalore (Bangalore, India) [[meetup](http://www.meetup.com/Bangalore-Elixir-Meetup/)] [[twitter](https://twitter.com/ElixirBLR)]
 * Singapore [[site](http://www.meetup.com/Singapore-Elixir-Meetup/)]
 * Elixir-Pune (Pune, India) [[site](http://www.meetup.com/Pune-Elixir-Meetup/)]
+* Elixir Shanghai (Shanghai, China) [[meetup](http://www.meetup.com/Elixir-Shanghai/)]
 
 ## Australia/New Zealand
 
