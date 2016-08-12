@@ -1,5 +1,8 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## September 2016
+* [Elixir LDN 2016](http://www.elixir.london/) in London, UK
+
 ## August 2016
 * [Elixir Conf 2016](http://www.elixirconf.com/#) in Orlando, FL
 
