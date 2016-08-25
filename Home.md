@@ -9,6 +9,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 * [Exercism.io for Elixir](http://exercism.io/languages/elixir) - problems to solve with community involvement
 * [Codewars for Elixir](http://www.codewars.com/r/Br8C6w) - problems to solve with community involvement
 * [Elixir Koans](https://github.com/elixirkoans/elixir-koans)
+* [Elixir Examples](https://elixir-examples.github.io/) - A collection of small Elixir examples
 
 ### Real life activities
 
