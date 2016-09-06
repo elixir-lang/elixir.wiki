@@ -90,3 +90,4 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Elixir Ruhr (Ruhr region, Germany) [[site](http://elixir.ruhr/)] [[@ElixirRuhr](https://twitter.com/ElixirRuhr)]
 * Budapest |> Elixir (Budapest, Hungary) [[meetup.com site](http://www.meetup.com/budapest-elixir/)]
 * Silesian BEAMers (Katowice, Poland) [[site](http://silesian-beamers.github.io/)][[meetup.com site](http://www.meetup.com/Silesian-BEAMers/)][[@silesianbeamers](https://twitter.com/silesianbeamers)]
+* Elixir Lang Moscow (Moscow, Russia) [[site](http://elixir-lang.moscow/)] [[meetup.com](http://www.meetup.com/elixir_lang_moscow/)]
