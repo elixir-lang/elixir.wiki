@@ -1,6 +1,6 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 ## December 2016
-* [Elixir Live Conf](http://www.elixirlive.com/) in Warsaw, Poland
+* [Elixir Live](http://www.elixirlive.com/) in Warsaw, Poland
 
 ## September 2016
 * [Elixir LDN 2016](http://www.elixir.london/) in London, UK
