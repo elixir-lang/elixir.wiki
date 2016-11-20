@@ -41,7 +41,7 @@ You can avoid this by appending `0` to your list, or by disabling char list prin
 iex(2)> [27, 35, 51] ++ [0]
 [27, 35, 51, 0]
 
-iex(3)> inspect [27, 35, 51], char_lists: false
+iex(3)> inspect [27, 35, 51], char_lists: :as_lists
 "[27,35,51]"
 ```
 
