@@ -1,4 +1,7 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
+## March 2017
+* [ElixirDaze](http://www.elixirdaze.com/) in St. Augustine, FL
+
 ## February 2017
 * [LoneStar ElixirConf 2017](http://lonestarelixir.com/) in Austin, TX
 
