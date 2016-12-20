@@ -1,4 +1,11 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
+## September 2017
+* [Elixir Conf US](https://elixirconf.com/)
+
+## May 2017
+* [Elixir Conf EU](http://www.elixirconf.eu/)
+* [Empire City Elixir Conf](http://empex.co/)
+
 ## March 2017
 * [ElixirDaze](http://www.elixirdaze.com/) in St. Augustine, FL
 
