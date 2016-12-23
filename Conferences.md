@@ -8,6 +8,8 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 ## March 2017
 * [ElixirDaze](http://www.elixirdaze.com/) in St. Augustine, FL
+* [Erlang and Elixir Factory SF 2017](http://www.erlang-factory.com/sfbay2017/) in San Francisco, CA
+
 
 ## February 2017
 * [LoneStar ElixirConf 2017](http://lonestarelixir.com/) in Austin, TX
