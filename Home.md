@@ -11,30 +11,34 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 * [Elixir Koans](https://github.com/elixirkoans/elixir-koans)
 * [Elixir Examples](https://elixir-examples.github.io/) - A collection of small Elixir examples
 
-### Real life activities
+### Companies and jobs
+
+* [Companies using Elixir in production](https://github.com/doomspork/elixir-companies)
+* [Elixir Radar](https://plataformatec.com.br/elixir-radar) has a job board curated by Plataformatec, the creators of Elixir
+
+### Events
 
 * [[Meetups]]
 * [[Conferences]]
+* [Elixir Radar](https://plataformatec.com.br/elixir-radar) provides a weekly newsletter which includes upcoming meetups and conferences
 
 ### Project aggregators
 
 * [hex.pm](http://hex.pm/) - Hex is a package manager for the Erlang VM ecosystem
 * [Awesome Elixir](https://github.com/h4cc/awesome-elixir) - a curated list of Elixir projects
-* [ElixirStatus](http://elixirstatus.com) - service for announcing new projects and version updates ([written in Elixir](https://github.com/rrrene/elixirstatus-web)).
+* [ElixirStatus](http://elixirstatus.com) - service for announcing new projects and version updates ([written in Elixir](https://github.com/rrrene/elixirstatus-web))
 
 ### Online communities
 
 **Official channels:**
   * [#elixir-lang on freenode IRC](irc://irc.freenode.net/elixir-lang)
-  * [elixir-talk mailing list](https://groups.google.com/group/elixir-lang-talk) - Question and discussions in general about the language.
-  * [elixir-core mailing list (development)](https://groups.google.com/group/elixir-lang-core) -  Announcements and discussions related to Elixir Core (patches, features, etc).
+  * [elixir-core mailing lis](https://groups.google.com/group/elixir-lang-core) -  Announcements and discussions related to the language development itself (patches, features, etc).
   * [@elixirlang on Twitter](https://twitter.com/elixirlang)
 
 **Community operated channels:**
+  * [Elixir Forum](http://elixirforum.com)
   * [Elixir on Slack](https://elixir-slackin.herokuapp.com/)
   * [elixir tag on StackOverflow](https://stackoverflow.com/questions/tagged/elixir)
-  * [Elixir Forum](http://elixirforum.com) - A modern, clean looking fully-featured forum launched early 2016.
-  * [Meetups around the world](http://elixir.meetup.com)
   * [Russian Telegram community](https://telegram.me/proelixir)
 
 ### Misc
