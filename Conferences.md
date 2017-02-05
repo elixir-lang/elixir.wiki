@@ -6,6 +6,9 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 * [Elixir Conf EU](http://www.elixirconf.eu/)
 * [Empire City Elixir Conf](http://empex.co/)
 
+## April 2017
+* [Erlang Factory Lite Rome 2017](http://www.erlang-factory.com/rome2017)
+
 ## March 2017
 * [Erlang and Elixir Factory SF 2017](http://www.erlang-factory.com/sfbay2017/) in San Francisco, CA
 * [ElixirDaze](http://www.elixirdaze.com/) in St. Augustine, FL
