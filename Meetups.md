@@ -52,6 +52,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Singapore [[site](http://www.meetup.com/Singapore-Elixir-Meetup/)]
 * Elixir-Pune (Pune, India) [[site](http://www.meetup.com/Pune-Elixir-Meetup/)]
 * Elixir Shanghai (Shanghai, China) [[meetup](http://www.meetup.com/Elixir-Shanghai/)]
+* Elixir |> Seoul (Seoul, South Korea) [[meetup](https://www.meetup.com/Seoul-Elixir-Meetup/)] 
 
 ## Australia/New Zealand
 * Brisbane, Queensland, Australia [[site](http://www.meetup.com/brisbane-elixir)]
