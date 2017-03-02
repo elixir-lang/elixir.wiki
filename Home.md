@@ -32,7 +32,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 **Official channels:**
   * [#elixir-lang on freenode IRC](irc://irc.freenode.net/elixir-lang)
-  * [elixir-core mailing lis](https://groups.google.com/group/elixir-lang-core) -  Announcements and discussions related to the language development itself (patches, features, etc).
+  * [elixir-core mailing list](https://groups.google.com/group/elixir-lang-core) -  Announcements and discussions related to the language development itself (patches, features, etc).
   * [@elixirlang on Twitter](https://twitter.com/elixirlang)
 
 **Community operated channels:**
