@@ -5,6 +5,8 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 ## May 2017
 * [Elixir Conf EU](http://www.elixirconf.eu/)
 * [Empire City Elixir Conf](http://empex.co/)
+* [Up and Running with Elixir and Phoenix Workshop](http://lambdaconf.us/training/lcusc/up-and-running-with-elixir-and-phoenix.html)
+* [LambdaConf 2017](http://lambdaconf.us/events/2017/lcusc.html)
 
 ## April 2017
 * [Erlang Factory Lite Rome 2017](http://www.erlang-factory.com/rome2017)
