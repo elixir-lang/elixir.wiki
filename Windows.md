@@ -45,5 +45,5 @@ It's that simple!
 
 Here are some snags you might run into while working with Elixir on Windows.
 
-* Symlinks creation requires Administrator privileges; `File.ln_s/2` will return `{:error, :eperm}` if the associated `erl.exe` or `werl.exe` process is not running as an Adminsitrator.
+* Symlinks creation requires Administrator privileges by default; `File.ln_s/2` will return `{:error, :eperm}` if the associated `erl.exe` or `werl.exe` process is not running as an Administrator. You can allow creation of symlinks by normal users by following the steps on https://superuser.com/a/125981
 * Paths with backslashes aren't supported because the backslash is used for escape characters.  For example, `C:\Users\Chris` doesn't work, but `C:/Users/Chris` or `C:\\Users\\Chris` do.
