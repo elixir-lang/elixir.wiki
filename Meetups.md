@@ -56,7 +56,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Elixir-Pune (Pune, India) [[site](http://www.meetup.com/Pune-Elixir-Meetup/)]
 * Elixir Shanghai (Shanghai, China) [[meetup](http://www.meetup.com/Elixir-Shanghai/)]
 * Elixir |> Seoul (Seoul, South Korea) [[meetup](https://www.meetup.com/Seoul-Elixir-Meetup/)] 
-* Elixir.tw (Taipei, Taiwan) [[meetup](https://www.meetup.com/Taipei-Elixir-Erlang-Meetup-Group/)]  [[official](http://elixir.tw)]
+* Elixir.tw (Taipei, Taiwan) [[site](http://elixir.tw)] [[meetup](https://www.meetup.com/Taipei-Elixir-Erlang-Meetup-Group/)]
 
 ## Australia/New Zealand
 * Brisbane, Queensland, Australia [[site](http://www.meetup.com/brisbane-elixir)]
