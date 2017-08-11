@@ -1,6 +1,5 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 ## November 2017
-* [Elixirocks - Colorado, US](http://www.elixirocks.com/)
 * [Elixir with Love - Providence, RI](http://www.elixir-with-love.com/)
 
 ## September 2017
