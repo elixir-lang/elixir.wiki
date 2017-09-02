@@ -76,7 +76,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Lyon meetup (France) [[site](http://www.meetup.com/Lyon-Elixir/)]
 * Elixir Austria (Vienna, Austria) [[site](http://www.meetup.com/Elixir-Vienna)] 
 * Hamburg meetup (Hamburg, Germany) [[site](http://www.meetup.com/Hamburg-BEAMers)] [[@HamburgBEAMers](https://twitter.com/hamburgbeamers)]
-* Berlin meetup (Berlin, Germany) [[site](http://www.meetup.com/Elixir-Berlin/)]
+* Berlin meetup (Berlin, Germany) [[site](http://elixir.berlin/)]
 * FP AMS (Amsterdam, Netherlands) [[meetup.com site](http://www.meetup.com/fp-ams)] - not strictly Elixir focused, but quite a few Elixirists
 * London meetup (London, UK) [[site](http://www.meetup.com/Elixir-London/)] [[@ElixirLangUK](https://twitter.com/ElixirLangUK)]
 * Elixir Addicts (Gothenburg, Sweden) [[meetup.com site](http://www.meetup.com/elixir-addicts/)] [[@ElixirAddicts](https://twitter.com/elixiraddicts)]
