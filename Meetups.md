@@ -29,6 +29,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Mexico City, Mexico meetup [[meetup.com site](http://www.meetup.com/Elixir-Mexico-City/)]
 * Atlanta Elixir meetup [[meetup.com site](http://www.meetup.com/atlantaelixir/)]
 * Kansas City Elixir Users Group [[meetup.com](http://www.meetup.com/KC-Elixir-Users-Group/)]
+* Saint Louis Elixir [[meetup.com](https://www.meetup.com/StL-Elixir/)]
 * ElixirMN (Minneapolis/St. Paul) [[site](http://elixir.mn)][[@ElixirMN](https://twitter.com/ElixirMN)]
 * IowaElixir (Des Moines) [[meetup.com](http://www.meetup.com/Iowa-Elixir/)]
 * San Francisco/Bay Area Elixir Meetup [[meetup.com](http://www.meetup.com/Bay-Area-Elixir-Meetup)]
