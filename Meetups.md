@@ -45,8 +45,8 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Elixir User Group SP (São Paulo, SP, Brazil) [[meetup.com](http://www.meetup.com/elug_sp/)][[@elug_sp](https://twitter.com/elug_sp)]
 * Boston's Elixir Women [[meetup.com site](https://www.meetup.com/Bostons-Elixir-Women/)][[@BosElixirWomen](https://twitter.com/BosElixirWomen)]
 * Toronto Elixir [[meetup.com site](https://www.meetup.com/TorontoElixir/)]
-* Montreal Elixir [[meetup.com site] (https://www.meetup.com/MontrealElixir/)]
-* Calgary Elixir [[meetup.com site] (https://www.meetup.com/Elixir-Calgary/)]
+* Montreal Elixir [[meetup.com site](https://www.meetup.com/MontrealElixir/)]
+* Calgary Elixir [[meetup.com site](https://www.meetup.com/Elixir-Calgary/)]
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
