@@ -46,6 +46,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Boston's Elixir Women [[meetup.com site](https://www.meetup.com/Bostons-Elixir-Women/)][[@BosElixirWomen](https://twitter.com/BosElixirWomen)]
 * Toronto Elixir [[meetup.com site](https://www.meetup.com/TorontoElixir/)]
 * Montreal Elixir [[meetup.com site] (https://www.meetup.com/MontrealElixir/)]
+* Calgary Elixir [[meetup.com site] (https://www.meetup.com/Elixir-Calgary/)]
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
