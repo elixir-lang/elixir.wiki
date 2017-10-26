@@ -8,4 +8,4 @@ The following members of the Elixir community are willing and able to help with 
 
 [Theron Boerner](https://twitter.com/hunterboerner) Email: _hunterboerner at gmail dot com_
 
-[Adam Conrad](https://www.adamconrad.me) Email: _acconrad at protonmail dot com_
+[Adam Conrad](https://github.com/acconrad) Email: _acconrad at protonmail dot com_
