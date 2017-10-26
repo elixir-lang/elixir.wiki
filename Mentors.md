@@ -7,3 +7,5 @@ The following members of the Elixir community are willing and able to help with 
 [J Phani Mahesh](https://twitter.com/Phani_Mahesh) Email: _contact at phanimahesh dot me_
 
 [Theron Boerner](https://twitter.com/hunterboerner) Email: _hunterboerner at gmail dot com_
+
+[Adam Conrad](https://www.adamconrad.me) Email: _acconrad at protonmail dot com_
