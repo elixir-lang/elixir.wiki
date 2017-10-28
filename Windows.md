@@ -51,6 +51,17 @@ Here are some snags you might run into while working with Elixir on Windows.
 
 * Symlinks creation requires Administrator privileges by default; `File.ln_s/2` will return `{:error, :eperm}` if the associated `erl.exe` or `werl.exe` process is not running as an Administrator. You can allow creation of symlinks by normal users by following the steps on https://superuser.com/a/125981
 * Paths with backslashes aren't supported because the backslash is used for escape characters.  For example, `C:\Users\Chris` doesn't work, but `C:/Users/Chris` or `C:\\Users\\Chris` do.
+* There is problem with variable `MAKE` in `Makefile` - it causes this error during compilation:
+  ```
+  PS C:\projects\elixir> make clean test
+  #cd lib/elixir && "/c/projects/elixir/rebar" clean
+  #==> elixir (clean)
+  #rm -rf ebin
+  #rm -rf lib/*/ebin
+  #/bin/sh: /c/projects/elixir/C:/MinGW/msys/1.0/bin/make.exe: No such file or directory
+  #make.exe": *** [clean] Error 127
+  ```
+  The easiest workaround is to add line `MAKE = make` to the beginning of `Makefine`
 
 ## WSL
 
