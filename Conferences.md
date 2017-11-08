@@ -1,4 +1,8 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
+## February 2018
+
+* [Empex - Los Angeles, CA](http://empex.co/la.html) 
+
 ## November 2017
 * [Elixir with Love - Providence, RI](http://www.elixir-with-love.com/)
 
