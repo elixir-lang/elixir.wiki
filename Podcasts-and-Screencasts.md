@@ -11,3 +11,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 * [ExCasts](https://excasts.com)
 
   Elixir and Phoenix screencasts for all skill levels by [Jason Harrelson](https://github.com/midas) and [Josh Rieken](https://github.com/facto). All screencasts are currently free (as of 10/2/15).
+
+* [Elixir Talk](https://soundcloud.com/elixirtalk)
+
+  Technical discussions of Elixir application design and the state of the ecosystem.  Brought to you by [EMPEX](http://empex.co) organizers [Desmond Bowe](https://github.com/desmondmonster) and [Chris Bell](https://github.com/cjbell).
