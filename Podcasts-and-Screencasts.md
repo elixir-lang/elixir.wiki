@@ -8,7 +8,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
   This former newsletter is now your bi-weekly source for news & interviews from around the Elixir Community. Host [Johnny Winn](https://github.com/nurugger07) reviews the top 5 stories and introduces you to the people behind the code.
 
-* [ExCasts](https://excasts.com)
+* [ExCasts](https://www.excasts.com)
 
   Elixir and Phoenix screencasts for all skill levels by [Jason Harrelson](https://github.com/midas) and [Josh Rieken](https://github.com/facto). All screencasts are currently free (as of 10/2/15).
 
