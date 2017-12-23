@@ -7,6 +7,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 * [Elixir Conf EU](http://www.elixirconf.eu/)
 
+## 1-2 March, 2018
+
+* [Elixir Daze](http://www.elixirdaze.com/)
+
 ## 10 February, 2018
 
 * [Empex - Los Angeles, CA](http://empex.co/la.html) 
