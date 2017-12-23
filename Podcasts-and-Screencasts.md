@@ -15,3 +15,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 * [Elixir Talk](https://soundcloud.com/elixirtalk)
 
   Technical discussions of Elixir application design and the state of the ecosystem.  Brought to you by [EMPEX](http://empex.co) organizers [Desmond Bowe](https://github.com/desmondmonster) and [Chris Bell](https://github.com/cjbell).
+
+*[ElixirCasts](https://elixircasts.io/)
+
+  A collection of Elixir and Phoenix screencasts that cover a wide range of topics.
