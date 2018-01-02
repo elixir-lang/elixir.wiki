@@ -1,7 +1,7 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 ## 4-7 September, 2018
 
-* [ElixirConf 2018](https://elixirconf.com/)
+* [ElixirConf 2018 - Bellevue, WA](https://elixirconf.com/)
 * linked from [What's New in Elixir, Dec 2017](http://elixir-lang.github.io/blog/2017/12/05/whats-new-in-elixir/)
 
 ## 16 August, 2018
