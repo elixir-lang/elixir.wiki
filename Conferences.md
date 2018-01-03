@@ -8,6 +8,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 * [Code Elixir(formerly Elixir.LDN)](http://www.elixir.london/)
 
+## 19 May, 2018
+
+* [EmpEx NYC](http://empex.co/nyc.html)
+
 ## 16-17 April, 2018
 
 * [Elixir Conf EU](http://www.elixirconf.eu/)
