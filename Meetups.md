@@ -90,6 +90,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Lisbon Elixir Meetup (Lisbon, Portugal) [[meetup.com site](http://www.meetup.com/lisbon-elixir/)] [[github](https://github.com/lisbon-elixir)] [[@lisbonelixir](https://twitter.com/lisbonelixir)]
 * Amsterdam Elixir Meetup (Amsterdam, Netherlands) [[meetup.com site](http://www.meetup.com/Amsterdam-Elixir/)] [[@amselixir](https://twitter.com/amselixir)]
 * Paris Elixir Mixer (Paris, France) [[meetup.com site](http://www.meetup.com/elixir/)] [[@parix_ex](https://twitter.com/paris_ex)]
+* Elixir Toulouse (Toulouse, France) [[github](https://github.com/elixir-toulouse]]
 * Kraków meetup [[site](http://www.meetup.com/Elixir-Krakow/)] 
 * Elixir Bulgaria (Sofia, Bulgaria) [[site](http://www.meetup.com/Elixir-Sofia)] 
 * The Basel Erlang & Elixir Guild (Basel, Switzerland) [[site](http://www.meetup.com/The-Basel-Erlang-Guild/)]
