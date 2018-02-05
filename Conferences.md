@@ -35,6 +35,7 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 ## November 2017
 * [Elixir with Love - Providence, RI](http://www.elixir-with-love.com/)
+* [ElixirConf Mexico - Mexico City, MX](http://www.elixirconf.mx)
 
 ## September 2017
 * [Elixir Conf US](https://elixirconf.com/)
