@@ -33,6 +33,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 * [Empex - Los Angeles, CA](http://empex.co/la.html) 
 
+## 3 February, 2018
+
+* [Elixir Brazil - São Paulo, Brazil](http://eventos.locaweb.com.br/eventos-anteriores/elixirbrasil/) 
+
 ## November 2017
 * [Elixir with Love - Providence, RI](http://www.elixir-with-love.com/)
 * [ElixirConf Mexico - Mexico City, MX](http://www.elixirconf.mx)
