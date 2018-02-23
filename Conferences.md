@@ -4,6 +4,11 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 * [The Big Elixir 2018 - New Orleans, LA](http://www.thebigelixir.com)
 
+## 26-27 October, 2018
+
+* Gig City Elixir. Web site coming soon. 
+* Speaker list includes John Hughes, Chris McCord, Dave Thomas, Bruce Tate, James E Gray II, more.
+
 ## 4-7 September, 2018
 
 * [ElixirConf 2018 - Bellevue, WA](https://elixirconf.com/)
