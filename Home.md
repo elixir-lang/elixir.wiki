@@ -10,6 +10,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 * [Codewars for Elixir](http://www.codewars.com/r/Br8C6w) - problems to solve with community involvement
 * [Elixir Koans](https://github.com/elixirkoans/elixir-koans)
 * [Elixir Examples](https://elixir-examples.github.io/) - A collection of small Elixir examples
+* [Curated Resources for learning Elixir](https://hackr.io/tutorials/learn-elixir) - top recommended resources
 
 ### Companies and jobs
 
