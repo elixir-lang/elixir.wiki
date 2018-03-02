@@ -1,6 +1,6 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
-## 15-16 November, 2018
+## 8-9 November, 2018
 
 * [The Big Elixir 2018 - New Orleans, LA](http://www.thebigelixir.com)
 
