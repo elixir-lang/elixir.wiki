@@ -4,6 +4,25 @@ Links are grouped by months. Feel free to add links to your own talks in the fol
 
 * "Talk name" by Author (Event) [link to video] [link to slides]
 
+### March 2018
+* [ElixirDaze 2018](https://www.youtube.com/playlist?list=PLE7tQUdRKcyYH_aU7H-ExE2jrA-60qxH3)
+  * "Opening Keynote" by Rob Conery [[video](https://youtu.be/cwEXyOxbuJ0)]
+  * "Why Elixir Matters: A Genealogy of Functional Programming" by Osayame Gaius-Obaseki [[video](https://youtu.be/KmUtemvokSk)]
+  * "Making Noise" by Ben Marx [[video](https://youtu.be/_h6A2MMFXgg)]
+  * "Consistent, Distributed Elixir" by Chris Keathley [[video](https://youtu.be/CmMMpaUD3g8)]
+  * "Crypto + Concurrency" by Anna Neyzberg [[video](https://youtu.be/1AskDD9rPwQ)]
+  * "A Deep Dive Into Hex" by Todd Resudek [[video](https://youtu.be/XIzsy4vSxtc)]
+  * "Format Your Elixir Code Now" by Jake Worth [[video](https://youtu.be/dwphyQmD6n8)]
+  * "Is Security on Your Nerves?" by Paul Rogers [[video](https://youtu.be/0ePs5m3kYZM)]
+  * "Hardware without Hardware or Lightning without Lightning" by Amos King [[video](https://youtu.be/oIpu6fsJ8sE)]
+  * "Keynote: The Hitchhiker’s Guide to the Unexpected" by Fred Herbert [[video](https://youtu.be/_PLCqBm8vQU)]
+  * "Taking Elixir to the Metal" by Sonny Scroggin [[video](https://youtu.be/HbPwoFX2XJg)]
+  * "Build your very own web framework in Elixir" by German Velasco [[video](https://youtu.be/Z0Z4wu4CPgQ)]
+  * "Purify your web development with Raxx" by Peter Saxton [[video](https://youtu.be/AnItzpAkk6o)]
+  * "Building beautiful systems with Phoenix contexts" by Andrew Hao [[video](https://youtu.be/l3VgbSgo71E)]
+  * "Become a Test Whisperer: what are your tests are telling you?" by Jeffrey Matthias [[video](https://youtu.be/6kMw_IsLPvk)]
+  * "Don’t let it crash: safe and convenient error handling" by Brooklyn Zelenka [[video](https://youtu.be/hUpdgWVaQR4)]
+
 ### September 2017
 * [ElixirConf US 2017](https://www.youtube.com/playlist?list=PLqj39LCvnOWZMVugtyKlHMF1o2zPNntFL)
   * "Day 1 Keynote" by Justin Schneck [[video](https://youtu.be/bd_EIWU9GzQ)]
