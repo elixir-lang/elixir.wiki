@@ -6,7 +6,7 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 ## 26-27 October, 2018
 
-* Gig City Elixir. Web site coming soon. 
+* [Gig City Elixir - Chattanooga, TN](https://www.gigcityelixir.com)
 * Speaker list includes John Hughes, Chris McCord, Dave Thomas, Bruce Tate, James E Gray II, more.
 
 ## 4-7 September, 2018
