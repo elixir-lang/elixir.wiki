@@ -6,7 +6,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [Elixir Fountain](https://soundcloud.com/elixirfountain)
 
-  This former newsletter is now your bi-weekly source for news & interviews from around the Elixir Community. Host [Johnny Winn](https://github.com/nurugger07) reviews the top 5 stories and introduces you to the people behind the code.
+  Elixir podcasts with news & interviews from around the Elixir Community from host [Johnny Winn](https://github.com/nurugger07). Started as a newsletter in 2013 and became a podcast in 2015.
 
 * [ExCasts](https://www.excasts.com)
 
