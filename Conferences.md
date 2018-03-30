@@ -22,6 +22,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 * [EmpEx NYC](http://empex.co/nyc.html)
 
+## 27-28 April, 2018
+
+* [Ruby x Elixir Conf TW](https://2018.rubyconf.tw/)
+
 ## 16-17 April, 2018
 
 * [Elixir Conf EU](http://www.elixirconf.eu/)
