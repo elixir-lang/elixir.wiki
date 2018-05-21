@@ -19,3 +19,11 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 * [ElixirCasts](https://elixircasts.io/)
 
   A collection of Elixir and Phoenix screencasts that cover a wide range of topics.
+
+* [Elixir Outlaws](https://elixiroutlaws.com/)
+
+  Panel discussions of topics in and around Elixir development
+
+* [Elixir Mix](https://devchat.tv/elixir-mix)
+
+  A weekly discussion with Elixir developers
