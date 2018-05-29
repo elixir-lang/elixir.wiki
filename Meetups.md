@@ -103,3 +103,4 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Elixir Lang Moscow (Moscow, Russia) [[site](http://elixir-lang.moscow/)] [[meetup.com](http://www.meetup.com/elixir_lang_moscow/)]
 * Elixir Milano (Milan, Italy) [[meetup.com site](https://www.meetup.com/it-IT/Elixir-Milano/)] [[@elixir_mi](https://twitter.com/elixir_mi)]
 * Poznań Elixir Meetup (Poznań, Poland) [[meetup.com site](https://www.meetup.com/Poznan-Elixir/)]
+* Elixir Devs Novi Sad (Novi Sad, Serbia) [[meetup.com site](https://www.meetup.com/meetup-group-GmJHDXhm)]
