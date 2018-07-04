@@ -72,6 +72,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Accra BEAMers[[site](http://accrabeamers.github.io/)] [[@AccraBEAMers](https://twitter.com/accrabeamers)]
 
 ## Europe
+* Belfast Elixir (UK) [[site](https://www.belfastelixir.org/)][[meetup](https://www.meetup.com/Belfast-Elixir/)] [[@BelfastElixir](https://twitter.com/belfastelixir)]
 * Elixir GOTO Nights (Zürich, Switzerland) [[site](https://www.meetup.com/Elixir-GOTO-Nights/)]
 * Madrid |> Elixir [[site](http://www.meetup.com/Madrid-Elixir/)]
 * Stockholm Elixir [[meetup.com site](http://www.meetup.com/stockholm-elixir/)] [[@StockholmElixir](https://twitter.com/StockholmElixir)]
