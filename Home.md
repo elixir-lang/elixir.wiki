@@ -21,7 +21,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 * [[Meetups]]
 * [[Conferences]]
-* [Elixir Radar](https://plataformatec.com.br/elixir-radar) provides a weekly newsletter which includes upcoming meetups and conferences
+* [Elixir Radar](http://plataformatec.com.br/elixir-radar) provides a weekly newsletter which includes upcoming meetups and conferences
 
 ### Project aggregators
 
