@@ -61,7 +61,7 @@ Here are some snags you might run into while working with Elixir on Windows.
   #/bin/sh: /c/projects/elixir/C:/MinGW/msys/1.0/bin/make.exe: No such file or directory
   #make.exe": *** [clean] Error 127
   ```
-  The easiest workaround is to add line `MAKE = make` to the beginning of `Makefine`
+  The easiest workaround is to add line `MAKE = make` to the beginning of `Makefile`
 
 ## WSL
 
