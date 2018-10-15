@@ -2,7 +2,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [Alchemist Camp](https://alchemist.camp)
 
-Alchemist Camp is the largest producer of free Elixir screencasts on the web. Most are free on YouTube and additional videos and source code are available for $15 a month. It's aimed at web developers who want to ship real-world projects in Elixir. (Started Dec. 2017)
+  Alchemist Camp is the largest producer of free Elixir screencasts on the web. Most are free on YouTube and additional videos and source code are available for $15 a month. It's aimed at web developers who want to ship real-world projects in Elixir. (Started Dec. 2017)
 
 * [Elixir Sips](http://elixirsips.com)
 
