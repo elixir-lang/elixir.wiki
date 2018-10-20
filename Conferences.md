@@ -1,5 +1,13 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## 8-9 April, 2019
+
+ * [ElixirConf EU 2019](https://eventil.com/events/elixirconfeu2019/submit)
+
+## 28 February - 2 March
+
+ * [Lonestar ElixirConf 2019](https://lonestarelixir.com/2019/)
+
 ## 7 December, 2018
 
  * [Code BEAM Lite, Munich](https://codesync.global/conferences/cbl-munich-2018/)
