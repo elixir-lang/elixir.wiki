@@ -1,12 +1,16 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## 27-30 August, 2019
+
+ * [ElixirConf 2019](https://twitter.com/ElixirConf) (Aurora, Colorado)
+
 ## 8-9 April, 2019
 
- * [ElixirConf EU 2019](https://eventil.com/events/elixirconfeu2019/submit)
+ * [ElixirConf EU 2019](https://eventil.com/events/elixirconfeu2019/submit) (Prague, Czech Republic)
 
 ## 28 February - 2 March
 
- * [Lonestar ElixirConf 2019](https://lonestarelixir.com/2019/)
+ * [Lonestar ElixirConf 2019](https://lonestarelixir.com/2019/) (Austin, TX)
 
 ## 7 December, 2018
 
