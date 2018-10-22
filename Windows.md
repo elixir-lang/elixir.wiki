@@ -91,7 +91,7 @@ Quick walk-through:
 1. After it's back up, log in to that same **admin-enabled** account again
 1. Hit the `WIN+X` key combo (yes, X, that's not a typo) and find the option to 
 **run Windows PowerShell as an Administrator**
-1. Click the "yeah yeah nobody cares" button (User Access Control prompt) and then when your DOS prompt is up, run this:
+1. Click the "yeah yeah nobody cares" button (User Access Control prompt) and then when your Powershell prompt is up, run this:
 ```
 Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
 ```
