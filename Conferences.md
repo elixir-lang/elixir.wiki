@@ -95,9 +95,6 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 ## February 2017
 * [LoneStar ElixirConf 2017](http://lonestarelixir.com/) in Austin, TX
 
-## December 2016
-* [Elixir Live](http://www.elixirlive.com/) in Warsaw, Poland
-
 ## September 2016
 * [Elixir LDN 2016](http://www.elixir.london/) in London, UK
 
