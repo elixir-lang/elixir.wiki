@@ -4,9 +4,17 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
  * [ElixirConf 2019](https://twitter.com/ElixirConf) (Aurora, Colorado)
 
+## 16-17 May 2019
+
+ * [Code BEAM STO 2019](https://codesync.global/conferences/code-beam-sto-2019/) (Stockholm, Sweden)
+
 ## 8-9 April, 2019
 
  * [ElixirConf EU 2019](https://eventil.com/events/elixirconfeu2019/submit) (Prague, Czech Republic)
+
+## 28 February - 01 March 2019
+
+ * [Code BEAM SF 2019](https://codesync.global/conferences/code-beam-sf-2019/) (San Francisco, CA)
 
 ## 28 February - 2 March
 
