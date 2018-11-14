@@ -12,6 +12,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
  * [Lonestar ElixirConf 2019](https://lonestarelixir.com/2019/) (Austin, TX)
 
+## 2 February 2019
+
+ * [Empex LA 2019](http://empex.co/la.html) (Los Angeles, CA)
+
 ## 7 December, 2018
 
  * [Code BEAM Lite, Munich](https://codesync.global/conferences/cbl-munich-2018/)
