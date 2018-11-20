@@ -15,6 +15,7 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 ## 28 February - 01 March 2019
 
  * [Code BEAM SF 2019](https://codesync.global/conferences/code-beam-sf-2019/) (San Francisco, CA)
+ * Speaker list includes Jose Valim, Anna Neyzberg, Hannah Howard, Cees de Groot, Sean Cribbs, and more!
 
 ## 28 February - 2 March
 
