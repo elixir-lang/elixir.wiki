@@ -40,8 +40,10 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
   * [Elixir Forum](http://elixirforum.com)
   * [Elixir on Slack](https://elixir-slackin.herokuapp.com/)
   * [elixir tag on StackOverflow](https://stackoverflow.com/questions/tagged/elixir)
+  * [Elixir community on Hashnode](https://hashnode.com/n/elixir)
   * [Russian Telegram community](https://telegram.me/proelixir)
   * [Brazilian Telegram community](https://telegram.me/elixirbr)
+
 
 ### Misc
 
