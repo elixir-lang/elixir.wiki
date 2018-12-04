@@ -15,7 +15,7 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 ## 8-9 April, 2019
 
  * [ElixirConf EU 2019](http://www.elixirconf.eu/) (Prague, Czech Republic / 8-9 April)
- * Speakers includes, creator of Elixir - Jose Valim, creator of Phoenix - Chris McCord, and many more!
+ * Speakers include, creator of Elixir - Jose Valim, creator of Phoenix - Chris McCord, and many more!
 
 ## 28 February - 01 March 2019
 
