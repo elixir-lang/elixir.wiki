@@ -17,6 +17,11 @@ Current and past conferences that have a track for Elixir talks or are devoted t
  * [ElixirConf EU 2019](http://www.elixirconf.eu/) (Prague, Czech Republic / 8-9 April)
  * Speakers include, creator of Elixir - Jose Valim, creator of Phoenix - Chris McCord, and many more!
 
+## 22 March, 2019
+
+ * [CODE BEAM LITE](https://codesync.global/conferences/code-beam-lite-italy/) (Bologna, Italy / 22 March)
+ * Speakers include, SAŠA JURIĆ author of ELIXIR IN ACTION, and many more!
+
 ## 28 February - 01 March 2019
 
  * [Code BEAM SF 2019](https://codesync.global/conferences/code-beam-sf-2019/) (San Francisco, CA)
