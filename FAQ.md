@@ -25,8 +25,6 @@ Here are a few resources on the subject that describe technical computing in Erl
 If you have OTP 20 or greater installed you can run `export ERL_AFLAGS="-kernel shell_history enabled"` from 
 your shell's profile.
 
-Otherwise, there's a very nice module [[erlang-history](https://github.com/ferd/erlang-history.git)] that does the trick for both elixir and erlang shells.
-
 ### 4. Why is my list of integers printed as a string?
 
 For example:
