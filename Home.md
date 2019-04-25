@@ -44,11 +44,9 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
   * [Russian Telegram community](https://telegram.me/proelixir)
   * [Brazilian Telegram community](https://telegram.me/elixirbr)
 
-
 ### Misc
 
 * [[FAQ]]
-* [[Mentors]]
 
 The wiki is everyone's home! So help keep it tidy and organized!
 
