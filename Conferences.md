@@ -17,6 +17,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
  * [Code Elixir LDN 2019](https://codesync.global/conferences/code-elixir-ldn-2019/) (London, UK)
 
+## 25-25 May 2019
+
+ * [Elixir Brazil - São Paulo, Brazil] (https://www.sympla.com.br/elixir-brasil__487120)
+
 ## 18 May 2019
 
  * [EMPEX NYC](https://empex.co/nyc) (New York City)
