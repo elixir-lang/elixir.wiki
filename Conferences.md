@@ -5,6 +5,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 * [The Big Elixir](https://www.thebigelixir.com/) (New Orleans, LA)
 * Speakers include Robert Virding (co-creator of Erlang), Brian Cardarella (founder of Dockyard), and many more!
 
+## 24-25 October, 2019
+
+ * [ElixirConfLA](http://elixirconf.la) (Medellín, Colombia)
+
 ## 18-19 October, 2019
 
  * [GigCityElixir](https://gigcityelixir.com/) (Chattanooga, Tn)
