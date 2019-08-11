@@ -37,6 +37,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 **Community operated channels:**
   * [Elixir Forum](http://elixirforum.com)
+  * [Elixir on Reddit](https://www.reddit.com/r/elixir/)
   * [Elixir on Slack](https://elixir-slackin.herokuapp.com/)
   * [elixir tag on StackOverflow](https://stackoverflow.com/questions/tagged/elixir)
   * [Elixir community on Hashnode](https://hashnode.com/n/elixir)
