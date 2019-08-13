@@ -1,5 +1,9 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## 28 November, 2019
+
+* [Code BEAM Lite Amsterdam](https://codesync.global/conferences/code-beam-lite-amsterdam) (Amsterdam, The Netherlands)
+
 ## 7-8 November, 2019
 
 * [The Big Elixir](https://www.thebigelixir.com/) (New Orleans, LA)
