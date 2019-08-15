@@ -20,6 +20,9 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 ## 01 October, 2019
 
  * [Code BEAM Lite NYC](https://codesync.global/conferences/code-beam-lite-nyc/) (New York City, NY)
+ * Speakers include Bruce Tate, author of _Seven languages in seven weeks_, Irina Guberman, and speakers from Brex, Klarna, Bloomberg, and OTP Bank!
+ * Training: [Professional LiveView and OTP](https://codesync.global/conferences/code-beam-lite-nyc/training/#74professional-liveview-and-otp) by Bruce Tate, and more!
+ * Tutorials: [Crash course in Elixir](https://codesync.global/conferences/code-beam-lite-nyc/training/#79crash-course-in-elixir) by Chris Bell, [Building resilient distributed systems with Elixir](https://codesync.global/conferences/code-beam-lite-nyc/training/#81building-resilient-distributed-systems-with-elixir) by Chris Keathley 
 
 ## 27-30 August, 2019
 
