@@ -17,6 +17,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
  * [GigCityElixir](https://gigcityelixir.com/) (Chattanooga, Tn)
 
+## 01 October, 2019
+
+ * [Code BEAM Lite NYC](https://codesync.global/conferences/code-beam-lite-nyc/) (New York City, NY)
+
 ## 27-30 August, 2019
 
  * [ElixirConf 2019](https://twitter.com/ElixirConf) (Aurora, Colorado)
