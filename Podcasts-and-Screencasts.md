@@ -30,4 +30,4 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [Elixir Mix](https://devchat.tv/elixir-mix)
 
-  A weekly discussion with Elixir developers
+  A weekly podcast with Elixir developers in the community.
