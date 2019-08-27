@@ -47,6 +47,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Toronto Elixir [[meetup.com site](https://www.meetup.com/TorontoElixir/)]
 * Montreal Elixir [[meetup.com site](https://www.meetup.com/MontrealElixir/)]
 * Calgary Elixir [[meetup.com site](https://www.meetup.com/Elixir-Calgary/)]
+* Utah Elixir [[meetup.com site](https://www.meetup.com/utah-elixir/)][Slack channel](https://elixir-lang.slack.com/messages/utah)
 
 ## Asia/Pacific
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
