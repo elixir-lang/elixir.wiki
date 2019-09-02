@@ -26,7 +26,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 ## 7 Sep, 2019
 
-* [ElixirConf JP 2019, Kokurajo](https://fukuokaex.fun) (Kitakyushu, Fukuoka, Japan) (Sorry for too late announcement...)
+* [ElixirConf JP 2019, Kokurajo](https://fukuokaex.fun) (Kitakyushu, Fukuoka, Japan) 
+* Keynote: Justin Schneck at the top of Kokurajo castle with public viewing
+* And many Japanese speakers!
+* Sorry for too late announcement...
 
 ## 27-30 August, 2019
 
