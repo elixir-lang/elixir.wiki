@@ -24,7 +24,7 @@ Current and past conferences that have a track for Elixir talks or are devoted t
  * Training: [Professional LiveView and OTP](https://codesync.global/conferences/code-beam-lite-nyc/training/#74professional-liveview-and-otp) by Bruce Tate, and more!
  * Tutorials: [Crash course in Elixir](https://codesync.global/conferences/code-beam-lite-nyc/training/#79crash-course-in-elixir) by Chris Bell, [Building resilient distributed systems with Elixir](https://codesync.global/conferences/code-beam-lite-nyc/training/#81building-resilient-distributed-systems-with-elixir) by Chris Keathley 
 
-## 7 Sep, 2019
+## 07 Sep, 2019
 
 * [ElixirConf JP 2019, Kokurajo](https://fukuokaex.fun) (Kitakyushu, Fukuoka, Japan) 
 * Keynote: Justin Schneck at the top of Kokurajo castle with public viewing
