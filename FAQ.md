@@ -2,8 +2,9 @@
 
 In short:
 * data processing
+* embedded software and systems
 * network related tasks: from plain sockets to web servers and frameworks
-* writing reliable, distributed, and highly available software.
+* writing reliable, distributed, and highly available software
 
 ### 2. Can Elixir be used to write programs that rely heavily on fast numerical computations?
 
@@ -15,6 +16,8 @@ Here are a few resources on the subject that describe technical computing in Erl
 * High-performance Technical Computing with Erlang [[slides](http://www.erlang.org/workshop/2008/Sess23.pdf)]
 * When does Erlang's parallelism overcome its weaknesses in numeric computing? [[stackoverflow.com](http://stackoverflow.com/questions/1308527/when-does-erlangs-parallelism-overcome-its-weaknesses-in-numeric-computing)]
 * Go, F# and Erlang -- implementation of matrix multiplication and prime number test in each of the three languages [[paper](http://www.csc.kth.se/utbildning/kth/kurser/DD143X/dkand12/Group6Alexander/anders_jarleberg_kim_nilsson.rapport.pdf)]
+
+Furthermore, most languages rely on Fortran or C libraries to perform numeric computing, and those can be integrated into the Erlang VM via NIFs (Native Implemented Functions).
 
 ### 3. How do I start a shell (IEx) with my project and all its dependencies loaded and started?
 
@@ -52,14 +55,3 @@ Also see this post to the Elixir-Lang mailing list for a bit more on the reasoni
 
 The Erlang VM only allows a limited set of expressions in guards.
 For an up to date list please read [Expressions in guard clauses](http://elixir-lang.org/getting-started/case-cond-and-if.html#expressions-in-guard-clauses) in the Elixir Website.
-
-### 6. Where's `List.append`?
-
-For a few good reasons, Elixir doesn't include an `append` function in the [`List`](http://elixir-lang.org/docs/stable/elixir/List.html) module. In no particular order:
-
-* Due to the underlying implementation of Elixir's lists, appending to a list is an O(n) operation.  It's always much more efficient to prepend to the list and reverse the list.  Prepending is O(1).
-
-* If you need to append to a list there's the [`++`](http://elixir-lang.org/docs/stable/elixir/Kernel.html#++/2) operator available.  Since that's implemented in Erlang and Elixir avoids re-implementing things in Erlang unless it's necessary, we suggest people use the ++ to append to a list e. g. `l ++ [new_list]`
-
-
-
