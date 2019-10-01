@@ -108,3 +108,4 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Elixir Milano (Milan, Italy) [[meetup.com site](https://www.meetup.com/it-IT/Elixir-Milano/)] [[@elixir_mi](https://twitter.com/elixir_mi)]
 * Poznań Elixir Meetup (Poznań, Poland) [[meetup.com site](https://www.meetup.com/Poznan-Elixir/)]
 * Elixir Devs Novi Sad (Novi Sad, Serbia) [[meetup.com site](https://www.meetup.com/meetup-group-GmJHDXhm)]
+* Elixir Athens (Greece) [[meetup.com site](https://www.meetup.com/elixir-athens)]
