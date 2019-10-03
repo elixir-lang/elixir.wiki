@@ -1,5 +1,10 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## 8 February, 2020
+
+* [Empex LA](https://empex.co/la.html) (Los Angeles, CA) - A one-day conference exploring development of realtime applications.
+* With the emergence of the concurrent Elixir programming language, we believe that all web applications should have realtime interfaces. We're bringing together leading designers, engineers, product managers, and database specialists to explore design patterns, considerations, and possibilities in this exciting new world.
+
 ## 28 November, 2019
 
 * [Code BEAM Lite Amsterdam](https://codesync.global/conferences/code-beam-lite-amsterdam) (Amsterdam, The Netherlands)
