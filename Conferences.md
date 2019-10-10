@@ -1,5 +1,11 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## 27-29 February, 2020
+
+* [Lonestar Elixir 2020](https://www.lonestarelixir.com/) (Austin, TX)
+* Conference Thu/Fri
+* Training day Saturday
+
 ## 8 February, 2020
 
 * [Empex LA](https://empex.co/la.html) (Los Angeles, CA) - A one-day conference exploring development of realtime applications.
