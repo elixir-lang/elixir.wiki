@@ -67,6 +67,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Kyushu International Elixir Fedelation (Kyushu, Japan) 
 * Elixir |> College (Fukuoka, Japan) [[site](https://elixir.college/)]
 * Elixir Joshibu (Fukuoka, Japan)
+* japan.ex (Japan)
 
 ## Australia/New Zealand
 * Brisbane, Queensland, Australia [[site](http://www.meetup.com/brisbane-elixir)]
