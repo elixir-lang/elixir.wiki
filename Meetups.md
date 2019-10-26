@@ -62,6 +62,11 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Elixir.tw (Taipei, Taiwan) [[site](http://elixir.tw)] [[meetup](https://www.meetup.com/Taipei-Elixir-Erlang-Meetup-Group/)]
 * Elixirlang Delhi NCR (NewDelhi, India) [[meetup](https://www.meetup.com/Elixirlang-Delhi-NCR/)] [[Facebook](https://www.facebook.com/Elixir-Delhi-1170705256368187/)] [[Twitter](https://twitter.com/ElixirDelhi)]
 * fukuoka.ex (Fukuoka, Japan) [[site](https://fukuokaex.fun/)] [[meetup(monthly)](https://fukuokaex.connpass.com/)]
+* kokura.ex (Fukuoka, Japan)  [[meetup(monthly)](https://fukuokaex.connpass.com/)]
+* hibikino.ex (Fukuoka, Japan) 
+* Kyushu International Elixir Fedelation (Kyushu, Japan) 
+* Elixir |> College (Fukuoka, Japan) [[site](https://elixir.college/)]
+* Elixir Joshibu (Fukuoka, Japan)
 
 ## Australia/New Zealand
 * Brisbane, Queensland, Australia [[site](http://www.meetup.com/brisbane-elixir)]
