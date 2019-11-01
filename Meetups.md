@@ -8,9 +8,10 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Erlang and Elixir Buenos Aires User Group [[site](http://erlangba.com/)] [[meetup.com site](http://www.meetup.com/Erlang-Buenos-Aires/)]
 * Montevideo Elixir (Montevideo, Uruguay) [[meetup.com site](https://www.meetup.com/Elixir-Montevideo/)]
 * Boulder Elixir (Boulder, Colorado) [[meetup.com site](http://www.meetup.com/boulder-elixir/)]
-* Dayton Elixir (Dayton, Ohio) [[meetup.com site](http://www.meetup.com/DaytonElixir/)]
 * Cincinnati Elixir (Cincinnati, Ohio) [[meetup.com site](http://www.meetup.com/Cincinnati-Elixir-Meetup/)]
 * Elixir |> CLE (Cleveland, Ohio.) [[meetup.com site](http://www.meetup.com/Elixir-CLE/)]
+* Columbus Elixir (Columbus, Ohio) [[eventbrite.com site](https://www.eventbrite.com/o/columbus-elixir-27643421841)][[IRC](https://webchat.freenode.net/?#columbus-elixir)]
+* Dayton Elixir (Dayton, Ohio) [[meetup.com site](http://www.meetup.com/DaytonElixir/)]
 * Austin Elixir (Austin, Texas) [[meetup.com site](http://www.meetup.com/Austin-Elixir/)]
 * Dallas/Fort Worth Erlang User Group (Dallas/Fort Worth, TX) [[meetup.com site] (http://www.meetup.com/DFW-Erlang-User-Group/)] [[@dfwerl on Twitter](https://twitter.com/dfwerl)]
 * NashFP (Nashville, Tennessee) [[site](http://nashfp.org/)] - not strictly Elixir focused, but lots of Elixirists and Elixir-related content
