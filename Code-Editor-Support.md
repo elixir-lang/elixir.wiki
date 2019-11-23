@@ -6,4 +6,7 @@
 * [GtkSourceView (gedit)](https://github.com/SteffenBauer/elixir-gtksourceview)
 * [Atom Package](https://github.com/lucasmazza/language-elixir)
 * [IntelliJ Elixir](https://github.com/KronicDeth/intellij-elixir)
-* [Visual Studio Code Elixir](https://marketplace.visualstudio.com/items?itemName=mjmcloug.vscode-elixir)
+* VS Code Extensions:
+  * [Visual Studio Code Elixir](https://marketplace.visualstudio.com/items?itemName=mjmcloug.vscode-elixir)
+  * [ElixirLS: Elixir support and debugger](https://marketplace.visualstudio.com/items?itemName=JakeBecker.elixir-ls)
+  * [ElixirLS Fork: Elixir support and debugger](https://marketplace.visualstudio.com/items?itemName=elixir-lsp.elixir-ls) - Fork of previous one
