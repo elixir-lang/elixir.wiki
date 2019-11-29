@@ -1,5 +1,9 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## June, 2020
+
+* ElixirConf JP 2020 (Kitakyushu, Fukuoka, Japan)
+
 ## 27-29 February, 2020
 
 * [Lonestar Elixir 2020](https://www.lonestarelixir.com/) (Austin, TX)
