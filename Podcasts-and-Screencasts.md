@@ -30,8 +30,8 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [Elixir Mix](https://devchat.tv/elixir-mix)
 
-  A weekly podcast with Elixir developers in the community.
+  A weekly podcast with Elixir developer's in the community.
 
 * [Indielixir](http://indielixer.com/)
 
-  A podcast about an indie developers experiences making side projects in Elixir. 
+  A podcast from Carter Bryden about his experience as an indie developer making side projects in Elixir. 
