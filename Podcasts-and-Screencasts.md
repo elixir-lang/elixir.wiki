@@ -38,4 +38,4 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [Elixir Wizards](https://podcast.smartlogic.io/)
 
-A show about the Elixir language and other modern web technologies. 
+  A show about the Elixir language and other modern web technologies. 
