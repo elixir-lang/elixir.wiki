@@ -35,3 +35,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 * [Indielixir](http://indielixer.com/)
 
   A podcast from Carter Bryden about his experience as an indie developer making side projects in Elixir. 
+
+* [Elixir Wizards](https://podcast.smartlogic.io/)
+
+A show about the Elixir language and other modern web technologies. 
