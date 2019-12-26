@@ -1,6 +1,6 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
-## June, 2020
+## 11 July, 2020 (and it may be more a few days)
 
 * ElixirConf JP 2020 (Kitakyushu, Fukuoka, Japan)
 
