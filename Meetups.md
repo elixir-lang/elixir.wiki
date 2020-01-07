@@ -5,7 +5,7 @@ Meetups on meetup.com tagged with _Elixir_ or _Elixir Programming_ are listed on
 If you are using Elixir or organizing a meetup, please add yourself to the [elixir-users](https://github.com/HashNuke/elixir-users) map. Anyone planning to organize a meetup can get a head count of local Elixir users.
 
 ## Americas
-* Erlang and Elixir Buenos Aires User Group [[site](http://erlangba.com/)] [[meetup.com site](http://www.meetup.com/Erlang-Buenos-Aires/)]
+* Erlang and Elixir Buenos Aires User Group [[meetup.com site](http://www.meetup.com/Erlang-Buenos-Aires/)]
 * Montevideo Elixir (Montevideo, Uruguay) [[meetup.com site](https://www.meetup.com/Elixir-Montevideo/)]
 * Boulder Elixir (Boulder, Colorado) [[meetup.com site](http://www.meetup.com/boulder-elixir/)]
 * Cincinnati Elixir (Cincinnati, Ohio) [[meetup.com site](http://www.meetup.com/Cincinnati-Elixir-Meetup/)]
