@@ -13,7 +13,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Columbus Elixir (Columbus, Ohio) [[site](https://www.columbuselixir.com/)][[eventbrite.com site](https://www.eventbrite.com/o/columbus-elixir-27643421841)][[IRC](https://webchat.freenode.net/?#columbus-elixir)]
 * Dayton Elixir (Dayton, Ohio) [[meetup.com site](http://www.meetup.com/DaytonElixir/)]
 * Austin Elixir (Austin, Texas) [[meetup.com site](http://www.meetup.com/Austin-Elixir/)]
-* Dallas/Fort Worth Erlang User Group (Dallas/Fort Worth, TX) [[meetup.com site] (http://www.meetup.com/DFW-Erlang-User-Group/)] [[@dfwerl on Twitter](https://twitter.com/dfwerl)]
+* Dallas/Fort Worth Erlang User Group (Dallas/Fort Worth, TX) [[meetup.com site](http://www.meetup.com/DFW-Erlang-User-Group/)] [[@dfwerl on Twitter](https://twitter.com/dfwerl)]
 * NashFP (Nashville, Tennessee) [[site](http://nashfp.org/)] - not strictly Elixir focused, but lots of Elixirists and Elixir-related content
 * NashElixir (Nashville, Tennessee) [[site](http://www.meetup.com/nash-elixir/)]
 * Chattanooga Elixir (Chattanooga, Tennessee [[meetup.com site](http://www.meetup.com/Chattanooga-Elixir/)]
