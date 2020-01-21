@@ -25,9 +25,15 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 ## 05-06 March, 2020
 
 * [Code BEAM SF 2020](https://codesync.global/conferences/code-beam-sf/) (San Francisco, CA)
-* Conference Thu/Fri
+* Conference Thursday 05 March - Friday 06 March
 * Training courses 02-04 March
+  * [OTP for the seasoned Erlanger](http://codesync.global/conferences/code-beam-sf/training/#97otp-for-the-seasoned-erlanger) by Robert Virding, Erlang co-creator
+  * [OTP behaviours: behind the scenes](http://codesync.global/conferences/code-beam-sf/training/#100otp-behaviours-behind-the-scenes)
 * Tutorials 04 March
+  * [Introductory Phoenix LiveView: web development without JavaScript](http://codesync.global/conferences/code-beam-sf/training/#98introductory-phoenix-liveview-web-development-without-javascript)
+  * [The BEAM VM under the hood](http://codesync.global/conferences/code-beam-sf/training/#99the-beam-vm-under-the-hood)
+  * [Clueful Elixir with Kubernetes](http://codesync.global/conferences/code-beam-sf/training/#101clueful-elixir-with-kubernetes)
+  * [Tour the embedded BEAM with GRiSP and Nerves](http://codesync.global/conferences/code-beam-sf/training/#103tour-the-embedded-beam-with-grisp-and-nerves)
 
 ## 27-29 February, 2020
 
