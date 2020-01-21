@@ -9,9 +9,11 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 * [Code BEAM STO 2020](https://codesync.global/conferences/code-beam-sto/) (Stockholm, Sweden)
 * Conference Thursday 28 - Friday 29 May
 * Training courses 25-27 May
+
 ⋅⋅⋅[OTP for the seasoned Erlanger](http://codesync.global/conferences/code-beam-sto/training/#106otp-for-the-seasoned-erlanger) by Robert Virding, Erlang co-creator
 ⋅⋅⋅[Elixir OTP behaviours: behind the scenes](http://codesync.global/conferences/code-beam-sto/training/#109elixir-otp-behaviours-behind-the-scenes)
 * Tutorials 27 May
+
 ⋅⋅⋅[Clueful Elixir with Kubernetes](http://codesync.global/conferences/code-beam-sto/training/#107clueful-elixir-with-kubernetes)
 ⋅⋅⋅[BEAM VM under the hood](http://codesync.global/conferences/code-beam-sto/training/#108beam-vm-under-the-hood)
 ⋅⋅⋅[Testing bonanza using Unit, System, and Property-Based Testing - break your system before your customers do!](http://codesync.global/conferences/code-beam-sto/training/#110testing-bonanza-using-unit-system-and-property-based-testing-break-your-system-before-your-customers-do)
