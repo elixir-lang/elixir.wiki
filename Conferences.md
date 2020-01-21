@@ -4,6 +4,13 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 * ElixirConf JP 2020 (Kitakyushu, Fukuoka, Japan)
 
+## 28-29 May, 2020
+
+* [Code BEAM STO 2020](https://codesync.global/conferences/code-beam-sto/) (Stockholm, Sweden)
+* Conference Thu/Fri
+* Training courses 25-27 May
+* Tutorials 27 May
+
 ## 28-30 April, 2020
 
 * [ElixirConf EU](http://www.elixirconf.eu/) (Warsaw, Poland)
