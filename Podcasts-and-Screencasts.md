@@ -6,7 +6,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [ElixirCasts](https://elixircasts.io/)
 
-  A collection of Elixir and Phoenix screencasts that cover a wide range of topics. Approximately half of the videos are free and half require a $9 monthly membership. (Started Sept. 2016)
+  A collection of Elixir and Phoenix screencasts that cover a wide range of topics. Approximately half of the videos are free and half require a $15 monthly membership. (Started Sept. 2016)
 
 * [Elixir Sips](http://elixirsips.com)
 
