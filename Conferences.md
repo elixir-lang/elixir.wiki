@@ -20,6 +20,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
   * [BEAM VM under the hood](http://codesync.global/conferences/code-beam-sto/training/#108beam-vm-under-the-hood)
   * [Testing bonanza using Unit, System, and Property-Based Testing - break your system before your customers do!](http://codesync.global/conferences/code-beam-sto/training/#110testing-bonanza-using-unit-system-and-property-based-testing-break-your-system-before-your-customers-do)
 
+## 23-24 May, 2020
+
+* [Elixir Brasil 2020](https://2020.elixirbrasil.com/) (São Paulo, Brazil)
+
 ## 28-30 April, 2020
 
 * [ElixirConf EU](http://www.elixirconf.eu/) (Warsaw, Poland)
@@ -90,7 +94,7 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 ## 25-25 May 2019
 
- * [Elixir Brazil - São Paulo, Brazil](https://www.sympla.com.br/elixir-brasil__487120)
+ * [Elixir Brasil 2019](https://2019.elixirbrasil.com/) (São Paulo, Brazil)
 
 ## 18 May 2019
 
