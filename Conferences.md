@@ -1,5 +1,11 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## 28-30 April, 2020
+
+* [ElixirConf EU](http://www.elixirconf.eu/) (Warsaw, Poland)
+* Training 6 October
+* Conference 7-8 October
+
 ## 10-13 July, 2020
 
 * ElixirConf JP 2020 (Kitakyushu, Fukuoka, Japan)
@@ -23,12 +29,6 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 ## 23-24 May, 2020
 
 * [Elixir Brasil 2020](https://2020.elixirbrasil.com/) (São Paulo, Brazil)
-
-## 28-30 April, 2020
-
-* [ElixirConf EU](http://www.elixirconf.eu/) (Warsaw, Poland)
-* Training 28 April
-* Conference 29-30 April
 
 ## 05-06 March, 2020
 
