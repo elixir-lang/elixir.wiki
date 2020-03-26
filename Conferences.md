@@ -6,13 +6,13 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 * Training 6 October
 * Conference 7-8 October
 
-## 10-13 July, 2020
+## 10-13 July, 2020 -> POSTPONE
 
 * ElixirConf JP 2020 (Kitakyushu, Fukuoka, Japan)
-* Reception Friday 10 July
-* Conference Saturday 11 July
-* Training course and Workshops Sunday 12 July
-* Excursion Monday 13 July
+* We're discussing whether following plan is better:
+  * Plan A: Postpone;
+  * Plan B: Postpone, and conduct a light version of it by online.
+
 
 ## 28-29 May, 2020
 
