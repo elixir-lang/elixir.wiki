@@ -13,7 +13,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 ### Companies and jobs
 
-* [Companies using Elixir in production](https://github.com/doomspork/elixir-companies)
+* [Companies using Elixir in production](https://elixir-companies.com)
 * [Elixir Radar](https://plataformatec.com.br/elixir-radar) has a job board curated by Plataformatec, the creators of Elixir
 
 ### Events
