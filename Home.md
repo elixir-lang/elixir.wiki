@@ -14,13 +14,13 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 ### Companies and jobs
 
 * [Companies using Elixir in production](https://elixir-companies.com)
-* [Elixir Radar](https://plataformatec.com.br/elixir-radar) has a job board curated by Plataformatec, the creators of Elixir
+* [Elixir Radar](https://elixir-radar.com/) has a job board curated by Plataformatec, the creators of Elixir
 
 ### Events
 
 * [[Meetups]]
 * [[Conferences]]
-* [Elixir Radar](http://plataformatec.com.br/elixir-radar) provides a weekly newsletter which includes upcoming meetups and conferences
+* [Elixir Radar](https://elixir-radar.com/) provides a weekly newsletter which includes upcoming meetups and conferences
 
 ### Project aggregators
 
