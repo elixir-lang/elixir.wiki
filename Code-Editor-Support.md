@@ -8,6 +8,6 @@
 * [IntelliJ Elixir](https://github.com/KronicDeth/intellij-elixir)
 * VS Code Extensions:
   * [ElixirLS: Elixir support and debugger](https://marketplace.visualstudio.com/items?itemName=JakeBecker.elixir-ls) - Recommended, has latest updates
-  * [Visual Studio Code Elixir](https://marketplace.visualstudio.com/items?itemName=mjmcloug.vscode-elixir)
+  * [Visual Studio Code Elixir](https://marketplace.visualstudio.com/items?itemName=mjmcloug.vscode-elixir) - Not maintained, see: https://github.com/fr1zle/vscode-elixir/issues/128#issuecomment-478668010
   * If .leex files are dispalyed as plain text, click on `Plain text` to the bottom right, Configure file association for `.leex` and select HTML(EEx)
 * [coc.nvim](https://github.com/amiralies/coc-elixir) elixir-ls based extension for neovim and vim for coc.nvim
