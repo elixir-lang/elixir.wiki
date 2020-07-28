@@ -50,6 +50,10 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
   A twice-weekly screencast series about Elixir by [Josh Adams](https://github.com/knewter).  All screencasts are available for $9 a month.  [A few episodes are available for free](http://elixirsips.com/free_episodes.html) as a sample. (discontinued)
 
+* [Groxio Learning](http://grox.io)
+
+  Groxio (an Elixir-focused training and guided self study company) publishes screencasts on its YouTube channel, such as [Phoenix LiveView Tetris in Elixir](https://www.youtube.com/watch?v=z7kGWyLt1GQ&list=PLKBMoE8mCkXj9KTMNWYgvTFRyahT6PF2q)
+
 ## Inactive
 
 * [ExCasts](https://web.archive.org/web/20171014120103/https://excasts.com/)
