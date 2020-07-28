@@ -36,6 +36,8 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 # Screencasts
 
+## Active
+
 * [Alchemist Camp](https://alchemist.camp)
 
   Alchemist Camp is the largest producer of free Elixir screencasts on YouTube. Additional videos and source code are available for $15 a month. It's aimed at web developers who want to ship real-world projects in Elixir. (Started Dec. 2017)
@@ -48,8 +50,9 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
   A twice-weekly screencast series about Elixir by [Josh Adams](https://github.com/knewter).  All screencasts are available for $9 a month.  [A few episodes are available for free](http://elixirsips.com/free_episodes.html) as a sample. (discontinued)
 
+## Inactive
 
-* [ExCasts](https://www.excasts.com)
+* [ExCasts](https://web.archive.org/web/20171014120103/https://excasts.com/)
 
   Elixir and Phoenix screencasts for all skill levels by [Jason Harrelson](https://github.com/midas) and [Josh Rieken](https://github.com/facto). All screencasts are currently free (as of 10/2/15).
 
