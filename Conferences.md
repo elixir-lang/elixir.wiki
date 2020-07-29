@@ -1,10 +1,19 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
-## 28-30 April, 2020
+## 28-29 November, 2020
+
+* [Elixir Brasil 2020](https://2020.elixirbrasil.com/) (São Paulo, Brazil)
+
+## 7-8 october, 2020
 
 * [ElixirConf EU](http://www.elixirconf.eu/) (Warsaw, Poland)
 * Training 6 October
 * Conference 7-8 October
+
+## 3-4 September, 2020
+
+* [ElixirConf](https://2020.elixirconf.com/) (online)
+
 
 ## 10-13 July, 2020 -> POSTPONED
 
@@ -25,10 +34,6 @@ Current and past conferences that have a track for Elixir talks or are devoted t
   * [Clueful Elixir with Kubernetes](http://codesync.global/conferences/code-beam-sto/training/#107clueful-elixir-with-kubernetes)
   * [BEAM VM under the hood](http://codesync.global/conferences/code-beam-sto/training/#108beam-vm-under-the-hood)
   * [Testing bonanza using Unit, System, and Property-Based Testing - break your system before your customers do!](http://codesync.global/conferences/code-beam-sto/training/#110testing-bonanza-using-unit-system-and-property-based-testing-break-your-system-before-your-customers-do)
-
-## 23-24 May, 2020
-
-* [Elixir Brasil 2020](https://2020.elixirbrasil.com/) (São Paulo, Brazil)
 
 ## 05-06 March, 2020
 
