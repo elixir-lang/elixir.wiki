@@ -6,7 +6,7 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 ## 7-8 october, 2020
 
-* [ElixirConf EU](http://www.elixirconf.eu/) (Warsaw, Poland)
+* [ElixirConf EU](http://www.elixirconf.eu/) (online)
 * Training 6 October
 * Conference 7-8 October
 
