@@ -28,7 +28,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [Running in Production](https://runninginproduction.com/)
 
-      "A podcast where folks talk about running small & large web apps in production. Topics include tech stacks, success stories, lessons learned and deployment tips." It has episodes about [#Elixir](https://runninginproduction.com/tags/elixir) and [#Phoenix](https://runninginproduction.com/tags/phoenix).
+   "A podcast where folks talk about running small & large web apps in production. Topics include tech stacks, success stories, lessons learned and deployment tips." It has episodes about [#Elixir](https://runninginproduction.com/tags/elixir) and [#Phoenix](https://runninginproduction.com/tags/phoenix).
 
 
 ## Inactive
