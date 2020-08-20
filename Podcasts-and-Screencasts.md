@@ -24,6 +24,14 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
   Weekly episodes where they  talk about the Elixir programming language and community around it.
 
+### Not exclusively about Elixir but deeply related
+
+* [Running in Production](https://runninginproduction.com/)
+
+   Episodes about Elixir are here https://runninginproduction.com/tags/elixir
+
+   A podcast where folks talk about running small & large web apps in production. Topics include tech stacks, success stories, lessons learned and deployment tips.
+
 ## Inactive
 
 * [Elixir Fountain](https://soundcloud.com/elixirfountain)
