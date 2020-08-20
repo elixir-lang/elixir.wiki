@@ -35,7 +35,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [Does Not Compute](https://spec.fm/podcasts/does-not-compute)
 
-   A weekly chat about the lives and workflows of modern web developers." 
+   "A weekly chat about the lives and workflows of modern web developers." 
 
    It has many (at least 20) episodes about Elixir. Just search for Elixir in the search box.
 
