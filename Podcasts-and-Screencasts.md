@@ -12,10 +12,6 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
   Panel discussions of topics in and around Elixir development
 
-* [Elixir Talk](https://soundcloud.com/elixirtalk)
-
-  Technical discussions of Elixir application design and the state of the ecosystem.  
-
 * [Elixir Wizards](https://podcast.smartlogic.io/)
 
   A show about the Elixir language and other modern web technologies. 
@@ -75,5 +71,8 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
   Elixir and Phoenix screencasts for all skill levels by [Jason Harrelson](https://github.com/midas) and [Josh Rieken](https://github.com/facto). All screencasts are currently free (as of 10/2/15).
 
+* [Elixir Talk](https://soundcloud.com/elixirtalk)
+
+  Technical discussions of Elixir application design and the state of the ecosystem.  
 
 
