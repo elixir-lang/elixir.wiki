@@ -18,7 +18,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [Thinking Elixir Podcast](https://thinkingelixir.com/the-podcast/)
 
-  Weekly episodes where they  talk about the Elixir programming language and community around it.
+  Weekly episodes where they cover community news and talk about the Elixir programming language and community around it.
 
 ### Not exclusively about Elixir but deeply related
 
