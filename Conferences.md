@@ -4,6 +4,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 * [Elixir Brasil 2020](https://2020.elixirbrasil.com/) (São Paulo, Brazil)
 
+## 19 November, 2020
+
+* [Elixir Club Evening 4](https://elixirclubtickets.eventbrite.com) (online)
+
 ## 7-8 october, 2020
 
 * [ElixirConf EU](http://www.elixirconf.eu/) (online)
