@@ -65,6 +65,10 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
   Groxio (an Elixir-focused training and guided self study company) publishes screencasts on its YouTube channel, such as [Phoenix LiveView Tetris in Elixir](https://www.youtube.com/watch?v=z7kGWyLt1GQ&list=PLKBMoE8mCkXj9KTMNWYgvTFRyahT6PF2q)
 
+* [Plangora](https://www.youtube.com/c/Plangora)
+
+  A weekly screencast series from Plangora mostly about Elixir and a few other topics.
+
 ## Inactive
 
 * [ExCasts](https://web.archive.org/web/20171014120103/https://excasts.com/)
