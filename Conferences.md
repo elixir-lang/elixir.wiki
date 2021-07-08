@@ -8,6 +8,10 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 * [Alchemy Conf 2021](https://alchemyconf.com) (online)
 
+## 7 May, 2021
+
+* [ElixirConfAfr 2021](https://elixirconf.africa/) (online)
+
 ## 28-29 November, 2020
 
 * [Elixir Brasil 2020](https://2020.elixirbrasil.com/) (São Paulo, Brazil)
