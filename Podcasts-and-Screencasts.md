@@ -20,6 +20,10 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
   Weekly episodes where they cover community news and talk about the Elixir programming language and community around it.
 
+* [BEAM Radio Podcast](https://www.beamrad.io/)
+
+  A packed panel of Elixir experts and experienced developers who make the complicated interesting and fun. We talk about Elixir, Erlang and all things related to the BEAM virtual machine ecosystem. Featuring a panel of hosts including Bruce Tate, Josh Adams, Sophie Debenedetto, Alex Koutmos, Steven Nunez and Lars Wikman.
+
 ### Not exclusively about Elixir but deeply related
 
 * [Running in Production](https://runninginproduction.com/)
