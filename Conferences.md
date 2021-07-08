@@ -1,5 +1,9 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## 9-10 September, 2021
+
+* [Elixir Conf Eu](https://www.elixirconf.eu/) (online / Warsaw, Poland)
+
 ## 28 May, 2021
 
 * [Alchemy Conf 2021](https://alchemyconf.com) (online)
