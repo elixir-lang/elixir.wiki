@@ -47,7 +47,8 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
   Elixir podcasts with news & interviews from around the Elixir Community from host [Johnny Winn](https://github.com/nurugger07). Started as a newsletter in 2013 and became a podcast in 2015.
 
-xirtalk)
+
+* [Elixir Talk](https://soundcloud.com/elixirtalk)
 
   Technical discussions of Elixir application design and the state of the ecosystem.  
 
@@ -86,5 +87,4 @@ xirtalk)
 
   Elixir and Phoenix screencasts for all skill levels by [Jason Harrelson](https://github.com/midas) and [Josh Rieken](https://github.com/facto). All screencasts are currently free (as of 10/2/15).
 
-* [Elixir Talk](https://soundcloud.com/eli
 
