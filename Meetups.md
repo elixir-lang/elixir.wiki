@@ -79,7 +79,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 
 ## Africa
 * Accra BEAMers[[site](http://accrabeamers.github.io/)] [[@AccraBEAMers](https://twitter.com/accrabeamers)]
-* Beam Kenya [[site](https://github.com/beamkenya/)] [[@ElixirKenya](https://twitter.com/ElixirKenya)]
+* Beam Kenya [[github](https://github.com/beamkenya/)] [[@ElixirKenya](https://twitter.com/ElixirKenya)]
 
 ## Europe
 * Belfast Elixir (UK) [[site](https://www.belfastelixir.org/)][[meetup](https://www.meetup.com/Belfast-Elixir/)] [[@BelfastElixir](https://twitter.com/belfastelixir)]
