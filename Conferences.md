@@ -1,5 +1,9 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## 27-28 November, 2021
+
+* [Elixir Brasil 2021](https://2021.elixirbrasil.com/) (online)
+
 ## 9-10 September, 2021
 
 * [Elixir Conf Eu 2021](https://www.elixirconf.eu/) (online / Warsaw, Poland)
@@ -14,7 +18,7 @@ Current and past conferences that have a track for Elixir talks or are devoted t
 
 ## 28-29 November, 2020
 
-* [Elixir Brasil 2020](https://2020.elixirbrasil.com/) (São Paulo, Brazil)
+* [Elixir Brasil 2020](https://2020.elixirbrasil.com/) (online)
 
 ## 19 November, 2020
 
