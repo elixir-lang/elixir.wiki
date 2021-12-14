@@ -41,6 +41,10 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
    It has many (at least 20) episodes about Elixir. Just search for Elixir in the search box.
 
+* [Elixir Newbie](https://www.elixirnewbie.com/)
+
+  Helping new developers adopt Elixir with a friendly and approachable tone.
+
 ## Inactive
 
 * [Elixir Fountain](https://soundcloud.com/elixirfountain)
