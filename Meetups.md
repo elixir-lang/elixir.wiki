@@ -51,7 +51,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Utah Elixir [[meetup.com site](https://www.meetup.com/utah-elixir/)][[Slack channel](https://elixir-lang.slack.com/messages/utah)]
 
 ## Asia/Pacific
-* Elixir Meetup (Beijing, China) [[Elixir Meetup](https://www.huodongxing.com/event/8640608948600)] [[bilibili](https://space.bilibili.com/375097495)]
+* Elixir Meetup (Beijing, China) [[huodongxing](https://www.huodongxing.com/event/8640608948600)] [[bilibili](https://space.bilibili.com/375097495)]
 * Shinjuku.ex (Tokyo, Japan) [[facebook](https://www.facebook.com/groups/shinjuku.ex/)] [[GitHub](https://github.com/Shinjuku-ex)]
 * Sapporo.beam (Sapporo, Japan) [[site](http://sapporo-beam.github.io/)] [[Github](https://github.com/sapporo-beam)]
 * Elixir Chiang Mai (Chiang Mai, Thailand) [[G+](https://plus.google.com/communities/104373497559311644664)] 
