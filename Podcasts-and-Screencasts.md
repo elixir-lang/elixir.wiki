@@ -4,9 +4,6 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 ## Active
 
-* [Elixir Mix](https://devchat.tv/elixir-mix)
-
-  A weekly podcast with Elixir developer's in the community.
 
 * [Elixir Outlaws](https://elixiroutlaws.com/)
 
@@ -46,6 +43,10 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
    It has many (at least 20) episodes about Elixir. Just search for Elixir in the search box.
 
 ## Inactive
+
+* [Elixir Mix](https://devchat.tv/elixir-mix)
+
+  A weekly podcast with Elixir developer's in the community.
 
 * [Elixir Fountain](https://soundcloud.com/elixirfountain)
 
