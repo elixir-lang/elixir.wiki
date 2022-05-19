@@ -23,6 +23,11 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 * [Elixir em Foco](http://elixiremfoco.com/). A podcast for the Portuguese-speaking Elixir and BEAM community. The panel of hosts includes Adolfo Neto, Herminio Torres, Cristine Guadelupe and Matheus Pessanha. 
 
+
+* [Elixir Mix](https://devchat.tv/elixir-mix)
+
+  A weekly podcast with Elixir developer's in the community.
+
 * [Elixir Newbie](https://www.elixirnewbie.com/)
 
   Helping new developers adopt Elixir with a friendly and approachable tone.
@@ -44,9 +49,6 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
 ## Inactive
 
-* [Elixir Mix](https://devchat.tv/elixir-mix)
-
-  A weekly podcast with Elixir developer's in the community.
 
 * [Elixir Fountain](https://soundcloud.com/elixirfountain)
 
