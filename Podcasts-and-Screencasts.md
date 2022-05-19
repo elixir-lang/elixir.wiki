@@ -21,7 +21,9 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
   A packed panel of Elixir experts and experienced developers who make the complicated interesting and fun. We talk about Elixir, Erlang and all things related to the BEAM virtual machine ecosystem. Featuring a panel of hosts including Bruce Tate, Josh Adams, Sophie Debenedetto, Alex Koutmos, Steven Nunez and Lars Wikman.
 
-* [Elixir em Foco](http://elixiremfoco.com/). A podcast for the Portuguese-speaking Elixir and BEAM community. The panel of hosts includes Adolfo Neto, Herminio Torres, Cristine Guadelupe and Matheus Pessanha. 
+* [Elixir em Foco](http://elixiremfoco.com/). 
+
+A podcast for the Portuguese-speaking Elixir and BEAM community. The panel of hosts includes Adolfo Neto, Herminio Torres, Cristine Guadelupe and Zoey Pessanha. 
 
 
 * [Elixir Mix](https://devchat.tv/elixir-mix)
