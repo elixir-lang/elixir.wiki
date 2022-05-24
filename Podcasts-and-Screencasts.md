@@ -34,7 +34,7 @@ In this page, we keep links to podcasts and screencasts discussing Elixir or Eli
 
   Helping new developers adopt Elixir with a friendly and approachable tone.
 
-* [ELixir Round Table](https://podtail.com/pt-BR/podcast/elixir-round-table/)
+* [Elixir Round Table](https://podtail.com/pt-BR/podcast/elixir-round-table/)
 
   A monthly casual discussion about Elixir related topics from DockYard.
 
