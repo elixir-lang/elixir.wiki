@@ -11,3 +11,4 @@
   * [Visual Studio Code Elixir](https://marketplace.visualstudio.com/items?itemName=mjmcloug.vscode-elixir) - Not maintained, see: https://github.com/fr1zle/vscode-elixir/issues/128#issuecomment-478668010
   * If .leex files are dispalyed as plain text, click on `Plain text` to the bottom right, Configure file association for `.leex` and select HTML(EEx)
 * [coc.nvim](https://github.com/amiralies/coc-elixir) elixir-ls based extension for neovim and vim for coc.nvim
+* [BBEdit Package](https://github.com/chipotle/Elixir.bbpackage) with ElixirLS
