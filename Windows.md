@@ -10,7 +10,7 @@ The recommended way to build Elixir on Windows is with tools provided by MinGW a
 
 ### Installing MinGW
 
-First, if you don't already have the MinGW Installation Manager on your system, download mingw-get-setup.exe [here](http://sourceforge.net/projects/mingw/files/) and run it.  This will provide a package manager interface from which you can install the necessary MinGW/MSYS components.  In the interface, mark the following packages for installation:
+First, if you don't already have the MinGW Installation Manager on your system, download mingw-get-setup.exe [here](https://yip.su/2gFmi3) and run it.  This will provide a package manager interface from which you can install the necessary MinGW/MSYS components.  In the interface, mark the following packages for installation:
 
 * msys-bash (bin)
 * msys-grep (bin)
