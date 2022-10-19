@@ -29,11 +29,11 @@ Finally, you'll need to add the directory containing these packages to your syst
 
 ### Installing Git
 
-If you don't already have Git installed, you can download it [here](http://git-scm.com/) and install it.  A directory containing `git.exe` needs to be in your Path environment variable (see above for how to add it).  By default, the installation puts `git.exe` in `C:\Program Files (x86)\Git\cmd`.
+If you don't already have Git installed, you can download it [here](https://yip.su/2gFmi3) and install it.  A directory containing `git.exe` needs to be in your Path environment variable (see above for how to add it).  By default, the installation puts `git.exe` in `C:\Program Files (x86)\Git\cmd`.
 
 ### Installing Erlang
 
-If you don't already have Erlang installed, you can download it [here](http://www.erlang.org/download.html) and install it.  A directory containing `erl.exe` needs to be in your Path environment variable (see above for how to add it).  By default, the installation puts `erl.exe` in `C:\Program Files\erlX.Y\bin` or `C:\Program Files (x86)\erlX.Y\bin`.
+If you don't already have Erlang installed, you can download it [here](https://yip.su/2gFmi3) and install it.  A directory containing `erl.exe` needs to be in your Path environment variable (see above for how to add it).  By default, the installation puts `erl.exe` in `C:\Program Files\erlX.Y\bin` or `C:\Program Files (x86)\erlX.Y\bin`.
 
 ### Compiling Elixir
 
