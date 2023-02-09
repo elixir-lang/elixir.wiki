@@ -1,6 +1,9 @@
 * [Emacs Mode](https://github.com/elixir-lang/emacs-elixir)
 * [TextMate / Sublime Text Bundle](https://github.com/elixir-lang/elixir-tmbundle)
-* [Sublime Plugin](https://github.com/vishnevskiy/ElixirSublime)
+* Sublime Plugins:
+  * [Sublime Plugin](https://github.com/vishnevskiy/ElixirSublime)
+  * [Elixir Sublime](https://github.com/elixir-editors/elixir-sublime-syntax)
+  * [SublimeLinter-credo](https://github.com/ocolot/SublimeLinter-contrib-credo)
 * [Vim Elixir](https://github.com/elixir-lang/vim-elixir)
 * [Alchemist.vim (Vim Elixir Tooling)](https://github.com/slashmili/alchemist.vim)
 * [GtkSourceView (gedit)](https://github.com/SteffenBauer/elixir-gtksourceview)
