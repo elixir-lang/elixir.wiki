@@ -1,5 +1,9 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## September 21-22, 2023
+
+* [Elixir Fortaleza Conf 2023](https://elixiremfoco.github.io/elixirfortaleza/index_en)
+
 ## March 24-25, 2022
 * [The Big Elixir 2022](https://thebigelixir.com/) (in-person / New Orleans, LA)
 * The Big Elixir is a two-day, single track conference all about the Elixir / Phoenix ecosystem. We'll feature 12 talks focusing on the struggles, successes, and overall experiences of working with LiveView and the PETAL (Phoenix, Elixir, TailwindCSS, AlpineJS, LiveView) stack. 
