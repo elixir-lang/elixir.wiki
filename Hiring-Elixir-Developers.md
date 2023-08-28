@@ -1,5 +1,3 @@
-# Hiring Elixir Developers
-
 Here are a few strategies to engage with (and hopefully help you hire) Elixir
 developers:
 * Consider posting the job opportunity on:
