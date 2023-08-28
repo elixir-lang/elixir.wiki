@@ -16,6 +16,10 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 * [Companies using Elixir in production](https://elixir-companies.com)
 * [Elixir Radar](https://elixir-radar.com/) has a job board curated by Plataformatec, the creators of Elixir
 
+### Hiring Elixir Developers
+
+* A few strategies on [how to hire Elixir developers](https://github.com/elixir-lang/elixir/wiki/Hiring-Elixir-Developers)
+
 ### Events
 
 * [[Meetups]]
