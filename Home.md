@@ -14,10 +14,6 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 ### Companies and jobs
 
 * [Companies using Elixir in production](https://elixir-companies.com)
-* [Elixir Radar](https://elixir-radar.com/) has a job board curated by Plataformatec, the creators of Elixir
-
-### Hiring Elixir Developers
-
 * A few strategies on [how to hire Elixir developers](https://github.com/elixir-lang/elixir/wiki/Hiring-Elixir-Developers)
 
 ### Events
@@ -42,7 +38,6 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 **Community operated channels:**
   * [Elixir Forum](http://elixirforum.com)
   * [Elixir on Reddit](https://www.reddit.com/r/elixir/)
-  * [Elixir on Slack](https://elixir-slackin.herokuapp.com/)
   * [elixir tag on StackOverflow](https://stackoverflow.com/questions/tagged/elixir)
   * [Elixir community on Hashnode](https://hashnode.com/n/elixir)
   * [Russian Telegram community](https://telegram.me/proelixir)
