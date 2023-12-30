@@ -2,15 +2,18 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 ### Learning resources
 
+You will find [books, courses, screencasts, and more on elixir-lang.org](http://elixir-lang.org/learning.html). If your material fits the official list, pull requests are welcome.
+
+Additional material is listed below. Feel free to add _direct_ links to other resources:
+
+* [Books, courses, and more on elixir-lang.org](http://elixir-lang.org/learning.html)
 * [[Podcasts and Screencasts]]
 * [[Translations]]
-* [Learning resources on elixir-lang.org](http://elixir-lang.org/learning.html)
 * [Exercism.io for Elixir](http://exercism.io/languages/elixir) - problems to solve with community involvement
 * [Codewars for Elixir](http://www.codewars.com/r/Br8C6w) - problems to solve with community involvement
 * [Elixir Koans](https://github.com/elixirkoans/elixir-koans)
 * [Elixir Examples](https://elixir-examples.github.io/) - A collection of small Elixir examples
-* [Curated Resources for learning Elixir](https://hackr.io/tutorials/learn-elixir) - top recommended resources
-* [Online courses for learning Elixir](https://skillcombo.com/topic/elixir/) - top recommended courses
+
 ### Companies and jobs
 
 * [Companies using Elixir in production](https://elixir-companies.com)
