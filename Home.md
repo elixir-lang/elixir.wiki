@@ -2,7 +2,7 @@ Welcome to the Elixir wiki, where we keep user generated content and contributio
 
 ### Learning resources
 
-You will find [books, courses, screencasts, and more on elixir-lang.org](http://elixir-lang.org/learning.html). If your material fits the official list, pull requests are welcome.
+You will find [books, courses, and screencasts on elixir-lang.org](http://elixir-lang.org/learning.html). If your resource is in one of those categories, you are welcome to submit a pull request to the official website.
 
 Additional material is listed below. Feel free to add _direct_ links to other resources:
 
