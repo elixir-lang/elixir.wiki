@@ -17,6 +17,9 @@ In this page we list to projects and tutorials for setting up your editor. This 
   * Use [neovim-lspconfig](https://github.com/neovim/nvim-lspconfig) with either [elixir-ls](https://github.com/elixir-lsp/elixir-ls) or [next-ls](https://github.com/elixir-tools/next-ls)
   * [Video instructions](https://www.youtube.com/watch?v=tOiSHHsN29Q)
 
+* [Nova](https://nova.app/) by Panic 
+  * [ElixirLS](https://extensions.panic.com/extensions/raulchedrese/raulchedrese.elixir-ls/) (Raul Chedrese version)
+
 * Sublime Text 4
   * [Elixir Sublime](https://github.com/elixir-editors/elixir-sublime-syntax)
   * For earlier TextMate and Sublime versions, see [elixir-tmbundle](https://github.com/elixir-editors/elixir-tmbundle)
