@@ -10,15 +10,15 @@ In this page we list to projects and tutorials for setting up your editor. This 
 * gedit
   * [Elixir syntax highlighting for GtkSourceView](https://github.com/SteffenBauer/elixir-gtksourceview)
 
+* Helix
+  * [Additional setup](https://elixirforum.com/t/helix-editor-for-elixir-development/54964)
+
 * IntelliJ
   * [Elixir plugin for IntelliJ](https://github.com/KronicDeth/intellij-elixir)
 
 * Neovim
   * Use [neovim-lspconfig](https://github.com/neovim/nvim-lspconfig) with either [elixir-ls](https://github.com/elixir-lsp/elixir-ls) or [next-ls](https://github.com/elixir-tools/next-ls)
   * [Video instructions](https://www.youtube.com/watch?v=tOiSHHsN29Q)
-
-* Helix
-  * [Additional setup](https://elixirforum.com/t/helix-editor-for-elixir-development/54964)
 
 * [Nova](https://nova.app/) by Panic 
   * [ElixirLS](https://extensions.panic.com/extensions/raulchedrese/raulchedrese.elixir-ls/) (Raul Chedrese version)
