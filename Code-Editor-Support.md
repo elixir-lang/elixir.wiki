@@ -1,5 +1,7 @@
 In this page we list to projects and tutorials for setting up your editor. This page is maintained by the community, contributions are welcome!
 
+> The list is arranged in alphabetical order.
+
 * BBEdit
   * [Elixir package](https://github.com/chipotle/Elixir.bbpackage) based on [elixir-ls](https://github.com/elixir-lsp/elixir-ls)
 
