@@ -27,7 +27,7 @@ In this page we list to projects and tutorials for setting up your editor. This 
 
 * Sublime Text 4
   * [Elixir Sublime](https://github.com/elixir-editors/elixir-sublime-syntax)
-  * [ElixirLS](https://packagecontrol.io/packages/LSP-elixir)
+  * [ElixirLS](https://packagecontrol.io/packages/LSP-elixir) based on [elixir-ls](https://github.com/elixir-lsp/elixir-ls)
   * For earlier TextMate and Sublime versions, see [elixir-tmbundle](https://github.com/elixir-editors/elixir-tmbundle)
 
 * Vim
