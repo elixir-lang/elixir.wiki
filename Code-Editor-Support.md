@@ -38,3 +38,6 @@ In this page we list to projects and tutorials for setting up your editor. This 
   * Option #1: [Elixir LS extension](https://marketplace.visualstudio.com/items?itemName=JakeBecker.elixir-ls)
   * Option #2: [elixir-tools extension](https://marketplace.visualstudio.com/items?itemName=elixir-tools.elixir-tools)
   * Option #3: [Lexical extension](https://marketplace.visualstudio.com/items?itemName=lexical-lsp.lexical)
+
+* Zed
+  * [ElixirLS setup](https://docs.zed.dev/languages/elixir)
