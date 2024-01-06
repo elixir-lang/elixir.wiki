@@ -21,7 +21,8 @@ In this page we list to projects and tutorials for setting up your editor. This 
 * Neovim
   * Use [neovim-lspconfig](https://github.com/neovim/nvim-lspconfig) with either [elixir-ls](https://github.com/elixir-lsp/elixir-ls) or [Next LS](https://github.com/elixir-tools/next-ls)
   * Use [elixir-tools.nvim](https://github.com/elixir-tools/elixir-tools.nvim) with either [elixir-ls](https://github.com/elixir-lsp/elixir-ls) or [Next LS](https://github.com/elixir-tools/next-ls)
-  * [Video instructions](https://www.youtube.com/watch?v=tOiSHHsN29Q)
+    * [Video instructions](https://www.youtube.com/watch?v=tOiSHHsN29Q)
+  * or [lexical](https://github.com/lexical-lsp/lexical) see [here](https://github.com/lexical-lsp/lexical/blob/main/pages/installation.md#neovim) for instructions.
 
 * [Nova](https://nova.app/) by Panic 
   * [ElixirLS](https://extensions.panic.com/extensions/raulchedrese/raulchedrese.elixir-ls/) (Raul Chedrese version)
