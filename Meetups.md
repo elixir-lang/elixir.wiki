@@ -49,7 +49,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * Montreal Elixir [[meetup.com site](https://www.meetup.com/MontrealElixir/)]
 * Calgary Elixir [[meetup.com site](https://www.meetup.com/Elixir-Calgary/)]
 * Utah Elixir [[meetup.com site](https://www.meetup.com/utah-elixir/)][[Slack channel](https://elixir-lang.slack.com/messages/utah)]
-* Jacksonville Elixir [[meetup.com](https://www.meetup.com/jax-ex)]
+* Jacksonville Elixir (Jacksonville, FL) [[meetup.com](https://www.meetup.com/jax-ex)]
 
 ## Asia/Pacific
 * Elixir Meetup (Beijing, China) [[huodongxing](https://www.huodongxing.com/event/8640608948600)] [[bilibili](https://space.bilibili.com/375097495)]
