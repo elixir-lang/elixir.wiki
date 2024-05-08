@@ -35,6 +35,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 * IowaElixir (Des Moines) [[meetup.com](http://www.meetup.com/Iowa-Elixir/)]
 * Erlang & Elixir SF (San Francisco) [[meetup.com](https://www.meetup.com/ErlangElixirSF/)]
 * Silicon Valley Erlang/Elixir Group [[meetup.com](http://www.meetup.com/Erlang-SV)][[chat room](https://elixir-lang.slack.com/messages/silicon_valley)]
+* frelix: Fremont Erlang Elixir Meeting [[site](https://frelix.pirsquared.org/)]
 * Elixir Louisville (Louisville, Kentucky) [[meetup.com](http://www.meetup.com/elixir-louisville)][[@elixir_lou](https://twitter.com/elixir_lou)][[slack&calendar](http://louisville.io/)]
 * Western New York Elixir/Erlang Meetup [[meetup.com](http://www.meetup.com/WNY-Elixir-Erlang-Meetup/)]
 * Elixir - POA (Brazil) [[meetup.com site](http://www.meetup.com/pt/Elixir-POA)]
