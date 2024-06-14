@@ -18,7 +18,7 @@ developers:
   * [Ecto](https://github.com/elixir-ecto/ecto/graphs/contributors)
   * [Hex.pm](https://github.com/hexpm/hexpm/graphs/contributors)
   * [Jason](https://github.com/michalmuskala/jason/graphs/contributors)
-  * [Phoenix LiveView](https://github.com/phoenixframework/phoenix_live_dashboard/graphs/contributors)
+  * [Phoenix LiveView](https://github.com/phoenixframework/phoenix_live_view/graphs/contributors)
 
 * Consider making your company known to the community by attending/hosting
   gatherings (in person or remote), sponsoring/participating in a conference
