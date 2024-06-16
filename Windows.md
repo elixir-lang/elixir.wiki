@@ -109,11 +109,6 @@ home which just happens to be an underground bunker or something), you can just 
 But don't forget that password. **You'll need it to install packages** because you'll still have to `sudo apt ...` to
 administer the Linux side of things.
 
-Practically speaking, this is just like developing on your old 2013 Macbook Pro laptop that Apple didn't bother updating
-for three years making you wonder if they realize non-mobile users still exist. Except...you know...actually worth your
-money since you can upgrade your hardware any time you please without voiding a warranty on a $3500 (USD) laptop that
-can't even get 30fps playing _pong_. But I digress...
-
 Yeah so you done that? Great. Now if it says reboot, then reboot. However don't be surprised if you don't have to.
 
 When that's done, just launch a **regular** terminal process (`WIN+R`, then type `cmd` and hit enter, _or_ `WIN+X` and
