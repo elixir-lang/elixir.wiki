@@ -2,7 +2,6 @@ Here are a few strategies to engage with (and hopefully help you hire) Elixir
 developers:
 * Consider posting the job opportunity on:
   * the [Jobs section on ElixirForum](https://elixirforum.com/c/work/elixir-jobs/16)
-  * the [ElixirCompanies website](https://elixir-companies.com/en)
   * the ["Who is hiring" Hacker News monthly thread](https://news.ycombinator.com/submitted?id=whoishiring)
   * the [jobs channel in the Elixir Slack](https://app.slack.com/client/T03EPRA2X/C060RDHPX)
   * the [#jobs channel in the Elixir Discord](https://discord.com/channels/269508806759809042/1016408077714608168/1016408077714608168)
