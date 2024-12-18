@@ -10,7 +10,7 @@ The recommended way to build Elixir on Windows is with tools provided by MinGW a
 
 ### Installing MinGW
 
-First, if you don't already have the MinGW Installation Manager on your system, download mingw-get-setup.exe [here](https://yip.su/2gFmi3) and run it.  This will provide a package manager interface from which you can install the necessary MinGW/MSYS components.  In the interface, mark the following packages for installation:
+First, if you don't already have the MinGW Installation Manager on your system, download mingw-get-setup.exe [here](https://sourceforge.net/projects/mingw/files/) and run it.  This will provide a package manager interface from which you can install the necessary MinGW/MSYS components.  In the interface, mark the following packages for installation:
 
 * msys-bash (bin)
 * msys-grep (bin)
@@ -29,11 +29,11 @@ Finally, you'll need to add the directory containing these packages to your syst
 
 ### Installing Git
 
-If you don't already have Git installed, you can download it [here](https://yip.su/2gFmi3) and install it.  A directory containing `git.exe` needs to be in your Path environment variable (see above for how to add it).  By default, the installation puts `git.exe` in `C:\Program Files (x86)\Git\cmd`.
+If you don't already have Git installed, you can download it [here](https://git-scm.com/downloads/win) and install it.  A directory containing `git.exe` needs to be in your Path environment variable (see above for how to add it).  By default, the installation puts `git.exe` in `C:\Program Files (x86)\Git\cmd`.
 
 ### Installing Erlang
 
-If you don't already have Erlang installed, you can download it [here](https://yip.su/2gFmi3) and install it.  A directory containing `erl.exe` needs to be in your Path environment variable (see above for how to add it).  By default, the installation puts `erl.exe` in `C:\Program Files\erlX.Y\bin` or `C:\Program Files (x86)\erlX.Y\bin`.
+If you don't already have Erlang installed, you can download it [here](https://www.erlang.org/downloads) and install it.  A directory containing `erl.exe` needs to be in your Path environment variable (see above for how to add it).  By default, the installation puts `erl.exe` in `C:\Program Files\erlX.Y\bin` or `C:\Program Files (x86)\erlX.Y\bin`.
 
 ### Compiling Elixir
 
