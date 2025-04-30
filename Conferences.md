@@ -1,5 +1,22 @@
 Current and past conferences that have a track for Elixir talks or are devoted to Elixir in full.
 
+## Nov 4-6, 2025
+
+
+* [CodeBeam Europe](https://codebeameurope.com), Berlin, DE. training on Nov 4.
+
+## Sep 10-12, 2025
+
+* [Goatmire](https://goatmire.com), Varberg, Sweden
+
+## Aug 28-29, 2025
+
+* [ElixirConf](https://sessionize.com/elixirconf-2025/), Orlando, FL
+
+## May 8-10, 2025
+
+* [GigCityElixir and Nerves Conf](https://www.gigcityelixir.com), Chattanooga, TN
+
 ## September 21-22, 2023
 
 * [Elixir Fortaleza Conf 2023](https://elixiremfoco.github.io/elixirfortaleza/index_en)
