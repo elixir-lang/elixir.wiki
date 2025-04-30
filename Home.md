@@ -19,11 +19,14 @@ Additional material is listed below. Feel free to add _direct_ links to other re
 * [Companies using Elixir in production](https://elixir-companies.com)
 * A few strategies on [how to hire Elixir developers](https://github.com/elixir-lang/elixir/wiki/Hiring-Elixir-Developers)
 
-### Events
+### Events and News
 
 * [[Meetups]]
 * [[Conferences]]
 * [Elixir Radar](https://elixir-radar.com/) provides a weekly newsletter which includes upcoming meetups and conferences
+* [Elixir Merge](https://elixirmerge.com)
+* [Elixir devtalk.com](https://devtalk.com/elixir)
+* [EEF Events](https://erlef.org/events/)
 
 ### Project aggregators
 
