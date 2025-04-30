@@ -34,6 +34,10 @@ Additional material is listed below. Feel free to add _direct_ links to other re
 * [Awesome Elixir](https://github.com/h4cc/awesome-elixir) - a curated list of Elixir projects
 * [ElixirStatus](http://elixirstatus.com) - service for announcing new projects and version updates ([written in Elixir](https://github.com/rrrene/elixirstatus-web))
 
+### Ecosystem
+
+ [Erlang Ecosystem Foundation (EEF)](https://erlef.org) supported by and serving the ecosystem of BEAM languages.
+
 ### Online communities
 
 **Official channels:**
