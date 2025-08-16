@@ -22,7 +22,7 @@ developers:
 * Consider making your company known to the community by attending/hosting
   gatherings (in person or remote), sponsoring/participating in a conference
   (presenting/sponsoring) and writing technical blog posts about how your
-  company uses Elixir and its ecossystem.
+  company uses Elixir and its ecosystem.
 * Check the [Wiki](https://github.com/elixir-lang/elixir/wiki) for more ways to
   engage with the community and spread the word about your Elixir
   opportunities!
