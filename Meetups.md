@@ -6,7 +6,7 @@ If you are using Elixir or organizing a meetup, please add yourself to the [elix
 
 ## Americas
 * Erlang and Elixir Buenos Aires User Group [[meetup.com site](http://www.meetup.com/Erlang-Buenos-Aires/)]
-* Elixir Córdoba Arg (Córdoba, Argentina) [[Discord](https://discord.gg/uJZ5rWCJA3)] [[Telegram](https://t.me/elixir_cordoba_arg)]
+* Elixir Córdoba Arg (Córdoba, Argentina) [[Discord](https://discord.gg/uJZ5rWCJA3)] [[Telegram](https://t.me/elixir_cordoba_arg)] [[LinkedIn](https://www.linkedin.com/groups/12149121/)]
 * Montevideo Elixir (Montevideo, Uruguay) [[meetup.com site](https://www.meetup.com/Elixir-Montevideo/)]
 * Boulder Elixir (Boulder, Colorado) [[meetup.com site](http://www.meetup.com/boulder-elixir/)]
 * Cincinnati Elixir (Cincinnati, Ohio) [[meetup.com site](http://www.meetup.com/Cincinnati-Elixir-Meetup/)]
